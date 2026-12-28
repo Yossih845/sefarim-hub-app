@@ -28,7 +28,7 @@ Each line is one sefer. The lines stand in the same order as the seforim on the 
 **[shelves.csv](shelves.csv)** is the shelves themselves, from top to bottom: their names, colors and order. The binding `mixed` gives every sefer its own color.
 
 **[sections.csv](sections.csv)** is our own list of what is on which page, one line for each piece: `book` (the `id` of the sefer), `name`, and `page` (the page of the scan).
-It is published with the rest, but the app does not use it yet: there is no confirmed way to open HebrewBooks at a page.
+It is published with the rest, but the app does not use it yet. HebrewBooks does have a link for a page, so a later version can.
 
 Every Monday the list also looks for new seforim at Kvius and puts them on their shelves, without their section of modern authors.
 

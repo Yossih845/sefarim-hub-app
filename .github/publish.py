@@ -8,8 +8,8 @@ COLUMNS = 'name shelf volume opens group show binding photo id other_names'.spli
 BINDINGS = 'wine brown green blue black purple tan teal mixed'.split()
 KVIUS = 'https://kvius.com'
 # How a sefer at HebrewBooks is opened, from its number there. If their addresses change, change only this line: every tablet follows.
-# Only the sefer, not a page in it: no address for a page has been confirmed on their new site.
-HEBREWBOOKS = 'https://preview.hebrewbooks.org/{id}'
+# This is the form they publish for opening a sefer at a page (developers.hebrewbooks.org/content/books). They ask for nothing added to it, and no zeros in front.
+HEBREWBOOKS = 'https://hebrewbooks.org/pdfpager.aspx?req={id}&pgnum=1'
 # Kvius's sections: the shelf and the heading for a new sefer. Anything else, their modern authors above all, is left out.
 NEW = {('Mussar', 'Rishonim'): ('mussar', 'מוסר'), ('Mussar', 'Acharonim'): ('mussar', 'מוסר'),
        ('Midrash', 'Midrash Rabbah'): ('mussar', 'מדרש רבה'), ('Midrash', 'Midrash Aggadah'): ('mussar', 'מדרשים'), ('Midrash', 'Midrash Halachah'): ('mussar', 'מדרשים'),
@@ -108,7 +108,7 @@ def publish():
         ids[i] = r['at']
         b = binding(r, ''); p = photo(r)
         if shown: books.append((i, r['name'], r['other_names'], r['shelf'], r['group'], b, p, r['opens'], r['volume'], len(books), number))
-    # Our own list of what is on which page. The app does not open at a page yet: HebrewBooks has no confirmed address for one.
+    # Our own list of what is on which page. The app does not open at a page yet. HebrewBooks' address for one is the link above with the page as pgnum.
     sections = []; shown = {b[0] for b in books}
     for r in table('sections.csv', ['book', 'name', 'page'], ['book', 'name', 'page']):
         if r['book'] not in ids: problems.append(f'{r["at"]}: there is no sefer with the id "{r["book"]}" in books.csv')
