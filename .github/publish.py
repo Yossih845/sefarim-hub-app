@@ -13,7 +13,7 @@ NEW = {('Mussar', 'Rishonim'): ('mussar', 'מוסר'), ('Mussar', 'Acharonim'): 
        ('Halacha', 'Rishonim'): ('halacha', 'ראשונים'), ('Halacha', 'Acharonim'): ('halacha', 'אחרונים'), ('Halacha', 'Sifrei HaMitzvos'): ('halacha', 'ספרי המצוות'),
        ('Chassidus', 'Early Chassidus'): ('chassidus', 'ראשוני החסידות'), ('Chassidus', 'Chassidic Rebbes'): ('chassidus', 'אדמו״רים'),
        ('Chassidus', 'Chabad'): ('chassidus', 'חב״ד'), ('Chassidus', 'Breslov'): ('chassidus', 'ברסלב'),
-       ('Teshuvos', 'Geonim'): ('teshuvos', 'גאונים'), ('Teshuvos', 'Rishonim'): ('teshuvos', 'ראשונים'), ('Teshuvos', 'Acharonim'): ('teshuvos', 'אחרונים'),
+       ('Teshuvos', 'Geonim'): ('teshuvos', 'גאונים'), ('Teshuvos', 'Rishonim'): ('teshuvos', 'ראשונים'), ('Teshuvos', 'Acharonim'): ('shut', 'אחרונים'),
        ('Machshava', 'Rishonim'): ('machshava', 'ראשונים'), ('Machshava', 'Maharal'): ('machshava', 'מהר״ל'), ('Kabbalah', 'The Arizal'): ('kabbalah', 'כתבי האריז״ל')}
 problems = []
 

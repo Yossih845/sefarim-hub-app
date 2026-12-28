@@ -6,10 +6,11 @@ name,shelf,binding,show
 ראשונים,rishonim,black,yes
 אחרונים,achronim,mixed,yes
 הלכה,halacha,green,yes
+שו״ת אחרונים,shut,teal,yes
 ספרי חסידות,chassidus,mixed,yes
 מוסר און מדרש,mussar,blue,yes
 סידורים און מחזורים,siddur,purple,yes
-שאלות ותשובות,teshuvos,teal,yes
+שו״ת ראשונים,teshuvos,tan,yes
 מחשבה,machshava,wine,yes
 ירושלמי ותוספתא,yerushalmi,brown,yes
 קבלה,kabbalah,mixed,yes
