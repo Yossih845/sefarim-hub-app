@@ -67,6 +67,7 @@ def grow():
     head = [h.strip().lower() for h in text.split('\n', 1)[0].split(',')]
     for x in new:
         place = NEW.get((x.get('lib'), x.get('sub')))
+        if KVIUS + x['href'] + ',' in text: continue # someone added it by hand
         if place:
             row = {'name': x['he'].strip(), 'shelf': place[0], 'opens': KVIUS + x['href'], 'group': place[1], 'show': 'yes'}
             w.writerow([row.get(h, '') for h in head]); print('New on the shelf:', row['name'])
