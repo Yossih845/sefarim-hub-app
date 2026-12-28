@@ -7,6 +7,9 @@ from PIL import Image
 COLUMNS = 'name shelf volume opens group show binding photo id other_names'.split()
 BINDINGS = 'wine brown green blue black purple tan teal mixed'.split()
 KVIUS = 'https://kvius.com'
+# How a sefer at HebrewBooks is opened, from its number there. If their addresses change, change only this line: every tablet follows.
+# Only the sefer, not a page in it: no address for a page has been confirmed on their new site.
+HEBREWBOOKS = 'https://preview.hebrewbooks.org/{id}'
 # Kvius's sections: the shelf and the heading for a new sefer. Anything else, their modern authors above all, is left out.
 NEW = {('Mussar', 'Rishonim'): ('mussar', 'מוסר'), ('Mussar', 'Acharonim'): ('mussar', 'מוסר'),
        ('Midrash', 'Midrash Rabbah'): ('mussar', 'מדרש רבה'), ('Midrash', 'Midrash Aggadah'): ('mussar', 'מדרשים'), ('Midrash', 'Midrash Halachah'): ('mussar', 'מדרשים'),
@@ -38,6 +41,11 @@ def yes(row):
     v = row['show'].lower()
     if v not in ('', 'yes', 'no'): problems.append(f'{row["at"]}: show must be yes or no, not "{row["show"]}"')
     return v != 'no'
+
+def hebrewbooks(opens):
+    """The number of a sefer at HebrewBooks, from hebrewbooks:1344 or from any link to it that someone pasted."""
+    m = re.fullmatch(r'hebrewbooks:\s*(\d+)', opens) or re.match(r'https?://(?:\w+\.)?hebrewbooks\.org/(?:(\d+)(?=[/?#]|$)|pdfpager\.aspx\?(?:.*&)?req=(\d+))', opens)
+    return int(next(g for g in m.groups() if g)) if m else None
 
 def binding(row, empty):
     v = row['binding'].lower() or empty
@@ -85,10 +93,13 @@ def publish():
         if yes(r): shelves.append((r['shelf'], r['name'], b, len(shelves)))
     for r in table('books.csv', COLUMNS, ['name', 'shelf', 'opens']):
         shown = yes(r)
+        number = hebrewbooks(r['opens'])
+        if number: r['opens'] = HEBREWBOOKS.format(id=number); r['id'] = r['id'] or f'hebrewbooks-{number}'
+        elif 'hebrewbooks' in r['opens'].lower(): problems.append(f'{r["at"]}: for HebrewBooks write hebrewbooks: and the number of the sefer there, such as hebrewbooks:1344'); continue
         if not r['name']: problems.append(f'{r["at"]}: the name is empty')
         if r['shelf'] not in names: problems.append(f'{r["at"]}: there is no shelf "{r["shelf"]}" in shelves.csv')
         if not re.match(r'https://[^\s/]+\.[^\s/]+|sefaria:\S|sefer:(chumash|mishnayos|gemara)/\S', r['opens']):
-            problems.append(f'{r["at"]}: "opens" must be a link that starts with https://')
+            problems.append(f'{r["at"]}: "opens" must be a link that starts with https://, or hebrewbooks: and a number')
         if len(r['volume']) > 40: problems.append(f'{r["at"]}: "volume" is the short name on the back of the volume, and this is too long')
         site = re.match(r'https://(?:www\.)?sefaria\.org(?:\.il)?/([^?#]+)', r['opens'])
         if site: r['opens'] = 'sefaria:' + urllib.request.unquote(site[1]).replace('_', ' ') # straight to the text, on our own page
@@ -96,12 +107,19 @@ def publish():
         if i in ids: problems.append(f'{r["at"]}: the same id "{i}" is on {ids[i]}. Is this sefer in the list twice?')
         ids[i] = r['at']
         b = binding(r, ''); p = photo(r)
-        if shown: books.append((i, r['name'], r['other_names'], r['shelf'], r['group'], b, p, r['opens'], r['volume'], len(books)))
+        if shown: books.append((i, r['name'], r['other_names'], r['shelf'], r['group'], b, p, r['opens'], r['volume'], len(books), number))
+    # Our own list of what is on which page. The app does not open at a page yet: HebrewBooks has no confirmed address for one.
+    sections = []; shown = {b[0] for b in books}
+    for r in table('sections.csv', ['book', 'name', 'page'], ['book', 'name', 'page']):
+        if r['book'] not in ids: problems.append(f'{r["at"]}: there is no sefer with the id "{r["book"]}" in books.csv')
+        if not r['name']: problems.append(f'{r["at"]}: the name is empty')
+        if not re.fullmatch(r'[1-9]\d{0,4}', r['page']): problems.append(f'{r["at"]}: "page" must be the number of the page in the scan'); continue
+        if r['book'] in shown: sections.append((r['book'], r['name'], int(r['page']), len(sections)))
     if not problems and len(books) < 100: problems.append(f'Only {len(books)} seforim are left in the list. Was something deleted by mistake?')
     if problems:
         for p in problems[:30]: print('::error::' + p)
         sys.exit('Nothing was published. The tablet keeps the last good list.')
-    content = hashlib.sha256(repr((shelves, books)).encode()).hexdigest()[:16]
+    content = hashlib.sha256(repr((shelves, books, sections)).encode()).hexdigest()[:16]
     try: old = json.load(open('bookcase.json'))
     except Exception: old = {}
     if old.get('content') == content and os.path.exists('bookcase.sqlite'): print('Nothing changed on the shelves.'); return
@@ -110,8 +128,11 @@ def publish():
     db.executescript('''PRAGMA user_version = 1;
         CREATE TABLE shelves (id TEXT PRIMARY KEY, name TEXT NOT NULL, binding TEXT NOT NULL, place INTEGER NOT NULL);
         CREATE TABLE books (id TEXT PRIMARY KEY, name TEXT NOT NULL, other_names TEXT NOT NULL, shelf TEXT NOT NULL, heading TEXT NOT NULL,
-            binding TEXT NOT NULL, photo BLOB, opens TEXT NOT NULL, volume TEXT NOT NULL, place INTEGER NOT NULL);''')
-    db.executemany('INSERT INTO shelves VALUES (?,?,?,?)', shelves); db.executemany('INSERT INTO books VALUES (?,?,?,?,?,?,?,?,?,?)', books)
+            binding TEXT NOT NULL, photo BLOB, opens TEXT NOT NULL, volume TEXT NOT NULL, place INTEGER NOT NULL,
+            hebrewbooks INTEGER); -- its number at HebrewBooks, where it is from there
+        CREATE TABLE sections (book TEXT NOT NULL REFERENCES books(id), name TEXT NOT NULL, page INTEGER NOT NULL, place INTEGER NOT NULL);''')
+    db.executemany('INSERT INTO shelves VALUES (?,?,?,?)', shelves); db.executemany('INSERT INTO books VALUES (?,?,?,?,?,?,?,?,?,?,?)', books)
+    db.executemany('INSERT INTO sections VALUES (?,?,?,?)', sections)
     db.commit(); db.execute('VACUUM'); db.close()
     file = open('bookcase.sqlite', 'rb').read()
     json.dump({'content': content, 'sha256': hashlib.sha256(file).hexdigest(), 'size': len(file), 'books': len(books)}, open('bookcase.json', 'w'))

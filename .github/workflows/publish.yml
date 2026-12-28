@@ -3,7 +3,7 @@ name: Publish the bookcase
 on:
   push:
     branches: [main]
-    paths: [books.csv, shelves.csv, 'covers/**', .github/publish.py, .github/workflows/publish.yml]
+    paths: [books.csv, shelves.csv, sections.csv, 'covers/**', .github/publish.py, .github/workflows/publish.yml]
   schedule:
     - cron: '41 5 * * 1'
   workflow_dispatch:

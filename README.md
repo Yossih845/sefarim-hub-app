@@ -17,7 +17,7 @@ Each line is one sefer. The lines stand in the same order as the seforim on the 
 | `name` | The name on the sefer. If it has a comma in it, put "quotes" around the name. |
 | `shelf` | Which shelf: one of the short words in [shelves.csv](shelves.csv) |
 | `volume` | For a sefer that stands inside a volume: the name on the back of that volume, such as רשב״א. All the lines of a shelf with the same word here share one volume. Leave it empty and the sefer stands on the shelf by itself. |
-| `opens` | The link to its first page, starting with https:// |
+| `opens` | The link to its first page, starting with https://. For HebrewBooks, `hebrewbooks:` and its number there, such as `hebrewbooks:1344`; a pasted link to the sefer works too. |
 | `group` | The heading it stands under when the whole shelf, or its volume, is open |
 | `show` | `yes`, or `no` to take it off the shelf. Better than deleting the line: you can bring it back. |
 | `binding` | Leave empty for the shelf's own color, or: wine, brown, green, blue, black, purple, tan, teal |
@@ -26,6 +26,9 @@ Each line is one sefer. The lines stand in the same order as the seforim on the 
 | `other_names` | Other spellings that should find it |
 
 **[shelves.csv](shelves.csv)** is the shelves themselves, from top to bottom: their names, colors and order. The binding `mixed` gives every sefer its own color.
+
+**[sections.csv](sections.csv)** is our own list of what is on which page, one line for each piece: `book` (the `id` of the sefer), `name`, and `page` (the page of the scan).
+It is published with the rest, but the app does not use it yet: there is no confirmed way to open HebrewBooks at a page.
 
 Every Monday the list also looks for new seforim at Kvius and puts them on their shelves, without their section of modern authors.
 
