@@ -1,10 +1,10 @@
-"""Checks books.csv and shelves.csv and writes books.sqlite, the list the tablet reads. Names and links only, never the words of a sefer.
+"""Checks books.csv and shelves.csv and writes bookcase.sqlite, the list the tablet reads. Names and links only, never the words of a sefer.
 python3 .github/publish.py          check and write
 python3 .github/publish.py grow     first add the seforim that are new at Kvius"""
 import csv, hashlib, io, json, os, re, sqlite3, sys, urllib.request
 from PIL import Image
 
-COLUMNS = 'name shelf opens group show binding photo id other_names'.split()
+COLUMNS = 'name shelf volume opens group show binding photo id other_names'.split()
 BINDINGS = 'wine brown green blue black purple tan teal mixed'.split()
 KVIUS = 'https://kvius.com'
 # Kvius's sections: the shelf and the heading for a new sefer. Anything else, their modern authors above all, is left out.
@@ -83,37 +83,38 @@ def publish():
         names.add(r['shelf'])
         b = binding(r, 'wine')
         if yes(r): shelves.append((r['shelf'], r['name'], b, len(shelves)))
-    for r in table('books.csv', COLUMNS, COLUMNS[:3]):
+    for r in table('books.csv', COLUMNS, ['name', 'shelf', 'opens']):
         shown = yes(r)
         if not r['name']: problems.append(f'{r["at"]}: the name is empty')
         if r['shelf'] not in names: problems.append(f'{r["at"]}: there is no shelf "{r["shelf"]}" in shelves.csv')
         if not re.match(r'https://[^\s/]+\.[^\s/]+|sefaria:\S|sefer:(chumash|mishnayos|gemara)/\S', r['opens']):
             problems.append(f'{r["at"]}: "opens" must be a link that starts with https://')
+        if len(r['volume']) > 40: problems.append(f'{r["at"]}: "volume" is the short name on the back of the volume, and this is too long')
         site = re.match(r'https://(?:www\.)?sefaria\.org(?:\.il)?/([^?#]+)', r['opens'])
         if site: r['opens'] = 'sefaria:' + urllib.request.unquote(site[1]).replace('_', ' ') # straight to the text, on our own page
         i = r['id'] or re.sub(r'[^a-z0-9]+', '-', r['opens'].lower().replace(KVIUS, '').split(':', 1)[-1]).strip('-')
         if i in ids: problems.append(f'{r["at"]}: the same id "{i}" is on {ids[i]}. Is this sefer in the list twice?')
         ids[i] = r['at']
         b = binding(r, ''); p = photo(r)
-        if shown: books.append((i, r['name'], r['other_names'], r['shelf'], r['group'], b, p, r['opens'], len(books)))
+        if shown: books.append((i, r['name'], r['other_names'], r['shelf'], r['group'], b, p, r['opens'], r['volume'], len(books)))
     if not problems and len(books) < 100: problems.append(f'Only {len(books)} seforim are left in the list. Was something deleted by mistake?')
     if problems:
         for p in problems[:30]: print('::error::' + p)
         sys.exit('Nothing was published. The tablet keeps the last good list.')
     content = hashlib.sha256(repr((shelves, books)).encode()).hexdigest()[:16]
-    try: old = json.load(open('books.json'))
+    try: old = json.load(open('bookcase.json'))
     except Exception: old = {}
-    if old.get('content') == content and os.path.exists('books.sqlite'): print('Nothing changed on the shelves.'); return
-    if os.path.exists('books.sqlite'): os.remove('books.sqlite')
-    db = sqlite3.connect('books.sqlite')
+    if old.get('content') == content and os.path.exists('bookcase.sqlite'): print('Nothing changed on the shelves.'); return
+    if os.path.exists('bookcase.sqlite'): os.remove('bookcase.sqlite')
+    db = sqlite3.connect('bookcase.sqlite')
     db.executescript('''PRAGMA user_version = 1;
         CREATE TABLE shelves (id TEXT PRIMARY KEY, name TEXT NOT NULL, binding TEXT NOT NULL, place INTEGER NOT NULL);
         CREATE TABLE books (id TEXT PRIMARY KEY, name TEXT NOT NULL, other_names TEXT NOT NULL, shelf TEXT NOT NULL, heading TEXT NOT NULL,
-            binding TEXT NOT NULL, photo BLOB, opens TEXT NOT NULL, place INTEGER NOT NULL);''')
-    db.executemany('INSERT INTO shelves VALUES (?,?,?,?)', shelves); db.executemany('INSERT INTO books VALUES (?,?,?,?,?,?,?,?,?)', books)
+            binding TEXT NOT NULL, photo BLOB, opens TEXT NOT NULL, volume TEXT NOT NULL, place INTEGER NOT NULL);''')
+    db.executemany('INSERT INTO shelves VALUES (?,?,?,?)', shelves); db.executemany('INSERT INTO books VALUES (?,?,?,?,?,?,?,?,?,?)', books)
     db.commit(); db.execute('VACUUM'); db.close()
-    file = open('books.sqlite', 'rb').read()
-    json.dump({'content': content, 'sha256': hashlib.sha256(file).hexdigest(), 'size': len(file), 'books': len(books)}, open('books.json', 'w'))
+    file = open('bookcase.sqlite', 'rb').read()
+    json.dump({'content': content, 'sha256': hashlib.sha256(file).hexdigest(), 'size': len(file), 'books': len(books)}, open('bookcase.json', 'w'))
     print(f'Published: {len(books)} seforim on {len(shelves)} shelves.')
 
 if 'grow' in sys.argv: grow()

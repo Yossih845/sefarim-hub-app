@@ -16,8 +16,9 @@ Each line is one sefer. The lines stand in the same order as the seforim on the 
 |---|---|
 | `name` | The name on the sefer. If it has a comma in it, put "quotes" around the name. |
 | `shelf` | Which shelf: one of the short words in [shelves.csv](shelves.csv) |
+| `volume` | For a sefer that stands inside a volume: the name on the back of that volume, such as רשב״א. All the lines of a shelf with the same word here share one volume. Leave it empty and the sefer stands on the shelf by itself. |
 | `opens` | The link to its first page, starting with https:// |
-| `group` | The heading it stands under when the whole shelf is open |
+| `group` | The heading it stands under when the whole shelf, or its volume, is open |
 | `show` | `yes`, or `no` to take it off the shelf. Better than deleting the line: you can bring it back. |
 | `binding` | Leave empty for the shelf's own color, or: wine, brown, green, blue, black, purple, tan, teal |
 | `photo` | Leave empty for a leather cover. For a real photo, upload it to the [covers](covers) folder and write its file name here. |
@@ -28,6 +29,7 @@ Each line is one sefer. The lines stand in the same order as the seforim on the 
 
 Every Monday the list also looks for new seforim at Kvius and puts them on their shelves, without their section of modern authors.
 
-`books.sqlite` is the finished database the tablet reads. It is made from the lists, so change the lists and not that file.
+`books.sqlite` and `books.json` are the last list for version 0.9 of the app, and no longer change.
+`bookcase.sqlite` is the finished database the tablet reads. It is made from the lists, so change the lists and not that file.
 It holds names, links and cover photos only, never the words of a sefer. The seforim open on their owners' own websites, or live from Sefaria
 with its name on the page. This app is not made by, or connected with, any of those libraries.
