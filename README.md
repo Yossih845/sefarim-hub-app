@@ -1,6 +1,33 @@
 # Sefarim
 
-The Android app file, for installing and updating. Download [sefarim.apk](sefarim.apk) and open it on the device.
+The Android app, and the list of seforim that stands on its shelves. To install, download [sefarim.apk](sefarim.apk) and open it on the tablet.
 
-The app searches several online book libraries at once and opens the books on their owners' own websites. It holds no books.
-It is not made by, or connected with, any of those libraries.
+## Changing the bookcase
+
+1. Open **[books.csv](books.csv)** and tap the pencil (Edit this file). To find a sefer there, press Ctrl+F.
+2. Change what you want and press **Commit changes**.
+
+That is all. It is checked and published by itself in about a minute, and the tablet takes it the next time the app is opened.
+If something is wrong, nothing is published, the tablet keeps the last good list, and GitHub emails you which line to fix.
+
+Each line is one sefer. The lines stand in the same order as the seforim on the shelf, so move a line up to move the sefer to the front.
+
+| Column | What it is |
+|---|---|
+| `name` | The name on the sefer. If it has a comma in it, put "quotes" around the name. |
+| `shelf` | Which shelf: one of the short words in [shelves.csv](shelves.csv) |
+| `opens` | The link to its first page, starting with https:// |
+| `group` | The heading it stands under when the whole shelf is open |
+| `show` | `yes`, or `no` to take it off the shelf. Better than deleting the line: you can bring it back. |
+| `binding` | Leave empty for the shelf's own color, or: wine, brown, green, blue, black, purple, tan, teal |
+| `photo` | Leave empty for a leather cover. For a real photo, upload it to the [covers](covers) folder and write its file name here. |
+| `id` | Do not change it: it is how the app remembers where he stopped. Leave it empty for a new sefer. |
+| `other_names` | Other spellings that should find it |
+
+**[shelves.csv](shelves.csv)** is the shelves themselves, from top to bottom: their names, colors and order. The binding `mixed` gives every sefer its own color.
+
+Every Monday the list also looks for new seforim at Kvius and puts them on their shelves, without their section of modern authors.
+
+`books.sqlite` is the finished database the tablet reads. It is made from the lists, so change the lists and not that file.
+It holds names, links and cover photos only, never the words of a sefer. The seforim open on their owners' own websites, or live from Sefaria
+with its name on the page. This app is not made by, or connected with, any of those libraries.
