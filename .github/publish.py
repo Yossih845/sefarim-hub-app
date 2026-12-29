@@ -131,9 +131,13 @@ def publish():
         CREATE TABLE books (id TEXT PRIMARY KEY, name TEXT NOT NULL, other_names TEXT NOT NULL, shelf TEXT NOT NULL, heading TEXT NOT NULL,
             binding TEXT NOT NULL, photo BLOB, opens TEXT NOT NULL, volume TEXT NOT NULL, place INTEGER NOT NULL,
             hebrewbooks INTEGER); -- its number at HebrewBooks, where it is from there
-        CREATE TABLE sections (book TEXT NOT NULL REFERENCES books(id), name TEXT NOT NULL, page INTEGER NOT NULL, place INTEGER NOT NULL);''')
+        CREATE TABLE sections (book TEXT NOT NULL REFERENCES books(id), name TEXT NOT NULL, page INTEGER NOT NULL, place INTEGER NOT NULL);
+        CREATE TABLE typed_sections (book TEXT NOT NULL REFERENCES books(id), name TEXT NOT NULL, page INTEGER NOT NULL, place INTEGER NOT NULL);''')
     db.executemany('INSERT INTO shelves VALUES (?,?,?,?)', shelves); db.executemany('INSERT INTO books VALUES (?,?,?,?,?,?,?,?,?,?,?)', books)
-    db.executemany('INSERT INTO sections VALUES (?,?,?,?)', sections)
+    typed = {b[0] for b in books if b[7].startswith('sefaria:')}
+    db.executemany('INSERT INTO sections VALUES (?,?,?,?)', [s for s in sections if s[0] not in typed])
+    # Apart from the others: version 1.8 takes every page for one at Kvius. From 1.8.1 on the app reads both.
+    db.executemany('INSERT INTO typed_sections VALUES (?,?,?,?)', [s for s in sections if s[0] in typed])
     db.commit(); db.execute('VACUUM'); db.close()
     file = open('bookcase.sqlite', 'rb').read()
     json.dump({'content': content, 'sha256': hashlib.sha256(file).hexdigest(), 'size': len(file), 'books': len(books)}, open('bookcase.json', 'w'))
