@@ -31,6 +31,9 @@ Each line is one sefer. The lines stand in the same order as the seforim on the 
 `2` for `kvius.com/sefarim/<sefer>/2`; for a sefer that opens with `sefaria:`, the number of the perek). A sefer that is in it asks first which perek he wants. The Yerushalmi, the Tosefta and the Masechtos Ketanos are in it.
 You can change a name or a page here, and it publishes itself like the rest. The app does not use it yet for seforim at HebrewBooks.
 
+**The folder [parts](parts)** does the same for the other seforim at Kvius, one small list for each, named by the `id` of the sefer. `part` is what he is asked first, such as the hilchos or the
+chelek; `name` is the piece in it, such as the siman; `page` is as above. Without a part he is asked only once. To let a sefer open at its beginning without asking, delete its file.
+
 Every Monday the list also looks for new seforim at Kvius and puts them on their shelves, without their section of modern authors.
 
 `books.sqlite` and `books.json` are the last list for version 0.9 of the app, and no longer change.

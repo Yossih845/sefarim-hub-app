@@ -1,7 +1,7 @@
 """Checks books.csv and shelves.csv and writes bookcase.sqlite, the list the tablet reads. Names and links only, never the words of a sefer.
 python3 .github/publish.py          check and write
 python3 .github/publish.py grow     first add the seforim that are new at Kvius"""
-import csv, hashlib, io, json, os, re, sqlite3, sys, urllib.request
+import csv, glob, hashlib, io, json, os, re, sqlite3, sys, urllib.request, zlib
 from PIL import Image
 
 COLUMNS = 'name shelf volume opens group show binding photo id other_names'.split()
@@ -116,11 +116,21 @@ def publish():
         if not r['name']: problems.append(f'{r["at"]}: the name is empty')
         if not re.fullmatch(r'[1-9]\d{0,4}', r['page']): problems.append(f'{r["at"]}: "page" must be the number of the page at the owner'); continue
         if r['book'] in shown: sections.append((r['book'], r['name'], int(r['page']), len(sections)))
+    # The lists of the other seforim, one file for each, named by its id: parts/<id>.csv.
+    parts = []
+    for file in sorted(glob.glob('parts/*.csv')):
+        i = os.path.basename(file)[:-4]; lines = []
+        if i not in ids: problems.append(f'{file}: there is no sefer with the id "{i}" in books.csv')
+        for r in table(file, ['part', 'name', 'page'], ['name', 'page']):
+            if not r['name']: problems.append(f'{r["at"]}: the name is empty')
+            elif not re.fullmatch(r'[1-9]\d{0,4}', r['page']): problems.append(f'{r["at"]}: "page" must be the number of the page at the owner')
+            else: lines.append('\t'.join(re.sub(r'\s+', ' ', r[k]) for k in ('part', 'name', 'page')))
+        if i in shown and lines: parts.append((i, '\n'.join(lines)))
     if not problems and len(books) < 100: problems.append(f'Only {len(books)} seforim are left in the list. Was something deleted by mistake?')
     if problems:
         for p in problems[:30]: print('::error::' + p)
         sys.exit('Nothing was published. The tablet keeps the last good list.')
-    content = hashlib.sha256(repr((shelves, books, sections)).encode()).hexdigest()[:16]
+    content = hashlib.sha256(repr((shelves, books, sections, parts)).encode()).hexdigest()[:16]
     try: old = json.load(open('bookcase.json'))
     except Exception: old = {}
     if old.get('content') == content and os.path.exists('bookcase.sqlite'): print('Nothing changed on the shelves.'); return
@@ -132,12 +142,14 @@ def publish():
             binding TEXT NOT NULL, photo BLOB, opens TEXT NOT NULL, volume TEXT NOT NULL, place INTEGER NOT NULL,
             hebrewbooks INTEGER); -- its number at HebrewBooks, where it is from there
         CREATE TABLE sections (book TEXT NOT NULL REFERENCES books(id), name TEXT NOT NULL, page INTEGER NOT NULL, place INTEGER NOT NULL);
-        CREATE TABLE typed_sections (book TEXT NOT NULL REFERENCES books(id), name TEXT NOT NULL, page INTEGER NOT NULL, place INTEGER NOT NULL);''')
+        CREATE TABLE typed_sections (book TEXT NOT NULL REFERENCES books(id), name TEXT NOT NULL, page INTEGER NOT NULL, place INTEGER NOT NULL);
+        CREATE TABLE parts (book TEXT PRIMARY KEY REFERENCES books(id), list BLOB NOT NULL); -- lines of part, name, page with tabs between them, made small (zlib)''')
     db.executemany('INSERT INTO shelves VALUES (?,?,?,?)', shelves); db.executemany('INSERT INTO books VALUES (?,?,?,?,?,?,?,?,?,?,?)', books)
     typed = {b[0] for b in books if b[7].startswith('sefaria:')}
     db.executemany('INSERT INTO sections VALUES (?,?,?,?)', [s for s in sections if s[0] not in typed])
     # Apart from the others: version 1.8 takes every page for one at Kvius. From 1.8.1 on the app reads both.
     db.executemany('INSERT INTO typed_sections VALUES (?,?,?,?)', [s for s in sections if s[0] in typed])
+    db.executemany('INSERT INTO parts VALUES (?,?)', [(i, zlib.compress(text.encode(), 9)) for i, text in parts])
     db.commit(); db.execute('VACUUM'); db.close()
     file = open('bookcase.sqlite', 'rb').read()
     json.dump({'content': content, 'sha256': hashlib.sha256(file).hexdigest(), 'size': len(file), 'books': len(books)}, open('bookcase.json', 'w'))
