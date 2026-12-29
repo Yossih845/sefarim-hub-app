@@ -34,6 +34,8 @@ You can change a name or a page here, and it publishes itself like the rest. The
 **The folder [parts](parts)** does the same for the other seforim at Kvius, one small list for each, named by the `id` of the sefer. `part` is what he is asked first, such as the hilchos or the
 chelek; `name` is the piece in it, such as the siman; `page` is as above. Without a part he is asked only once. To let a sefer open at its beginning without asking, delete its file.
 
+**The folder [parts/sefaria](parts/sefaria)** is the same for the seforim from Sefaria. There `page` is the address of the piece at Sefaria, such as `Ibn Ezra on Genesis 6:9` or `Rashba on Berakhot 20a`.
+
 Every Monday the list also looks for new seforim at Kvius and puts them on their shelves, without their section of modern authors.
 
 `books.sqlite` and `books.json` are the last list for version 0.9 of the app, and no longer change.

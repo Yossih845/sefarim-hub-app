@@ -118,12 +118,13 @@ def publish():
         if r['book'] in shown: sections.append((r['book'], r['name'], int(r['page']), len(sections)))
     # The lists of the other seforim, one file for each, named by its id: parts/<id>.csv.
     parts = []
-    for file in sorted(glob.glob('parts/*.csv')):
-        i = os.path.basename(file)[:-4]; lines = []
+    for file in sorted(glob.glob('parts/*.csv') + glob.glob('parts/sefaria/*.csv')):
+        i = os.path.basename(file)[:-4]; lines = []; at_sefaria = '/sefaria/' in file
         if i not in ids: problems.append(f'{file}: there is no sefer with the id "{i}" in books.csv')
         for r in table(file, ['part', 'name', 'page'], ['name', 'page']):
             if not r['name']: problems.append(f'{r["at"]}: the name is empty')
-            elif not re.fullmatch(r'[1-9]\d{0,4}', r['page']): problems.append(f'{r["at"]}: "page" must be the number of the page at the owner')
+            elif at_sefaria and not re.fullmatch(r"[A-Z][^|<>]{2,200}", r['page']): problems.append(f'{r["at"]}: "page" must be the address of the piece at Sefaria, such as Ramban on Genesis 6:9')
+            elif not at_sefaria and not re.fullmatch(r'[1-9]\d{0,4}', r['page']): problems.append(f'{r["at"]}: "page" must be the number of the page at the owner')
             else: lines.append('\t'.join(re.sub(r'\s+', ' ', r[k]) for k in ('part', 'name', 'page')))
         if i in shown and lines: parts.append((i, '\n'.join(lines)))
     if not problems and len(books) < 100: problems.append(f'Only {len(books)} seforim are left in the list. Was something deleted by mistake?')
