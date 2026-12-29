@@ -108,12 +108,13 @@ def publish():
         ids[i] = r['at']
         b = binding(r, ''); p = photo(r)
         if shown: books.append((i, r['name'], r['other_names'], r['shelf'], r['group'], b, p, r['opens'], r['volume'], len(books), number))
-    # Our own list of what is on which page. The app does not open at a page yet. HebrewBooks' address for one is the link above with the page as pgnum.
+    # Our own list of what is on which page. At Kvius the page is the number behind the address of the sefer. The app opens there
+    # since 1.8; it does not yet at HebrewBooks, whose address for a page is the link above with the page as pgnum.
     sections = []; shown = {b[0] for b in books}
     for r in table('sections.csv', ['book', 'name', 'page'], ['book', 'name', 'page']):
         if r['book'] not in ids: problems.append(f'{r["at"]}: there is no sefer with the id "{r["book"]}" in books.csv')
         if not r['name']: problems.append(f'{r["at"]}: the name is empty')
-        if not re.fullmatch(r'[1-9]\d{0,4}', r['page']): problems.append(f'{r["at"]}: "page" must be the number of the page in the scan'); continue
+        if not re.fullmatch(r'[1-9]\d{0,4}', r['page']): problems.append(f'{r["at"]}: "page" must be the number of the page at the owner'); continue
         if r['book'] in shown: sections.append((r['book'], r['name'], int(r['page']), len(sections)))
     if not problems and len(books) < 100: problems.append(f'Only {len(books)} seforim are left in the list. Was something deleted by mistake?')
     if problems:

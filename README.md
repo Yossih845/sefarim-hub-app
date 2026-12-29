@@ -27,8 +27,9 @@ Each line is one sefer. The lines stand in the same order as the seforim on the 
 
 **[shelves.csv](shelves.csv)** is the shelves themselves, from top to bottom: their names, colors and order. The binding `mixed` gives every sefer its own color.
 
-**[sections.csv](sections.csv)** is our own list of what is on which page, one line for each piece: `book` (the `id` of the sefer), `name`, and `page` (the page of the scan).
-It is published with the rest, but the app does not use it yet. HebrewBooks does have a link for a page, so a later version can.
+**[sections.csv](sections.csv)** is our own list of what is on which page, one line for each piece: `book` (the `id` of the sefer), `name`, and `page` (the number of the page at Kvius:
+`2` for `kvius.com/sefarim/<sefer>/2`). A sefer that is in it asks first which perek he wants. The Yerushalmi, the Tosefta and the Masechtos Ketanos are in it.
+You can change a name or a page here, and it publishes itself like the rest. The app does not use it yet for seforim at HebrewBooks.
 
 Every Monday the list also looks for new seforim at Kvius and puts them on their shelves, without their section of modern authors.
 
