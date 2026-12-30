@@ -36,6 +36,9 @@ chelek; `name` is the piece in it, such as the siman; `page` is as above. Withou
 
 **The folder [parts/sefaria](parts/sefaria)** is the same for the seforim from Sefaria. There `page` is the address of the piece at Sefaria, such as `Ibn Ezra on Genesis 6:9` or `Rashba on Berakhot 20a`.
 
+**[titlepages.csv](titlepages.csv)** is the שער בלאט: for a sefer that opens as type, which printed edition at HebrewBooks shows its title page. `book` is the `id` of the sefer and
+`opens` is `hebrewbooks:` and the number there. `name` is only for you to read. Change the number for another edition, or delete the line to take the button away.
+
 Every Monday the list also looks for new seforim at Kvius and puts them on their shelves, without their section of modern authors.
 
 `books.sqlite` and `books.json` are the last list for version 0.9 of the app, and no longer change.

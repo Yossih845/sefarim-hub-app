@@ -127,11 +127,20 @@ def publish():
             elif not at_sefaria and not re.fullmatch(r'[1-9]\d{0,4}', r['page']): problems.append(f'{r["at"]}: "page" must be the number of the page at the owner')
             else: lines.append('\t'.join(re.sub(r'\s+', ' ', r[k]) for k in ('part', 'name', 'page')))
         if i in shown and lines: parts.append((i, '\n'.join(lines)))
+    # The title page of a printed edition (שער בלאט), for the seforim that open as type: a link to the scan at HebrewBooks.
+    titles = []; have = set()
+    for r in table('titlepages.csv', ['name', 'book', 'opens'], ['book', 'opens']):
+        number = hebrewbooks(r['opens'])
+        if r['book'] not in ids: problems.append(f'{r["at"]}: there is no sefer with the id "{r["book"]}" in books.csv')
+        elif r['book'] in have: problems.append(f'{r["at"]}: this sefer has two title pages')
+        elif not number: problems.append(f'{r["at"]}: "opens" must be hebrewbooks: and the number of the sefer there, such as hebrewbooks:1344')
+        elif r['book'] in shown: titles.append((r['book'], HEBREWBOOKS.format(id=number)))
+        have.add(r['book'])
     if not problems and len(books) < 100: problems.append(f'Only {len(books)} seforim are left in the list. Was something deleted by mistake?')
     if problems:
         for p in problems[:30]: print('::error::' + p)
         sys.exit('Nothing was published. The tablet keeps the last good list.')
-    content = hashlib.sha256(repr((shelves, books, sections, parts)).encode()).hexdigest()[:16]
+    content = hashlib.sha256(repr((shelves, books, sections, parts, titles)).encode()).hexdigest()[:16]
     try: old = json.load(open('bookcase.json'))
     except Exception: old = {}
     if old.get('content') == content and os.path.exists('bookcase.sqlite'): print('Nothing changed on the shelves.'); return
@@ -144,13 +153,15 @@ def publish():
             hebrewbooks INTEGER); -- its number at HebrewBooks, where it is from there
         CREATE TABLE sections (book TEXT NOT NULL REFERENCES books(id), name TEXT NOT NULL, page INTEGER NOT NULL, place INTEGER NOT NULL);
         CREATE TABLE typed_sections (book TEXT NOT NULL REFERENCES books(id), name TEXT NOT NULL, page INTEGER NOT NULL, place INTEGER NOT NULL);
-        CREATE TABLE parts (book TEXT PRIMARY KEY REFERENCES books(id), list BLOB NOT NULL); -- lines of part, name, page with tabs between them, made small (zlib)''')
+        CREATE TABLE parts (book TEXT PRIMARY KEY REFERENCES books(id), list BLOB NOT NULL); -- lines of part, name, page with tabs between them, made small (zlib)
+        CREATE TABLE title_pages (book TEXT PRIMARY KEY REFERENCES books(id), opens TEXT NOT NULL); -- read since 1.12''')
     db.executemany('INSERT INTO shelves VALUES (?,?,?,?)', shelves); db.executemany('INSERT INTO books VALUES (?,?,?,?,?,?,?,?,?,?,?)', books)
     typed = {b[0] for b in books if b[7].startswith('sefaria:')}
     db.executemany('INSERT INTO sections VALUES (?,?,?,?)', [s for s in sections if s[0] not in typed])
     # Apart from the others: version 1.8 takes every page for one at Kvius. From 1.8.1 on the app reads both.
     db.executemany('INSERT INTO typed_sections VALUES (?,?,?,?)', [s for s in sections if s[0] in typed])
     db.executemany('INSERT INTO parts VALUES (?,?)', [(i, zlib.compress(text.encode(), 9)) for i, text in parts])
+    db.executemany('INSERT INTO title_pages VALUES (?,?)', titles)
     db.commit(); db.execute('VACUUM'); db.close()
     file = open('bookcase.sqlite', 'rb').read()
     json.dump({'content': content, 'sha256': hashlib.sha256(file).hexdigest(), 'size': len(file), 'books': len(books)}, open('bookcase.json', 'w'))
