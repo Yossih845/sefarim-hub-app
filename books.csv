@@ -1790,6 +1790,10 @@ name,shelf,volume,opens,group,show,binding,photo,id,other_names
 יורה דעה,halacha,,https://kvius.com/shulchan-aruch/yoreh-deah/1,שולחן ערוך,yes,,,shulchan-aruch-yoreh-deah-1,
 אבן העזר,halacha,,https://kvius.com/shulchan-aruch/even-haezer/1,שולחן ערוך,yes,,,shulchan-aruch-even-haezer-1,
 חושן משפט,halacha,,https://kvius.com/shulchan-aruch/choshen-mishpat/1,שולחן ערוך,yes,,,shulchan-aruch-choshen-mishpat-1,
+אורח חיים עם מפרשים,halacha,שולחן ערוך עם מפרשים,"sefaria:Shulchan Arukh, Orach Chayim 1",שולחן ערוך,yes,,,shulchan-aruch-mefarshim-orach-chayim,שולחן ערוך אורח חיים
+יורה דעה עם מפרשים,halacha,שולחן ערוך עם מפרשים,"sefaria:Shulchan Arukh, Yoreh De'ah 1",שולחן ערוך,yes,,,shulchan-aruch-mefarshim-yoreh-deah,שולחן ערוך יורה דעה
+אבן העזר עם מפרשים,halacha,שולחן ערוך עם מפרשים,"sefaria:Shulchan Arukh, Even HaEzer 1",שולחן ערוך,yes,,,shulchan-aruch-mefarshim-even-haezer,שולחן ערוך אבן העזר
+חושן משפט עם מפרשים,halacha,שולחן ערוך עם מפרשים,"sefaria:Shulchan Arukh, Choshen Mishpat 1",שולחן ערוך,yes,,,shulchan-aruch-mefarshim-choshen-mishpat,שולחן ערוך חושן משפט
 טור,halacha,,https://kvius.com/sefarim/tur,טור,yes,,,sefarim-tur,
 קיצור שלחן ערוך,halacha,,https://kvius.com/sefarim/kitzur-shulchan-arukh,אחרונים,yes,,,sefarim-kitzur-shulchan-arukh,
 חיי אדם,halacha,,https://kvius.com/sefarim/chayyei-adam,אחרונים,yes,,,sefarim-chayyei-adam,
