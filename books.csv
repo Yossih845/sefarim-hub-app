@@ -1919,7 +1919,7 @@ name,shelf,volume,opens,group,show,binding,photo,id,other_names
 דברי יואל חלק ו,chassidus,דברי יואל,hebrewbooks:21095,סאטמאר און סיגעט,yes,,,hebrewbooks-21095,
 דברי יואל חלק ז,chassidus,דברי יואל,hebrewbooks:21136,סאטמאר און סיגעט,yes,,,hebrewbooks-21136,
 דברי יואל חלק ח,chassidus,דברי יואל,hebrewbooks:21182,סאטמאר און סיגעט,yes,,,hebrewbooks-21182,
-עצי חיים על התורה,chassidus,,hebrewbooks:67692,סאטמאר און סיגעט,yes,,,hebrewbooks-67692,
+עצי חיים על התורה,chassidus,עצי חיים,hebrewbooks:67692,סאטמאר און סיגעט,yes,,,hebrewbooks-67692,
 הגדה של פסח ייטב פנים,chassidus,,hebrewbooks:11150,סאטמאר און סיגעט,yes,,,hebrewbooks-11150,
 נועם אלימלך,chassidus,,https://kvius.com/chassidus/noam-elimelech,ראשוני החסידות,yes,,,chassidus-noam-elimelech,
 קדושת לוי,chassidus,,https://kvius.com/chassidus/kedushas-levi,ראשוני החסידות,yes,,,chassidus-kedushas-levi,
@@ -1965,7 +1965,7 @@ name,shelf,volume,opens,group,show,binding,photo,id,other_names
 ערבי נחל,chassidus,,https://kvius.com/sefarim/arvei-nachal,אדמו״רים,yes,,,sefarim-arvei-nachal,
 אור לשמים,chassidus,,https://kvius.com/sefarim/ohr-lashamayim,אדמו״רים,yes,,,sefarim-ohr-lashamayim,
 דברי יחזקאל על התורה,chassidus,,hebrewbooks:67611,צאנז און פאפא,yes,,,hebrewbooks-67611,
-ערוגת הבושם על התורה בראשית שמות,chassidus,,hebrewbooks:39275,צאנז און פאפא,yes,,,hebrewbooks-39275,
+ערוגת הבושם על התורה בראשית שמות,chassidus,ערוגת הבושם על התורה,hebrewbooks:39275,צאנז און פאפא,yes,,,hebrewbooks-39275,
 ויגד יעקב חלק א,chassidus,ויגד יעקב,hebrewbooks:41452,צאנז און פאפא,yes,,,hebrewbooks-41452,
 ויגד יעקב חלק ב,chassidus,ויגד יעקב,hebrewbooks:41454,צאנז און פאפא,yes,,,hebrewbooks-41454,
 אילה שלוחה,chassidus,,hebrewbooks:3687,גאליציע און אונגארן,yes,,,hebrewbooks-3687,
@@ -2195,7 +2195,7 @@ name,shelf,volume,opens,group,show,binding,photo,id,other_names
 שו״ת חתם סופר,shut,,https://kvius.com/sefarim/responsa-chatam-sofer,מאתים שנה האחרונות,yes,,,sefarim-responsa-chatam-sofer,
 שו״ת אדמו״ר הזקן,shut,,https://chabadlibrary.org/books/3200000000,מאתים שנה האחרונות,yes,,,chabad-admur-hazaken-teshuvos,
 שו״ת צמח צדק,shut,,https://chabadlibrary.org/books/3800000000,מאתים שנה האחרונות,yes,,,chabad-tzemach-tzedek-teshuvos,
-תשובה מאהבה חלק א,shut,,https://kvius.com/sefarim/teshuva-meahava-part-i,מאתים שנה האחרונות,yes,,,sefarim-teshuva-meahava-part-i,
+תשובה מאהבה חלק א,shut,תשובה מאהבה,https://kvius.com/sefarim/teshuva-meahava-part-i,מאתים שנה האחרונות,yes,,,sefarim-teshuva-meahava-part-i,
 שואל ומשיב מהדורא קמא,shut,שואל ומשיב,https://kvius.com/sefarim/shoel-umeshiv-mahadura-i,מאתים שנה האחרונות,yes,,,sefarim-shoel-umeshiv-mahadura-i,
 שואל ומשיב מהדורא תנינא,shut,שואל ומשיב,https://kvius.com/sefarim/shoel-umeshiv-mahadura-ii,מאתים שנה האחרונות,yes,,,sefarim-shoel-umeshiv-mahadura-ii,
 שואל ומשיב מהדורא תליתאה,shut,שואל ומשיב,https://kvius.com/sefarim/shoel-umeshiv-mahadura-iii,מאתים שנה האחרונות,yes,,,sefarim-shoel-umeshiv-mahadura-iii,
@@ -2274,7 +2274,7 @@ name,shelf,volume,opens,group,show,binding,photo,id,other_names
 שו״ת עונג יום טוב,shut,,hebrewbooks:1104,מאתים שנה האחרונות,yes,,,hebrewbooks-1104,
 שו״ת חלקת יואב,shut,,hebrewbooks:9608,מאתים שנה האחרונות,yes,,,hebrewbooks-9608,
 שו״ת שבט סופר,shut,,hebrewbooks:1163,מאתים שנה האחרונות,yes,,,hebrewbooks-1163,
-שו״ת התעוררות תשובה חלק א,shut,,hebrewbooks:1769,מאתים שנה האחרונות,yes,,,hebrewbooks-1769,
+שו״ת התעוררות תשובה חלק א,shut,התעוררות תשובה,hebrewbooks:1769,מאתים שנה האחרונות,yes,,,hebrewbooks-1769,
 שו״ת עצי חיים,shut,,hebrewbooks:1216,מאתים שנה האחרונות,yes,,,hebrewbooks-1216,
 שו״ת חתן סופר,shut,שו״ת חתן סופר,hebrewbooks:1533,מאתים שנה האחרונות,yes,,,hebrewbooks-1533,
 שו״ת בית אפרים,shut,,hebrewbooks:642,מאתים שנה האחרונות,yes,,,hebrewbooks-642,
@@ -5710,3 +5710,398 @@ name,shelf,volume,opens,group,show,binding,photo,id,other_names
 פה אחד על הגדה,siddur,,"sefaria:Peh Echad on Pesach Haggadah, Magid, Ha Lachma Anya 3",הגדה און תפילות,yes,,,peh-echad-on-pesach-haggadah,
 זרוע ימין על הגדה,siddur,,"sefaria:Zeroa Yamin on Pesach Haggadah, Magid, Ha Lachma Anya 3",הגדה און תפילות,yes,,,zeroa-yamin-on-pesach-haggadah,
 נפתלי שבע רצון על הגדה,siddur,,"sefaria:Naftali Seva Ratzon on Pesach Haggadah, Kadesh 1",הגדה און תפילות,yes,,,naftali-seva-ratzon-on-pesach-haggadah,
+שו״ת פני יהושע,shut,,hebrewbooks:1452,אחרונים,yes,,,hebrewbooks-1452,יהושע מקראקא
+אך פרי תבואה,chassidus,,hebrewbooks:14365,גאליציע און אונגארן,yes,,,hebrewbooks-14365,צבי הירש מליסקא
+אגרא דפרקא,chassidus,,hebrewbooks:4680,גאליציע און אונגארן,yes,,,hebrewbooks-4680,צבי אלימלך מדינוב
+רגל ישרה,chassidus,,hebrewbooks:4759,גאליציע און אונגארן,yes,,,hebrewbooks-4759,צבי אלימלך מדינוב
+בוצינא דנהורא,chassidus,,hebrewbooks:43836,ראשוני החסידות,yes,,,hebrewbooks-43836,ברוך ממעזיבוז
+אור תורה (המגיד),chassidus,,hebrewbooks:15877,ראשוני החסידות,yes,,,hebrewbooks-15877,המגיד ממעזריטש
+לקוטי יקרים,chassidus,,hebrewbooks:24861,ראשוני החסידות,yes,,,hebrewbooks-24861,
+תורי זהב,chassidus,,hebrewbooks:21549,ראשוני החסידות,yes,,,hebrewbooks-21549,בנימין מזלאזיץ
+אהבת דודים,chassidus,,hebrewbooks:44410,ראשוני החסידות,yes,,,hebrewbooks-44410,בנימין מזלאזיץ
+תשואות חן,chassidus,,hebrewbooks:25016,ראשוני החסידות,yes,,,hebrewbooks-25016,גדליה מליניץ
+דברי משה,chassidus,,hebrewbooks:19660,ראשוני החסידות,yes,,,hebrewbooks-19660,משה מדאלינא
+שארית ישראל (ווילעדניק),chassidus,,hebrewbooks:43938,ראשוני החסידות,yes,,,hebrewbooks-43938,ישראל דוב מווילעדניק
+מבשר צדק,chassidus,,hebrewbooks:24879,ראשוני החסידות,yes,,,hebrewbooks-24879,ישכר בער מזלאטשוב
+היכל הברכה בראשית,chassidus,היכל הברכה,hebrewbooks:20632,גאליציע און אונגארן,yes,,,hebrewbooks-20632,יצחק אייזיק מקאמארנא
+היכל הברכה שמות,chassidus,היכל הברכה,hebrewbooks:20545,גאליציע און אונגארן,yes,,,hebrewbooks-20545,יצחק אייזיק מקאמארנא
+היכל הברכה ויקרא,chassidus,היכל הברכה,hebrewbooks:21283,גאליציע און אונגארן,yes,,,hebrewbooks-21283,יצחק אייזיק מקאמארנא
+היכל הברכה במדבר,chassidus,היכל הברכה,hebrewbooks:22167,גאליציע און אונגארן,yes,,,hebrewbooks-22167,יצחק אייזיק מקאמארנא
+היכל הברכה דברים,chassidus,היכל הברכה,hebrewbooks:20837,גאליציע און אונגארן,yes,,,hebrewbooks-20837,יצחק אייזיק מקאמארנא
+אוצר החיים חלק א,chassidus,אוצר החיים,hebrewbooks:53792,גאליציע און אונגארן,yes,,,hebrewbooks-53792,יצחק אייזיק מקאמארנא
+אוצר החיים חלק ב,chassidus,אוצר החיים,hebrewbooks:53157,גאליציע און אונגארן,yes,,,hebrewbooks-53157,יצחק אייזיק מקאמארנא
+אוצר החיים חלק ג,chassidus,אוצר החיים,hebrewbooks:53793,גאליציע און אונגארן,yes,,,hebrewbooks-53793,יצחק אייזיק מקאמארנא
+אוצר החיים חלק ד,chassidus,אוצר החיים,hebrewbooks:58198,גאליציע און אונגארן,yes,,,hebrewbooks-58198,יצחק אייזיק מקאמארנא
+זוהר חי בראשית א,chassidus,זוהר חי,hebrewbooks:20311,גאליציע און אונגארן,yes,,,hebrewbooks-20311,יצחק אייזיק מקאמארנא
+זוהר חי בראשית ב,chassidus,זוהר חי,hebrewbooks:21135,גאליציע און אונגארן,yes,,,hebrewbooks-21135,יצחק אייזיק מקאמארנא
+זוהר חי שמות א,chassidus,זוהר חי,hebrewbooks:21112,גאליציע און אונגארן,yes,,,hebrewbooks-21112,יצחק אייזיק מקאמארנא
+זוהר חי שמות ב,chassidus,זוהר חי,hebrewbooks:22459,גאליציע און אונגארן,yes,,,hebrewbooks-22459,יצחק אייזיק מקאמארנא
+זוהר חי ויקרא במדבר דברים,chassidus,זוהר חי,hebrewbooks:20388,גאליציע און אונגארן,yes,,,hebrewbooks-20388,יצחק אייזיק מקאמארנא
+מגן אברהם (טריסק) חלק א,chassidus,מגן אברהם (טריסק),hebrewbooks:65787,אדמו״רים,yes,,,hebrewbooks-65787,אברהם מטריסק
+מגן אברהם (טריסק) חלק ב,chassidus,מגן אברהם (טריסק),hebrewbooks:65788,אדמו״רים,yes,,,hebrewbooks-65788,אברהם מטריסק
+דברי ישראל,chassidus,,hebrewbooks:3307,פוילן,yes,,,hebrewbooks-3307,ישראל טויב ממאדזיץ
+אמרי יוסף בראשית,chassidus,אמרי יוסף,hebrewbooks:21822,גאליציע און אונגארן,yes,,,hebrewbooks-21822,יוסף מאיר ווייס מספינקא
+אמרי יוסף שמות,chassidus,אמרי יוסף,hebrewbooks:20152,גאליציע און אונגארן,yes,,,hebrewbooks-20152,יוסף מאיר ווייס מספינקא
+אמרי יוסף ויקרא,chassidus,אמרי יוסף,hebrewbooks:22328,גאליציע און אונגארן,yes,,,hebrewbooks-22328,יוסף מאיר ווייס מספינקא
+אמרי יוסף במדבר,chassidus,אמרי יוסף,hebrewbooks:20723,גאליציע און אונגארן,yes,,,hebrewbooks-20723,יוסף מאיר ווייס מספינקא
+אמרי יוסף דברים,chassidus,אמרי יוסף,hebrewbooks:22070,גאליציע און אונגארן,yes,,,hebrewbooks-22070,יוסף מאיר ווייס מספינקא
+אמרי יוסף מועדים חלק א,chassidus,אמרי יוסף,hebrewbooks:22656,גאליציע און אונגארן,yes,,,hebrewbooks-22656,יוסף מאיר ווייס מספינקא
+אמרי יוסף מועדים חלק ב,chassidus,אמרי יוסף,hebrewbooks:22653,גאליציע און אונגארן,yes,,,hebrewbooks-22653,יוסף מאיר ווייס מספינקא
+חקל יצחק,chassidus,,hebrewbooks:22276,גאליציע און אונגארן,yes,,,hebrewbooks-22276,יצחק אייזיק ווייס מספינקא
+לב שמח החדש,chassidus,,hebrewbooks:3743,גאליציע און אונגארן,yes,,,hebrewbooks-3743,חנוך העניך מאלעסק
+עטרת ישועה על התורה,chassidus,עטרת ישועה,hebrewbooks:35418,פוילן,yes,,,hebrewbooks-35418,יהושע מדזיקוב
+עטרת ישועה מועדים,chassidus,עטרת ישועה,hebrewbooks:35416,פוילן,yes,,,hebrewbooks-35416,יהושע מדזיקוב
+מנחם ציון,chassidus,,hebrewbooks:35701,ראשוני החסידות,yes,,,hebrewbooks-35701,מנחם מענדל מרימנוב
+תולדות אהרן,chassidus,,hebrewbooks:25003,ראשוני החסידות,yes,,,hebrewbooks-25003,אהרן מזיטאמיר
+ערוגת הבושם על התורה ויקרא במדבר דברים,chassidus,ערוגת הבושם על התורה,hebrewbooks:39276,גאליציע און אונגארן,yes,,,hebrewbooks-39276,משה גרינוואלד
+חוות דעת,halacha,,hebrewbooks:41157,אחרונים,yes,,,hebrewbooks-41157,יעקב מליסא
+דרך החיים,halacha,,hebrewbooks:40339,אחרונים,yes,,,hebrewbooks-40339,יעקב מליסא
+מקור חיים,halacha,,hebrewbooks:30645,אחרונים,yes,,,hebrewbooks-30645,יעקב מליסא
+פרי חדש,halacha,,hebrewbooks:8283,אחרונים,yes,,,hebrewbooks-8283,חזקיה די סילוא
+לבוש התכלת (אורח חיים א),halacha,הלבושים,hebrewbooks:14586,אחרונים,yes,,,hebrewbooks-14586,מרדכי יפה
+לבוש החור (אורח חיים ב),halacha,הלבושים,hebrewbooks:14585,אחרונים,yes,,,hebrewbooks-14585,מרדכי יפה
+לבוש עטרת זהב (יורה דעה),halacha,הלבושים,hebrewbooks:14587,אחרונים,yes,,,hebrewbooks-14587,מרדכי יפה
+לבוש הבוץ וארגמן (אבן העזר),halacha,הלבושים,hebrewbooks:24856,אחרונים,yes,,,hebrewbooks-24856,מרדכי יפה
+לבוש עיר שושן (חושן משפט),halacha,הלבושים,hebrewbooks:14588,אחרונים,yes,,,hebrewbooks-14588,מרדכי יפה
+שלחן עצי שטים,halacha,,hebrewbooks:8020,אחרונים,yes,,,hebrewbooks-8020,שלמה מחעלמא
+מרכבת המשנה חלק א,achronim,מרכבת המשנה,hebrewbooks:14646,רמב״ם · הקדמה,yes,,,hebrewbooks-14646,שלמה מחעלמא
+מרכבת המשנה חלק ב,achronim,מרכבת המשנה,hebrewbooks:14647,רמב״ם · הקדמה,yes,,,hebrewbooks-14647,שלמה מחעלמא
+תבואות שור,halacha,,hebrewbooks:41313,אחרונים,yes,,,hebrewbooks-41313,אלכסנדר סענדר שור
+סדרי טהרה,halacha,,hebrewbooks:37609,אחרונים,yes,,,hebrewbooks-37609,אלחנן אשכנזי
+מנחת שבת,halacha,,hebrewbooks:8935,אחרונים,yes,,,hebrewbooks-8935,שמואל הכהן בורשטיין
+מגן גבורים חלק א,halacha,מגן גבורים,hebrewbooks:7919,אחרונים,yes,,,hebrewbooks-7919,יוסף שאול נתנזון ורבי מרדכי זאב איטינגא
+מגן גבורים חלק ב,halacha,מגן גבורים,hebrewbooks:9312,אחרונים,yes,,,hebrewbooks-9312,יוסף שאול נתנזון ורבי מרדכי זאב איטינגא
+נחלת שבעה,halacha,,hebrewbooks:45560,אחרונים,yes,,,hebrewbooks-45560,שמואל הלוי
+גט פשוט,halacha,,hebrewbooks:8462,אחרונים,yes,,,hebrewbooks-8462,משה בן חביב
+דעת תורה אורח חיים חלק א,halacha,דעת תורה,hebrewbooks:41144,אחרונים,yes,,,hebrewbooks-41144,שלום מרדכי שוואדראן
+דעת תורה יורה דעה חלק א,halacha,דעת תורה,hebrewbooks:8099,אחרונים,yes,,,hebrewbooks-8099,שלום מרדכי שוואדראן
+דעת תורה יורה דעה חלק ב,halacha,דעת תורה,hebrewbooks:9193,אחרונים,yes,,,hebrewbooks-9193,שלום מרדכי שוואדראן
+כנסת הגדולה אורח חיים,halacha,כנסת הגדולה,hebrewbooks:9236,אחרונים,yes,,,hebrewbooks-9236,חיים בנבנשתי
+כנסת הגדולה יורה דעה חלק א,halacha,כנסת הגדולה,hebrewbooks:9316,אחרונים,yes,,,hebrewbooks-9316,חיים בנבנשתי
+כנסת הגדולה יורה דעה חלק ב,halacha,כנסת הגדולה,hebrewbooks:9317,אחרונים,yes,,,hebrewbooks-9317,חיים בנבנשתי
+כנסת הגדולה יורה דעה חלק ג,halacha,כנסת הגדולה,hebrewbooks:7879,אחרונים,yes,,,hebrewbooks-7879,חיים בנבנשתי
+כנסת הגדולה יורה דעה חלק ד,halacha,כנסת הגדולה,hebrewbooks:7876,אחרונים,yes,,,hebrewbooks-7876,חיים בנבנשתי
+כנסת הגדולה אבן העזר,halacha,כנסת הגדולה,hebrewbooks:9273,אחרונים,yes,,,hebrewbooks-9273,חיים בנבנשתי
+כנסת הגדולה חושן משפט מהדורא קמא,halacha,כנסת הגדולה,hebrewbooks:7877,אחרונים,yes,,,hebrewbooks-7877,חיים בנבנשתי
+כנסת הגדולה חושן משפט מהדורא בתרא א,halacha,כנסת הגדולה,hebrewbooks:9199,אחרונים,yes,,,hebrewbooks-9199,חיים בנבנשתי
+כנסת הגדולה חושן משפט מהדורא בתרא ב,halacha,כנסת הגדולה,hebrewbooks:7880,אחרונים,yes,,,hebrewbooks-7880,חיים בנבנשתי
+שבות יעקב,shut,,hebrewbooks:1519,אחרונים,yes,,,hebrewbooks-1519,יעקב ריישר
+פנים מאירות,shut,,hebrewbooks:1302,אחרונים,yes,,,hebrewbooks-1302,מאיר אייזנשטאט
+כנסת יחזקאל,shut,,hebrewbooks:947,אחרונים,yes,,,hebrewbooks-947,יחזקאל קאצנעלנבויגן
+עבודת הגרשוני,shut,,hebrewbooks:1464,אחרונים,yes,,,hebrewbooks-1464,גרשון אשכנזי
+צמח צדק הקדמון,shut,,hebrewbooks:43091,אחרונים,yes,,,hebrewbooks-43091,מנחם מענדל קראכמאל
+שו״ת מהר״ם לובלין,shut,,hebrewbooks:1937,אחרונים,yes,,,hebrewbooks-1937,מאיר מלובלין
+משאת בנימין,shut,,hebrewbooks:1954,אחרונים,yes,,,hebrewbooks-1954,בנימין אהרן סלוניק
+שארית יוסף,shut,,hebrewbooks:45211,אחרונים,yes,,,hebrewbooks-45211,יוסף כץ
+שו״ת מבי״ט,shut,,hebrewbooks:1384,אחרונים,yes,,,hebrewbooks-1384,משה מטראני
+שו״ת מהר״ם אלשקר,shut,,hebrewbooks:1168,אחרונים,yes,,,hebrewbooks-1168,משה אלשקר
+בנימין זאב,shut,,hebrewbooks:42369,אחרונים,yes,,,hebrewbooks-42369,בנימין זאב מארטא
+שו״ת רבי אליהו מזרחי,shut,,hebrewbooks:1233,אחרונים,yes,,,hebrewbooks-1233,אליהו מזרחי
+שו״ת מהרלב״ח,shut,,hebrewbooks:1199,אחרונים,yes,,,hebrewbooks-1199,לוי בן חביב
+גינת ורדים חלק א,shut,גינת ורדים,hebrewbooks:1640,אחרונים,yes,,,hebrewbooks-1640,אברהם הלוי
+גינת ורדים חלק ב,shut,גינת ורדים,hebrewbooks:1641,אחרונים,yes,,,hebrewbooks-1641,אברהם הלוי
+זכרון יוסף,shut,,hebrewbooks:560,אחרונים,yes,,,hebrewbooks-560,יוסף שטיינהארט
+אמונת שמואל,shut,,hebrewbooks:680,אחרונים,yes,,,hebrewbooks-680,אהרן שמואל קאידנובר
+תשובה מאהבה חלק ב,shut,תשובה מאהבה,hebrewbooks:1970,אחרונים,yes,,,hebrewbooks-1970,אלעזר פלעקלס
+תשובה מאהבה חלק ג,shut,תשובה מאהבה,hebrewbooks:19548,אחרונים,yes,,,hebrewbooks-19548,אלעזר פלעקלס
+חמדת שלמה,shut,,hebrewbooks:824,מאתים שנה האחרונות,yes,,,hebrewbooks-824,שלמה זלמן ליפשיץ
+פרי תבואה חלק א,shut,פרי תבואה,hebrewbooks:1313,אחרונים,yes,,,hebrewbooks-1313,יהודה ליב מרגליות
+פרי תבואה חלק ב,shut,פרי תבואה,hebrewbooks:19539,אחרונים,yes,,,hebrewbooks-19539,יהודה ליב מרגליות
+מעיל צדקה,shut,,hebrewbooks:1087,אחרונים,yes,,,hebrewbooks-1087,יונה לאנדסאפער
+ארבעה טורי אבן,shut,,hebrewbooks:40304,אחרונים,yes,,,hebrewbooks-40304,אלעזר רוקח
+בית שערים אורח חיים,shut,בית שערים,hebrewbooks:35105,מאתים שנה האחרונות,yes,,,hebrewbooks-35105,עמרם בלום
+בית שערים יורה דעה חלק א,shut,בית שערים,hebrewbooks:35107,מאתים שנה האחרונות,yes,,,hebrewbooks-35107,עמרם בלום
+בית שערים יורה דעה חלק ב,shut,בית שערים,hebrewbooks:35108,מאתים שנה האחרונות,yes,,,hebrewbooks-35108,עמרם בלום
+בית שערים סוגיות,shut,בית שערים,hebrewbooks:35106,מאתים שנה האחרונות,yes,,,hebrewbooks-35106,עמרם בלום
+שם אריה חלק א,shut,שם אריה,hebrewbooks:1409,מאתים שנה האחרונות,yes,,,hebrewbooks-1409,אריה ליבוש מזאסלוב
+שם אריה אבן העזר,shut,שם אריה,hebrewbooks:1410,מאתים שנה האחרונות,yes,,,hebrewbooks-1410,אריה ליבוש מזאסלוב
+שו״ת מהרי״ל דיסקין,shut,,hebrewbooks:1133,מאתים שנה האחרונות,yes,,,hebrewbooks-1133,יהושע ליב דיסקין
+זכר שמחה,shut,,hebrewbooks:1664,מאתים שנה האחרונות,yes,,,hebrewbooks-1664,שמחה באמבערגער
+ארץ צבי,shut,,hebrewbooks:606,מאתים שנה האחרונות,yes,,,hebrewbooks-606,אריה צבי פרומער
+חבצלת השרון חלק א,shut,חבצלת השרון,hebrewbooks:838,מאתים שנה האחרונות,yes,,,hebrewbooks-838,דוד מנחם מאניש באבד
+חבצלת השרון חלק ב,shut,חבצלת השרון,hebrewbooks:839,מאתים שנה האחרונות,yes,,,hebrewbooks-839,דוד מנחם מאניש באבד
+חבצלת השרון תנינא,shut,חבצלת השרון,hebrewbooks:840,מאתים שנה האחרונות,yes,,,hebrewbooks-840,דוד מנחם מאניש באבד
+שו״ת מראה יחזקאל,shut,,hebrewbooks:1689,מאתים שנה האחרונות,yes,,,hebrewbooks-1689,יחזקאל פאנעט
+זקן אהרן חלק א,shut,זקן אהרן,hebrewbooks:835,מאתים שנה האחרונות,yes,,,hebrewbooks-835,אהרן וואלקין
+זקן אהרן חלק ב,shut,זקן אהרן,hebrewbooks:834,מאתים שנה האחרונות,yes,,,hebrewbooks-834,אהרן וואלקין
+זכרון יהודה,shut,,hebrewbooks:747,מאתים שנה האחרונות,yes,,,hebrewbooks-747,יהודה גרינוואלד
+שו״ת התעוררות תשובה חלק ב-ד,shut,התעוררות תשובה,hebrewbooks:1770,מאתים שנה האחרונות,yes,,,hebrewbooks-1770,שמעון סופר
+שו״ת בית שלמה אבן העזר,shut,בית שלמה,hebrewbooks:56607,מאתים שנה האחרונות,yes,,,hebrewbooks-56607,שלמה דרימער
+עוללות אפרים,mussar,,hebrewbooks:11815,מוסר,yes,,,hebrewbooks-11815,שלמה אפרים לונטשיץ
+מעשה ה׳,achronim,,hebrewbooks:11777,על התורה,yes,,,hebrewbooks-11777,אליעזר אשכנזי
+זרע שמשון,achronim,,hebrewbooks:21094,על התורה,yes,,,hebrewbooks-21094,שמשון חיים נחמני
+שער בת רבים בראשית,achronim,שער בת רבים,hebrewbooks:39551,על התורה,yes,,,hebrewbooks-39551,חיים אריה ליב מידוואבנא
+שער בת רבים שמות,achronim,שער בת רבים,hebrewbooks:39552,על התורה,yes,,,hebrewbooks-39552,חיים אריה ליב מידוואבנא
+שער בת רבים ויקרא,achronim,שער בת רבים,hebrewbooks:39550,על התורה,yes,,,hebrewbooks-39550,חיים אריה ליב מידוואבנא
+שער בת רבים במדבר,achronim,שער בת רבים,hebrewbooks:39548,על התורה,yes,,,hebrewbooks-39548,חיים אריה ליב מידוואבנא
+שער בת רבים דברים,achronim,שער בת רבים,hebrewbooks:39549,על התורה,yes,,,hebrewbooks-39549,חיים אריה ליב מידוואבנא
+ילקוט ראובני,achronim,,hebrewbooks:42405,על התורה,yes,,,hebrewbooks-42405,ראובן הושקי כץ
+דרושי הצל״ח,mussar,,hebrewbooks:22242,מוסר,yes,,,hebrewbooks-22242,יחזקאל לנדא
+קול יעקב (דובנא),mussar,,hebrewbooks:34815,מוסר,yes,,,hebrewbooks-34815,יעקב קראנץ
+כוכב מיעקב,mussar,,hebrewbooks:64555,מוסר,yes,,,hebrewbooks-64555,יעקב קראנץ
+בינה לעתים,mussar,,hebrewbooks:30878,מוסר,yes,,,hebrewbooks-30878,עזריה פיגו
+מדרש תלפיות,mussar,,hebrewbooks:33215,מוסר,yes,,,hebrewbooks-33215,אליהו הכהן האיתמרי
+חידושי מהר״ם שיק חולין,achronim,,hebrewbooks:14871,על הש״ס,yes,,,hebrewbooks-14871,משה שיק
+חידושי רבי עקיבא איגר חלק ג,achronim,רבי עקיבא איגר,hebrewbooks:37274,על הש״ס,yes,,,hebrewbooks-37274,עקיבא איגר
+דרוש וחידוש חלק א,achronim,רבי עקיבא איגר,hebrewbooks:67621,על הש״ס,yes,,,hebrewbooks-67621,עקיבא איגר
+דרוש וחידוש חלק ב,achronim,רבי עקיבא איגר,hebrewbooks:14351,על הש״ס,yes,,,hebrewbooks-14351,עקיבא איגר
+טורי אבן,achronim,,hebrewbooks:14028,על הש״ס,yes,,,hebrewbooks-14028,"אריה ליב, בעל שאגת אריה"
+המקנה,achronim,,hebrewbooks:24628,על הש״ס,yes,,,hebrewbooks-24628,פנחס הורוויץ
+אבני מילואים,achronim,,hebrewbooks:1807,על הש״ס,yes,,,hebrewbooks-1807,אריה ליב הכהן
+מראות הצובאות,achronim,,hebrewbooks:8519,על הש״ס,yes,,,hebrewbooks-8519,משה זאב מביאליסטאק
+ברוך טעם,achronim,,hebrewbooks:37128,על הש״ס,yes,,,hebrewbooks-37128,ברוך פרענקל
+עצי ארזים,achronim,,hebrewbooks:8534,על הש״ס,yes,,,hebrewbooks-8534,נח חיים צבי ברלין
+אתוון דאורייתא,achronim,,hebrewbooks:14543,כללי הש״ס,yes,,,hebrewbooks-14543,יוסף ענגיל
+בית האוצר,achronim,,hebrewbooks:14063,כללי הש״ס,yes,,,hebrewbooks-14063,יוסף ענגיל
+גליוני הש״ס זרעים מועד,achronim,גליוני הש״ס,hebrewbooks:14059,כללי הש״ס,yes,,,hebrewbooks-14059,יוסף ענגיל
+גליוני הש״ס נשים נזיקין,achronim,גליוני הש״ס,hebrewbooks:22424,כללי הש״ס,yes,,,hebrewbooks-22424,יוסף ענגיל
+נחלת דוד בבא קמא בבא מציעא,achronim,,hebrewbooks:14754,על הש״ס,yes,,,hebrewbooks-14754,דוד טעביל
+לב טוב,mussar,,hebrewbooks:54687,אויף אידיש,yes,,,hebrewbooks-54687,יצחק מפוזנא
+שמחת הנפש,mussar,,hebrewbooks:44033,אויף אידיש,yes,,,hebrewbooks-44033,אלחנן הענלי קירכהאן
+סיפורי צדיקים החדש,mussar,,hebrewbooks:3631,סיפורי צדיקים,yes,,,hebrewbooks-3631,
+דברים ערבים חלק א,mussar,דברים ערבים,hebrewbooks:3654,סיפורי צדיקים,yes,,,hebrewbooks-3654,
+דברים ערבים חלק ב,mussar,דברים ערבים,hebrewbooks:3853,סיפורי צדיקים,yes,,,hebrewbooks-3853,
+שדי חמד חלק ג,halacha,שדי חמד,hebrewbooks:14154,אחרונים,yes,,,hebrewbooks-14154,חיים חזקיהו מדיני
+שדי חמד חלק ד,halacha,שדי חמד,hebrewbooks:14145,אחרונים,yes,,,hebrewbooks-14145,חיים חזקיהו מדיני
+שדי חמד חלק ה,halacha,שדי חמד,hebrewbooks:14150,אחרונים,yes,,,hebrewbooks-14150,חיים חזקיהו מדיני
+שדי חמד חלק ו,halacha,שדי חמד,hebrewbooks:14157,אחרונים,yes,,,hebrewbooks-14157,חיים חזקיהו מדיני
+קצות השלחן חלק ח,halacha,קצות השלחן,hebrewbooks:7727,אחרונים,yes,,,hebrewbooks-7727,אברהם חיים נאה
+רביד הזהב,achronim,,hebrewbooks:51386,על התורה,yes,,,hebrewbooks-51386,דוב בער טרייוויש
+מנחה בלולה,achronim,,hebrewbooks:19115,על התורה,yes,,,hebrewbooks-19115,אברהם מנחם פארטא
+צידה לדרך,achronim,,hebrewbooks:57972,על התורה,yes,,,hebrewbooks-57972,ישכר בער איילנבורג
+יריעות שלמה,achronim,,hebrewbooks:11727,על התורה,yes,,,hebrewbooks-11727,שלמה לוריא
+אגדת אליהו חלק א,achronim,אגדת אליהו,hebrewbooks:19425,על התורה,yes,,,hebrewbooks-19425,אליהו הכהן
+אגדת אליהו חלק ב,achronim,אגדת אליהו,hebrewbooks:19426,על התורה,yes,,,hebrewbooks-19426,אליהו הכהן
+חפץ ה׳,achronim,,hebrewbooks:14763,על התורה,yes,,,hebrewbooks-14763,חיים בן עטר
+מלא העומר בראשית,achronim,מלא העומר,hebrewbooks:41755,על התורה,yes,,,hebrewbooks-41755,אריה ליב צינץ
+מלא העומר שמות,achronim,מלא העומר,hebrewbooks:41758,על התורה,yes,,,hebrewbooks-41758,אריה ליב צינץ
+מלא העומר ויקרא,achronim,מלא העומר,hebrewbooks:41757,על התורה,yes,,,hebrewbooks-41757,אריה ליב צינץ
+מלא העומר במדבר,achronim,מלא העומר,hebrewbooks:41754,על התורה,yes,,,hebrewbooks-41754,אריה ליב צינץ
+מלא העומר דברים,achronim,מלא העומר,hebrewbooks:41756,על התורה,yes,,,hebrewbooks-41756,אריה ליב צינץ
+מלא העומר חמש מגילות,achronim,מלא העומר,hebrewbooks:3903,על התורה,yes,,,hebrewbooks-3903,אריה ליב צינץ
+נחלת בנימין,achronim,,hebrewbooks:6083,על התורה,yes,,,hebrewbooks-6083,בנימין זאב
+אגלי טל,achronim,,hebrewbooks:19930,על הש״ס,yes,,,hebrewbooks-19930,אברהם מסאכאטשוב
+לקח טוב,achronim,,hebrewbooks:21264,כללי הש״ס,yes,,,hebrewbooks-21264,יוסף ענגיל
+ציונים לתורה,achronim,,hebrewbooks:40656,כללי הש״ס,yes,,,hebrewbooks-40656,יוסף ענגיל
+עיון יעקב,achronim,,hebrewbooks:19438,על הש״ס,yes,,,hebrewbooks-19438,יעקב ריישער
+שושנים לדוד זרעים מועד נשים,achronim,שושנים לדוד,hebrewbooks:22630,משניות · זרעים,yes,,,hebrewbooks-22630,דוד פארדו
+שושנים לדוד נזיקין קדשים טהרות,achronim,שושנים לדוד,hebrewbooks:20135,משניות · נזיקין,yes,,,hebrewbooks-20135,דוד פארדו
+חסדי דוד זרעים מועד נשים,yerushalmi,חסדי דוד,hebrewbooks:19306,,yes,,,hebrewbooks-19306,דוד פארדו
+חסדי דוד נזיקין,yerushalmi,חסדי דוד,hebrewbooks:19519,,yes,,,hebrewbooks-19519,דוד פארדו
+חסדי דוד קדשים,yerushalmi,חסדי דוד,hebrewbooks:19520,,yes,,,hebrewbooks-19520,דוד פארדו
+חסדי דוד כלים אהלות,yerushalmi,חסדי דוד,hebrewbooks:21360,,yes,,,hebrewbooks-21360,דוד פארדו
+חסדי דוד נגעים פרה נדה,yerushalmi,חסדי דוד,hebrewbooks:21496,,yes,,,hebrewbooks-21496,דוד פארדו
+חסדי דוד מקואות טהרות,yerushalmi,חסדי דוד,hebrewbooks:21497,,yes,,,hebrewbooks-21497,דוד פארדו
+יעיר אזן,achronim,,hebrewbooks:6872,כללי הש״ס,yes,,,hebrewbooks-6872,חידא
+ככר לאדן,achronim,,hebrewbooks:19281,על הש״ס,yes,,,hebrewbooks-19281,חידא
+מים חיים,achronim,,hebrewbooks:22083,על הש״ס,yes,,,hebrewbooks-22083,חזקיה די סילוא
+ברכת הזבח,achronim,,hebrewbooks:19264,על הש״ס,yes,,,hebrewbooks-19264,אהרן שמואל קאידנאווער
+צאן קדשים,achronim,,hebrewbooks:37710,על הש״ס,yes,,,hebrewbooks-37710,אברהם חיים שור
+מקדש דוד חלק א-ב,achronim,מקדש דוד,hebrewbooks:14562,על הש״ס,yes,,,hebrewbooks-14562,דוד ראפאפארט
+מקדש דוד חלק ג-ד,achronim,מקדש דוד,hebrewbooks:14790,על הש״ס,yes,,,hebrewbooks-14790,דוד ראפאפארט
+יד המלך,achronim,,hebrewbooks:19408,רמב״ם · הקדמה,yes,,,hebrewbooks-19408,אלעזר לאנדא
+בני דוד,achronim,,hebrewbooks:90,רמב״ם · הקדמה,yes,,,hebrewbooks-90,דוד פאלקון (על הרמבם)
+שער אפרים,shut,,hebrewbooks:1405,אחרונים,yes,,,hebrewbooks-1405,אפרים הכהן
+ערך השלחן חלק א,halacha,ערך השלחן,hebrewbooks:7964,אחרונים,yes,,,hebrewbooks-7964,יצחק טייב
+ערך השלחן חלק ב,halacha,ערך השלחן,hebrewbooks:7965,אחרונים,yes,,,hebrewbooks-7965,יצחק טייב
+ערך השלחן חלק ג,halacha,ערך השלחן,hebrewbooks:7966,אחרונים,yes,,,hebrewbooks-7966,יצחק טייב
+ערך השלחן חלק ד,halacha,ערך השלחן,hebrewbooks:7967,אחרונים,yes,,,hebrewbooks-7967,יצחק טייב
+ערך השלחן חלק ה-ו,halacha,ערך השלחן,hebrewbooks:7968,אחרונים,yes,,,hebrewbooks-7968,יצחק טייב
+לחם ושמלה,halacha,,hebrewbooks:8197,אחרונים,yes,,,hebrewbooks-8197,שלמה גאנצפריד
+מנחת יעקב,halacha,,hebrewbooks:41202,אחרונים,yes,,,hebrewbooks-41202,יעקב ריישער
+מור וקציעה חלק א,halacha,מור וקציעה,hebrewbooks:7920,אחרונים,yes,,,hebrewbooks-7920,יעקב עמדין
+מור וקציעה חלק ב,halacha,מור וקציעה,hebrewbooks:7921,אחרונים,yes,,,hebrewbooks-7921,יעקב עמדין
+שלמת חיים,shut,,hebrewbooks:46247,מאתים שנה האחרונות,yes,,,hebrewbooks-46247,יוסף חיים זאנענפעלד
+תהלה לדוד אורח חיים,halacha,תהלה לדוד,hebrewbooks:41314,אחרונים,yes,,,hebrewbooks-41314,דוד ארטענבערג
+תהלה לדוד הלכות שבת,halacha,תהלה לדוד,hebrewbooks:41315,אחרונים,yes,,,hebrewbooks-41315,דוד ארטענבערג
+תהלה לדוד על ד׳ חלקי שולחן ערוך,halacha,תהלה לדוד,hebrewbooks:8003,אחרונים,yes,,,hebrewbooks-8003,דוד ארטענבערג
+מנחת פתים אורח חיים,halacha,מנחת פתים,hebrewbooks:37527,אחרונים,yes,,,hebrewbooks-37527,מאיר אריק
+מנחת פתים יורה דעה,halacha,מנחת פתים,hebrewbooks:8233,אחרונים,yes,,,hebrewbooks-8233,מאיר אריק
+טל תורה,halacha,,hebrewbooks:30728,אחרונים,yes,,,hebrewbooks-30728,מאיר אריק
+פאת השלחן,halacha,פאת השלחן,hebrewbooks:37666,ארץ ישראל,yes,,,hebrewbooks-37666,ישראל משקלאוו
+פאת השלחן הלכות שביעית,halacha,פאת השלחן,hebrewbooks:7421,ארץ ישראל,yes,,,hebrewbooks-7421,ישראל משקלאוו
+תורת חסד חלק א,shut,תורת חסד,hebrewbooks:1739,מאתים שנה האחרונות,yes,,,hebrewbooks-1739,שניאור זלמן מלובלין
+תורת חסד חלק ב,shut,תורת חסד,hebrewbooks:1740,מאתים שנה האחרונות,yes,,,hebrewbooks-1740,שניאור זלמן מלובלין
+גילוי דעת,halacha,,hebrewbooks:37148,אחרונים,yes,,,hebrewbooks-37148,שלום מרדכי שוואדראן
+זוכר הברית,halacha,,hebrewbooks:8128,מנהגים וזמנים,yes,,,hebrewbooks-8128,אשר גרינוואלד
+משמרת שלום,halacha,,hebrewbooks:8944,מנהגים וזמנים,yes,,,hebrewbooks-8944,שלום פערלאוו מקאידינאוו
+שיורי ברכה,halacha,,hebrewbooks:7733,אחרונים,yes,,,hebrewbooks-7733,חידא
+טוב עין,halacha,,hebrewbooks:1920,אחרונים,yes,,,hebrewbooks-1920,חידא
+שו״ת לחם שלמה אורח חיים,shut,שו״ת לחם שלמה,hebrewbooks:785,מאתים שנה האחרונות,yes,,,hebrewbooks-785,שלמה זלמן עהרנרייך
+שו״ת לחם שלמה יורה דעה,shut,שו״ת לחם שלמה,hebrewbooks:784,מאתים שנה האחרונות,yes,,,hebrewbooks-784,שלמה זלמן עהרנרייך
+שו״ת לחם שלמה אבן העזר,shut,שו״ת לחם שלמה,hebrewbooks:20317,מאתים שנה האחרונות,yes,,,hebrewbooks-20317,שלמה זלמן עהרנרייך
+שו״ת חוט השני,shut,,hebrewbooks:45193,אחרונים,yes,,,hebrewbooks-45193,יאיר חיים בכרך
+שו״ת צבי תפארת,shut,,hebrewbooks:1720,מאתים שנה האחרונות,yes,,,hebrewbooks-1720,צבי הירש שפירא
+שו״ת עטרת חכמים,shut,,hebrewbooks:67686,מאתים שנה האחרונות,yes,,,hebrewbooks-67686,ברוך פרענקל תאומים
+שו״ת פרי יצחק,shut,,hebrewbooks:1115,מאתים שנה האחרונות,yes,,,hebrewbooks-1115,יצחק בלאזער
+שו״ת מהרי״ט צהלון,shut,,hebrewbooks:1144,אחרונים,yes,,,hebrewbooks-1144,יום טוב צהלון
+שו״ת מהר״ם אלשיך,shut,,hebrewbooks:1840,אחרונים,yes,,,hebrewbooks-1840,משה אלשיך
+שו״ת אהלי תם,shut,,hebrewbooks:22523,אחרונים,yes,,,hebrewbooks-22523,יעקב תם אבן יחייא
+שו״ת בעי חיי חושן משפט חלק א,shut,שו״ת בעי חיי,hebrewbooks:623,אחרונים,yes,,,hebrewbooks-623,חיים בנבנשתי
+שו״ת בעי חיי חושן משפט חלק ב,shut,שו״ת בעי חיי,hebrewbooks:622,אחרונים,yes,,,hebrewbooks-622,חיים בנבנשתי
+שו״ת בעי חיי יורה דעה אבן העזר,shut,שו״ת בעי חיי,hebrewbooks:624,אחרונים,yes,,,hebrewbooks-624,חיים בנבנשתי
+שו״ת נחפה בכסף חלק א,shut,שו״ת נחפה בכסף,hebrewbooks:1317,אחרונים,yes,,,hebrewbooks-1317,יונה נבון
+שו״ת נחפה בכסף חלק ב,shut,שו״ת נחפה בכסף,hebrewbooks:1318,אחרונים,yes,,,hebrewbooks-1318,יונה נבון
+שו״ת מכתם לדוד,shut,,hebrewbooks:1050,אחרונים,yes,,,hebrewbooks-1050,דוד פארדו
+שו״ת קרית חנה דוד חלק א,shut,שו״ת קרית חנה דוד,hebrewbooks:1281,אחרונים,yes,,,hebrewbooks-1281,דוד הכהן סקלי
+שו״ת קרית חנה דוד חלק ב,shut,שו״ת קרית חנה דוד,hebrewbooks:1282,אחרונים,yes,,,hebrewbooks-1282,דוד הכהן סקלי
+שו״ת שמש צדקה חלק א,shut,שו״ת שמש צדקה,hebrewbooks:1186,אחרונים,yes,,,hebrewbooks-1186,שמשון מורפורגו
+שו״ת שמש צדקה חלק ב,shut,שו״ת שמש צדקה,hebrewbooks:45682,אחרונים,yes,,,hebrewbooks-45682,שמשון מורפורגו
+שו״ת תורה לשמה,shut,,hebrewbooks:15114,מאתים שנה האחרונות,yes,,,hebrewbooks-15114,יוסף חיים מבגדאד
+לקוטי אמרים (וויטעפסק),chassidus,,hebrewbooks:3709,ראשוני החסידות,yes,,,hebrewbooks-3709,מנחם מענדל מוויטעפסק
+תפארת עוזיאל,chassidus,,hebrewbooks:37923,ראשוני החסידות,yes,,,hebrewbooks-37923,עוזיאל מייזליש
+עץ הדעת טוב שבת,chassidus,עץ הדעת טוב,hebrewbooks:14841,ראשוני החסידות,yes,,,hebrewbooks-14841,עוזיאל מייזליש
+עץ הדעת טוב כתובות,chassidus,עץ הדעת טוב,hebrewbooks:37648,ראשוני החסידות,yes,,,hebrewbooks-37648,עוזיאל מייזליש
+בינת משה,chassidus,,hebrewbooks:3608,פוילן,yes,,,hebrewbooks-3608,משה אליקים בריעה מקאזניץ
+קהלת משה,chassidus,,hebrewbooks:3847,פוילן,yes,,,hebrewbooks-3847,משה אליקים בריעה מקאזניץ
+אמרי ברוך (וויזניץ),chassidus,,hebrewbooks:35572,גאליציע און אונגארן,yes,,,hebrewbooks-35572,ברוך מוויזניץ
+אמרי חיים חלק א,chassidus,אמרי חיים,hebrewbooks:35573,גאליציע און אונגארן,yes,,,hebrewbooks-35573,חיים מאיר מוויזניץ
+אמרי חיים חלק ב,chassidus,אמרי חיים,hebrewbooks:35574,גאליציע און אונגארן,yes,,,hebrewbooks-35574,חיים מאיר מוויזניץ
+אמרי חיים חלק ג,chassidus,אמרי חיים,hebrewbooks:35575,גאליציע און אונגארן,yes,,,hebrewbooks-35575,חיים מאיר מוויזניץ
+סור מרע ועשה טוב,chassidus,,hebrewbooks:4769,ראשוני החסידות,yes,,,hebrewbooks-4769,צבי הירש מזידיטשוב
+פרי קודש הילולים,chassidus,,hebrewbooks:34638,ראשוני החסידות,yes,,,hebrewbooks-34638,צבי הירש מזידיטשוב
+נתיב מצותיך,chassidus,,hebrewbooks:67683,גאליציע און אונגארן,yes,,,hebrewbooks-67683,יצחק אייזיק מקאמארנא
+דברי שמואל,chassidus,,hebrewbooks:153,ראשוני החסידות,yes,,,hebrewbooks-153,שמואל שמעלקא מניקלשבורג
+נזיר השם,chassidus,,hebrewbooks:8520,ראשוני החסידות,yes,,,hebrewbooks-8520,שמואל שמעלקא מניקלשבורג
+אור החכמה,chassidus,,hebrewbooks:24751,ראשוני החסידות,yes,,,hebrewbooks-24751,אורי פייבל
+פתגמין קדישין,chassidus,,hebrewbooks:40466,אדמו״רים,yes,,,hebrewbooks-40466,
+סמיכת חכמים,mussar,,hebrewbooks:20141,מוסר,yes,,,hebrewbooks-20141,נפתלי כץ
+ברכת ה׳ (קדושה וברכה),mussar,,hebrewbooks:6080,מוסר,yes,,,hebrewbooks-6080,נפתלי כץ
+יסוד יוסף,mussar,,hebrewbooks:68562,מוסר,yes,,,hebrewbooks-68562,יוסף מדובנא
+צדה לדרך,mussar,,hebrewbooks:11852,מוסר,yes,,,hebrewbooks-11852,מנחם בן זרח
+אגרת הטיול,mussar,,hebrewbooks:38261,מוסר,yes,,,hebrewbooks-38261,חיים בר בצלאל
+עמודי שמים חלק א,mussar,עמודי שמים,hebrewbooks:19725,מוסר,yes,,,hebrewbooks-19725,יעקב עמדין
+עמודי שמים חלק ב,mussar,עמודי שמים,hebrewbooks:19724,מוסר,yes,,,hebrewbooks-19724,יעקב עמדין
+עמודי שמים חלק ג,mussar,עמודי שמים,hebrewbooks:23725,מוסר,yes,,,hebrewbooks-23725,יעקב עמדין
+בית מדות,mussar,,hebrewbooks:30857,מוסר,yes,,,hebrewbooks-30857,יהודה ליב מרגליות
+חתם סופר דרשות חלק ג,achronim,חתם סופר דרשות,hebrewbooks:41434,על התורה,yes,,,hebrewbooks-41434,משה סופר
+קול בוכים,mussar,,hebrewbooks:11854,מוסר,yes,,,hebrewbooks-11854,אברהם גאלאנטי
+נפוצות יהודה,mussar,,hebrewbooks:6084,מוסר,yes,,,hebrewbooks-6084,יהודה מוסקאטו
+מגיד תעלומה,mussar,,hebrewbooks:4730,מוסר,yes,,,hebrewbooks-4730,צבי אלימלך מדינוב
+עץ אבות,mussar,,hebrewbooks:45093,מוסר,yes,,,hebrewbooks-45093,יעקב עמדין
+לב אבות,mussar,,hebrewbooks:5325,מוסר,yes,,,hebrewbooks-5325,שלמה הלוי
+אוצרות חיים,kabbalah,,hebrewbooks:44605,עוד ספרים,yes,,,hebrewbooks-44605,חיים וויטאל
+יונת אלם,kabbalah,,hebrewbooks:7366,עוד ספרים,yes,,,hebrewbooks-7366,מנחם עזריה מפאנו
+יושר לבב,kabbalah,,hebrewbooks:7142,עוד ספרים,yes,,,hebrewbooks-7142,עמנואל חי ריקי
+אדיר במרום,kabbalah,אדיר במרום,hebrewbooks:51247,עוד ספרים,yes,,,hebrewbooks-51247,רמחל
+אדיר במרום חלק ב,kabbalah,אדיר במרום,hebrewbooks:51258,עוד ספרים,yes,,,hebrewbooks-51258,רמחל
+פתחי שערים חלק א,kabbalah,פתחי שערים,hebrewbooks:34671,עוד ספרים,yes,,,hebrewbooks-34671,יצחק אייזיק חבר
+פתחי שערים חלק ב,kabbalah,פתחי שערים,hebrewbooks:34672,עוד ספרים,yes,,,hebrewbooks-34672,יצחק אייזיק חבר
+שער גן עדן,kabbalah,,hebrewbooks:7346,עוד ספרים,yes,,,hebrewbooks-7346,יעקב קאפל ממעזריטש
+קרנים,kabbalah,,hebrewbooks:7410,עוד ספרים,yes,,,hebrewbooks-7410,אהרן מקארדינא
+מאורות נתן,kabbalah,,hebrewbooks:7128,עוד ספרים,yes,,,hebrewbooks-7128,מאיר פאפירש
+"אור הישר, אור צדיקים",kabbalah,,hebrewbooks:31294,עוד ספרים,yes,,,hebrewbooks-31294,מאיר פאפירש
+ברית מנוחה,kabbalah,,hebrewbooks:23938,עוד ספרים,yes,,,hebrewbooks-23938,אברהם מרימון
+שושן סודות,kabbalah,,hebrewbooks:19655,עוד ספרים,yes,,,hebrewbooks-19655,משה בר יעקב מקיוב
+מגן דוד,kabbalah,,hebrewbooks:33158,עוד ספרים,yes,,,hebrewbooks-33158,דוד בן זמרא
+סודי רזיא,kabbalah,,hebrewbooks:39230,עוד ספרים,yes,,,hebrewbooks-39230,אלעזר מווירמייזא
+ספר הפליאה,kabbalah,,hebrewbooks:6355,עוד ספרים,yes,,,hebrewbooks-6355,
+סידור תפלת נהורא,siddur,,hebrewbooks:30720,סידור,yes,,,hebrewbooks-30720,
+סידור צלותא דאברהם חלק א,siddur,סידור צלותא דאברהם,hebrewbooks:20312,סידור,yes,,,hebrewbooks-20312,אברהם מטשעכנאוו
+סידור צלותא דאברהם חלק ב,siddur,סידור צלותא דאברהם,hebrewbooks:20313,סידור,yes,,,hebrewbooks-20313,אברהם מטשעכנאוו
+שערי ציון,siddur,,hebrewbooks:52599,סידור,yes,,,hebrewbooks-52599,נתן נטע הנובר
+זמירות ישראל,siddur,,hebrewbooks:45788,זמירות און פיוטים,yes,,,hebrewbooks-45788,ישראל נאגארא
+סדר תהלים ומעמדות,siddur,,hebrewbooks:42753,סידור,yes,,,hebrewbooks-42753,
+הגדת אמרי שפר,siddur,,hebrewbooks:59384,הגדה און תפילות,yes,,,hebrewbooks-59384,נציב
+הגדת בעל דברי חיים,siddur,,hebrewbooks:11096,הגדה און תפילות,yes,,,hebrewbooks-11096,חיים מצאנז
+הגדה גבורות ה׳ (מהר״ל),siddur,,hebrewbooks:10757,הגדה און תפילות,yes,,,hebrewbooks-10757,
+קהל חסידים החדש,mussar,,hebrewbooks:43712,סיפורי צדיקים,yes,,,hebrewbooks-43712,
+דור דעה (חסידות),mussar,דור דעה,hebrewbooks:3308,קורות הדורות,yes,,,hebrewbooks-3308,יקותיאל אריה קאמעלהאר
+דור דעה (גאוני בתראי),mussar,דור דעה,hebrewbooks:46719,קורות הדורות,yes,,,hebrewbooks-46719,יקותיאל אריה קאמעלהאר
+תולדות אדם חלק א,mussar,תולדות אדם,hebrewbooks:46835,קורות הדורות,yes,,,hebrewbooks-46835,יחזקאל פייבל
+תולדות אדם חלק ב,mussar,תולדות אדם,hebrewbooks:46836,קורות הדורות,yes,,,hebrewbooks-46836,יחזקאל פייבל
+עליות אליהו,mussar,,hebrewbooks:46776,קורות הדורות,yes,,,hebrewbooks-46776,יהושע העשיל לעווין (אויף דעם ווילנער גאון)
+חוט המשולש,mussar,חוט המשולש,hebrewbooks:29069,קורות הדורות,yes,,,hebrewbooks-29069,שלמה סופר (אויף דעם חתם סופר)
+חוט המשולש חלק ב,mussar,חוט המשולש,hebrewbooks:29070,קורות הדורות,yes,,,hebrewbooks-29070,שלמה סופר (אויף דעם חתם סופר)
+אגרות סופרים,mussar,,hebrewbooks:44152,קורות הדורות,yes,,,hebrewbooks-44152,שלמה סופר
+שמן הטוב,mussar,,hebrewbooks:50691,סיפורי צדיקים,yes,,,hebrewbooks-50691,שמואל שמעלקא מניקלשבורג
+זכרון טוב,mussar,,hebrewbooks:3884,סיפורי צדיקים,yes,,,hebrewbooks-3884,
+כרם ישראל,mussar,,hebrewbooks:3636,סיפורי צדיקים,yes,,,hebrewbooks-3636,
+נפלאות הסבא קדישא חלק א,mussar,נפלאות הסבא קדישא,hebrewbooks:3715,סיפורי צדיקים,yes,,,hebrewbooks-3715,
+נפלאות הסבא קדישא חלק ב,mussar,נפלאות הסבא קדישא,hebrewbooks:3716,סיפורי צדיקים,yes,,,hebrewbooks-3716,
+נפלאות חדשות,mussar,,hebrewbooks:3628,סיפורי צדיקים,yes,,,hebrewbooks-3628,
+נפלאות המגיד,mussar,,hebrewbooks:43359,סיפורי צדיקים,yes,,,hebrewbooks-43359,
+עולת חודש חלק א,shut,עולת חודש,hebrewbooks:6123,אחרונים,yes,,,hebrewbooks-6123,אלעזר פלעקלס
+עולת חודש חלק ב,shut,עולת חודש,hebrewbooks:6124,אחרונים,yes,,,hebrewbooks-6124,אלעזר פלעקלס
+עולת חודש חלק ג,shut,עולת חודש,hebrewbooks:6125,אחרונים,yes,,,hebrewbooks-6125,אלעזר פלעקלס
+שו״ת שב יעקב חלק א,shut,שו״ת שב יעקב,hebrewbooks:67713,אחרונים,yes,,,hebrewbooks-67713,יעקב כהן פאפערש
+שו״ת שב יעקב חלק ב,shut,שו״ת שב יעקב,hebrewbooks:57955,אחרונים,yes,,,hebrewbooks-57955,יעקב כהן פאפערש
+לחמי תודה,shut,,hebrewbooks:7451,אחרונים,yes,,,hebrewbooks-7451,צבי הירש הורוויץ
+מאיר נתיבים,shut,,hebrewbooks:1836,אחרונים,yes,,,hebrewbooks-1836,מאיר מרגליות
+אור עולם (מרגליות),kabbalah,,hebrewbooks:24590,עוד ספרים,yes,,,hebrewbooks-24590,מאיר מרגליות
+נחל יצחק חלק א,halacha,נחל יצחק,hebrewbooks:8638,אחרונים,yes,,,hebrewbooks-8638,יצחק אלחנן ספעקטאר
+נחל יצחק חלק ב,halacha,נחל יצחק,hebrewbooks:8639,אחרונים,yes,,,hebrewbooks-8639,יצחק אלחנן ספעקטאר
+ברכת רצ״ה,shut,,hebrewbooks:57991,מאתים שנה האחרונות,yes,,,hebrewbooks-57991,צבי הירש ארנשטיין
+שו״ת מים עמוקים,shut,,hebrewbooks:1962,אחרונים,yes,,,hebrewbooks-1962,אליהו מזרחי
+שו״ת מהר״ם מרוטנבורג חלק א,teshuvos,שו״ת מהר״ם מרוטנבורג,hebrewbooks:1136,ראשונים,yes,,,hebrewbooks-1136,
+שו״ת מהר״ם מרוטנבורג חלק ב,teshuvos,שו״ת מהר״ם מרוטנבורג,hebrewbooks:1137,ראשונים,yes,,,hebrewbooks-1137,
+שו״ת מהר״ם מרוטנבורג דפוס פראג,teshuvos,שו״ת מהר״ם מרוטנבורג,hebrewbooks:11624,ראשונים,yes,,,hebrewbooks-11624,
+שו״ת מהר״ם מרוטנבורג דפוס קרימונה,teshuvos,שו״ת מהר״ם מרוטנבורג,hebrewbooks:11877,ראשונים,yes,,,hebrewbooks-11877,
+ערך ש״י אורח חיים,shut,ערך ש״י,hebrewbooks:8539,מאתים שנה האחרונות,yes,,,hebrewbooks-8539,שלמה יהודה טאבאק
+ערך ש״י יורה דעה,shut,ערך ש״י,hebrewbooks:67697,מאתים שנה האחרונות,yes,,,hebrewbooks-67697,שלמה יהודה טאבאק
+ערך ש״י אבן העזר א,shut,ערך ש״י,hebrewbooks:8535,מאתים שנה האחרונות,yes,,,hebrewbooks-8535,שלמה יהודה טאבאק
+ערך ש״י אבן העזר ב,shut,ערך ש״י,hebrewbooks:8536,מאתים שנה האחרונות,yes,,,hebrewbooks-8536,שלמה יהודה טאבאק
+ערך ש״י חושן משפט,shut,ערך ש״י,hebrewbooks:8537,מאתים שנה האחרונות,yes,,,hebrewbooks-8537,שלמה יהודה טאבאק
+ערך ש״י חידושי הש״ס,shut,ערך ש״י,hebrewbooks:41036,מאתים שנה האחרונות,yes,,,hebrewbooks-41036,שלמה יהודה טאבאק
+שו״ת אבני צדק (פאנעט),shut,,hebrewbooks:1028,מאתים שנה האחרונות,yes,,,hebrewbooks-1028,מנחם מענדל פאנעט
+מעגלי צדק חלק א,chassidus,מעגלי צדק,hebrewbooks:33841,גאליציע און אונגארן,yes,,,hebrewbooks-33841,מנחם מענדל פאנעט
+מעגלי צדק חלק ב,chassidus,מעגלי צדק,hebrewbooks:33842,גאליציע און אונגארן,yes,,,hebrewbooks-33842,מנחם מענדל פאנעט
+שערי צדק (פאנעט) חלק א,shut,שערי צדק (פאנעט),hebrewbooks:9207,מאתים שנה האחרונות,yes,,,hebrewbooks-9207,מנחם מענדל פאנעט
+שערי צדק (פאנעט) חלק ב,shut,שערי צדק (פאנעט),hebrewbooks:9205,מאתים שנה האחרונות,yes,,,hebrewbooks-9205,מנחם מענדל פאנעט
+באר שמואל,shut,,hebrewbooks:1035,מאתים שנה האחרונות,yes,,,hebrewbooks-1035,שמואל ראזענבערג
+דברי מהרי״א,shut,,hebrewbooks:31712,מאתים שנה האחרונות,yes,,,hebrewbooks-31712,יהודה אסאד
+ליקוטי חבר בן חיים חלק א,achronim,ליקוטי חבר בן חיים,hebrewbooks:21653,על התורה,yes,,,hebrewbooks-21653,חזקיה פייוויל פלוית
+ליקוטי חבר בן חיים חלק ב,achronim,ליקוטי חבר בן חיים,hebrewbooks:21652,על התורה,yes,,,hebrewbooks-21652,חזקיה פייוויל פלוית
+ליקוטי חבר בן חיים חלק ג,achronim,ליקוטי חבר בן חיים,hebrewbooks:21650,על התורה,yes,,,hebrewbooks-21650,חזקיה פייוויל פלוית
+ליקוטי חבר בן חיים חלק ד,achronim,ליקוטי חבר בן חיים,hebrewbooks:21654,על התורה,yes,,,hebrewbooks-21654,חזקיה פייוויל פלוית
+ליקוטי חבר בן חיים חלק ה,achronim,ליקוטי חבר בן חיים,hebrewbooks:21843,על התורה,yes,,,hebrewbooks-21843,חזקיה פייוויל פלוית
+ליקוטי חבר בן חיים חלק ו,achronim,ליקוטי חבר בן חיים,hebrewbooks:21842,על התורה,yes,,,hebrewbooks-21842,חזקיה פייוויל פלוית
+ליקוטי חבר בן חיים חלק ז,achronim,ליקוטי חבר בן חיים,hebrewbooks:21841,על התורה,yes,,,hebrewbooks-21841,חזקיה פייוויל פלוית
+ליקוטי חבר בן חיים חלק ח,achronim,ליקוטי חבר בן חיים,hebrewbooks:21844,על התורה,yes,,,hebrewbooks-21844,חזקיה פייוויל פלוית
+ליקוטי חבר בן חיים חלק ט,achronim,ליקוטי חבר בן חיים,hebrewbooks:22013,על התורה,yes,,,hebrewbooks-22013,חזקיה פייוויל פלוית
+ליקוטי חבר בן חיים חלק י,achronim,ליקוטי חבר בן חיים,hebrewbooks:22012,על התורה,yes,,,hebrewbooks-22012,חזקיה פייוויל פלוית
+ליקוטי חבר בן חיים חלק יא,achronim,ליקוטי חבר בן חיים,hebrewbooks:20787,על התורה,yes,,,hebrewbooks-20787,חזקיה פייוויל פלוית
+עצי חיים על המועדים,chassidus,עצי חיים,hebrewbooks:67691,סאטמאר און סיגעט,yes,,,hebrewbooks-67691,חיים צבי טייטלבוים
+כתב סופר על הש״ס סוגיות,achronim,כתב סופר על הש״ס,hebrewbooks:37380,על הש״ס,yes,,,hebrewbooks-37380,אברהם שמואל בנימין סופר
+כתב סופר על הש״ס סוגיות (תרצ״ח),achronim,כתב סופר על הש״ס,hebrewbooks:37381,על הש״ס,yes,,,hebrewbooks-37381,אברהם שמואל בנימין סופר
+כתב סופר על הש״ס גיטין חלק א,achronim,כתב סופר על הש״ס,hebrewbooks:37382,על הש״ס,yes,,,hebrewbooks-37382,אברהם שמואל בנימין סופר
+כתב סופר על הש״ס גיטין חלק ב,achronim,כתב סופר על הש״ס,hebrewbooks:37383,על הש״ס,yes,,,hebrewbooks-37383,אברהם שמואל בנימין סופר
+שערי שמחה,achronim,,hebrewbooks:35750,על התורה,yes,,,hebrewbooks-35750,שמחה בונם סופר
+קול סופר חלק א,shut,קול סופר,hebrewbooks:34823,מאתים שנה האחרונות,yes,,,hebrewbooks-34823,חיים סופר
+קול סופר חלק ב,shut,קול סופר,hebrewbooks:34824,מאתים שנה האחרונות,yes,,,hebrewbooks-34824,חיים סופר
+דברי שערי חיים,achronim,,hebrewbooks:31741,על התורה,yes,,,hebrewbooks-31741,חיים סופר
+צמח ה׳ לצבי,chassidus,,hebrewbooks:3731,ראשוני החסידות,yes,,,hebrewbooks-3731,צבי הירש מנאדווארנא
+אלפא ביתא,chassidus,,hebrewbooks:3613,ראשוני החסידות,yes,,,hebrewbooks-3613,צבי הירש מנאדווארנא
+לקוטי רמ״ל,chassidus,,hebrewbooks:3693,ראשוני החסידות,yes,,,hebrewbooks-3693,משה ליב מסאסוב
+שמועה טובה,chassidus,,hebrewbooks:48142,ראשוני החסידות,yes,,,hebrewbooks-48142,לוי יצחק מבארדיטשוב
+דרך אמת,chassidus,,hebrewbooks:3707,ראשוני החסידות,yes,,,hebrewbooks-3707,משולם פייביש מזבאראז
+אמתחת בנימין,chassidus,,hebrewbooks:23862,ראשוני החסידות,yes,,,hebrewbooks-23862,בנימין מזאלאזיץ
+הגדת חלקת בנימין,siddur,,hebrewbooks:10575,הגדה און תפילות,yes,,,hebrewbooks-10575,בנימין מזאלאזיץ
+עזרת נשים,halacha,,hebrewbooks:8529,אחרונים,yes,,,hebrewbooks-8529,משה אבן חביב
+"שמות בארץ, כפות תמרים",halacha,,hebrewbooks:14008,אחרונים,yes,,,hebrewbooks-14008,משה אבן חביב
+טיב גיטין,halacha,,hebrewbooks:9219,אחרונים,yes,,,hebrewbooks-9219,אפרים זלמן מרגליות
+בית שמואל אחרון,halacha,,hebrewbooks:640,אחרונים,yes,,,hebrewbooks-640,
+קב נקי,halacha,,hebrewbooks:22275,אחרונים,yes,,,hebrewbooks-22275,
+בני יונה,halacha,,hebrewbooks:8071,אחרונים,yes,,,hebrewbooks-8071,יונה לאנדסאפער
+מלאכת הקודש,halacha,,hebrewbooks:20653,אחרונים,yes,,,hebrewbooks-20653,אלעזר פלעקלס
+יסוד עולם חלק א,machshava,יסוד עולם,hebrewbooks:32673,חכמה און לשון,yes,,,hebrewbooks-32673,יצחק ישראלי
+יסוד עולם חלק ב,machshava,יסוד עולם,hebrewbooks:32674,חכמה און לשון,yes,,,hebrewbooks-32674,יצחק ישראלי
+צורת הארץ,machshava,,hebrewbooks:44581,חכמה און לשון,yes,,,hebrewbooks-44581,אברהם בר חייא
+ספר העיבור,machshava,,hebrewbooks:21292,חכמה און לשון,yes,,,hebrewbooks-21292,אברהם בר חייא
+עברונות,halacha,,hebrewbooks:34351,מנהגים וזמנים,yes,,,hebrewbooks-34351,
+שבילי דרקיע,machshava,,hebrewbooks:46861,חכמה און לשון,yes,,,hebrewbooks-46861,
+מסעות רבי בנימין מטודילא,mussar,,hebrewbooks:20762,קורות הדורות,yes,,,hebrewbooks-20762,
+סיבוב רבי פתחיה מרעגנשבורג,mussar,,hebrewbooks:37605,קורות הדורות,yes,,,hebrewbooks-37605,
+שערי ירושלים,mussar,,hebrewbooks:39561,קורות הדורות,yes,,,hebrewbooks-39561,משה ריישער
+הערוך,machshava,,hebrewbooks:67635,חכמה און לשון,yes,,,hebrewbooks-67635,נתן מרומי
+ערוך הקצר,machshava,,hebrewbooks:11830,חכמה און לשון,yes,,,hebrewbooks-11830,
+שמות הצדיקים,mussar,,hebrewbooks:26797,קורות הדורות,yes,,,hebrewbooks-26797,
+אלה דברי הברית,machshava,,hebrewbooks:44543,אחרונים,yes,,,hebrewbooks-44543,
+תורת הקנאות,machshava,,hebrewbooks:44252,אחרונים,yes,,,hebrewbooks-44252,יעקב עמדין
+שומר ציון הנאמן תר״ו-תר״י,mussar,שומר ציון הנאמן,hebrewbooks:13431,קורות הדורות,yes,,,hebrewbooks-13431,יעקב עטלינגער
+שומר ציון הנאמן תרי״א-תרי״ג,mussar,שומר ציון הנאמן,hebrewbooks:23786,קורות הדורות,yes,,,hebrewbooks-23786,יעקב עטלינגער
+שבחי האר״י,mussar,,hebrewbooks:35718,סיפורי צדיקים,yes,,,hebrewbooks-35718,
+שבחי רבי חיים וויטאל,kabbalah,,hebrewbooks:35065,עוד ספרים,yes,,,hebrewbooks-35065,
+צוואת רבי יהודה החסיד,mussar,,hebrewbooks:19500,מוסר,yes,,,hebrewbooks-19500,
+תחנה אמהות,mussar,,hebrewbooks:42031,אויף אידיש,yes,,,hebrewbooks-42031,
+מעשה ה׳ (אויף אידיש),mussar,,hebrewbooks:33883,אויף אידיש,yes,,,hebrewbooks-33883,שמעון אקיבא בער
