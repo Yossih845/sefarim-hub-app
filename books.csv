@@ -4832,3 +4832,881 @@ name,shelf,volume,opens,group,show,binding,photo,id,other_names
 שו״ת מהר״י ברונא,teshuvos,,hebrewbooks:1841,ראשונים,yes,,,hebrewbooks-1841,ישראל ברונא
 שו״ת הרשב״ש,teshuvos,,hebrewbooks:1380,ראשונים,yes,,,hebrewbooks-1380,שלמה בן שמעון דוראן
 פאר הדור,teshuvos,,hebrewbooks:23523,ראשונים,yes,,,hebrewbooks-23523,הרמבם
+חידושי מהר״ץ חיות הלכות יסודי התורה,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Foundations of the Torah 3",רמב״ם · ספר המדע,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-foundations-of-the-torah,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות דעות,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Human Dispositions 2",רמב״ם · ספר המדע,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-human-dispositions,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות תלמוד תורה,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Torah Study 3",רמב״ם · ספר המדע,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-torah-study,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות עבודה זרה וחוקות הגויים,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Foreign Worship and Customs of the Nations 1",רמב״ם · ספר המדע,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-foreign-worship-and-customs-of-the-nations,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות תשובה,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Repentance 1",רמב״ם · ספר המדע,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-repentance,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות תפילה וברכת כהנים,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Prayer and the Priestly Blessing 1",רמב״ם · ספר אהבה,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-prayer-and-the-priestly-blessing,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות תפילין ומזוזה וספר תורה,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 4",רמב״ם · ספר אהבה,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-tefillin-mezuzah-and-the-torah-scroll,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות שבת,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Sabbath 8",רמב״ם · ספר זמנים,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-sabbath,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות חמץ ומצה,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Leavened and Unleavened Bread 1",רמב״ם · ספר זמנים,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-leavened-and-unleavened-bread,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות שופר וסוכה ולולב,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Shofar, Sukkah and Lulav 7",רמב״ם · ספר זמנים,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-shofar-sukkah-and-lulav,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות קידוש החודש,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Sanctification of the New Month 2",רמב״ם · ספר זמנים,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-sanctification-of-the-new-month,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות אישות,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Marriage 24",רמב״ם · ספר נשים,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-marriage,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות סוטה,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Woman Suspected of Infidelity 4",רמב״ם · ספר נשים,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-woman-suspected-of-infidelity,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות איסורי ביאה,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Forbidden Intercourse 17",רמב״ם · ספר קדושה,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-forbidden-intercourse,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות ביאת מקדש,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Admission into the Sanctuary 4",רמב״ם · ספר עבודה,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-admission-into-the-sanctuary,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות עבודת יום הכפורים,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Service on the Day of Atonement 1",רמב״ם · ספר עבודה,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-service-on-the-day-of-atonement,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות נזקי ממון,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Damages to Property 5",רמב״ם · ספר נזיקים,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-damages-to-property,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות רוצח ושמירת נפש,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Murderer and the Preservation of Life 2",רמב״ם · ספר נזיקים,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-murderer-and-the-preservation-of-life,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות סנהדרין והעונשין המסורין להם,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, The Sanhedrin and the Penalties within their Jurisdiction 11",רמב״ם · ספר שופטים,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-the-sanhedrin-and-the-penalties-within-their-jurisdiction,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות ממרים,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Rebels 3",רמב״ם · ספר שופטים,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-rebels,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות אבל,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Mourning 1",רמב״ם · ספר שופטים,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-mourning,רבי צבי הירש חיות
+חידושי מהר״ץ חיות הלכות מלכים ומלחמות,achronim,חידושי מהר״ץ חיות,"sefaria:Annotations of Maharatz Chajes on Mishneh Torah, Kings and Wars 3",רמב״ם · ספר שופטים,yes,,,annotations-of-maharatz-chajes-on-mishneh-torah-kings-and-wars,רבי צבי הירש חיות
+חידושים מבעל מנחת חינוך הלכות דעות,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Human Dispositions 5",רמב״ם · ספר המדע,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-human-dispositions,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות תלמוד תורה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Torah Study 3",רמב״ם · ספר המדע,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-torah-study,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות עבודה זרה וחוקות הגויים,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Foreign Worship and Customs of the Nations 4",רמב״ם · ספר המדע,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-foreign-worship-and-customs-of-the-nations,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות קריאת שמע,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Reading the Shema 1",רמב״ם · ספר אהבה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-reading-the-shema,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות תפילה וברכת כהנים,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Prayer and the Priestly Blessing 2",רמב״ם · ספר אהבה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-prayer-and-the-priestly-blessing,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות תפילין ומזוזה וספר תורה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 7",רמב״ם · ספר אהבה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-tefillin-mezuzah-and-the-torah-scroll,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות ציצית,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Fringes 3",רמב״ם · ספר אהבה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-fringes,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות שבת,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Sabbath 18",רמב״ם · ספר זמנים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-sabbath,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות חמץ ומצה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Leavened and Unleavened Bread 1",רמב״ם · ספר זמנים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-leavened-and-unleavened-bread,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות שופר וסוכה ולולב,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Shofar, Sukkah and Lulav 8",רמב״ם · ספר זמנים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-shofar-sukkah-and-lulav,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות שקלים,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Sheqel Dues 4",רמב״ם · ספר זמנים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-sheqel-dues,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות קידוש החודש,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Sanctification of the New Month 3",רמב״ם · ספר זמנים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-sanctification-of-the-new-month,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות תעניות,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Fasts 1",רמב״ם · ספר זמנים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-fasts,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות מגילה וחנוכה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Scroll of Esther and Hanukkah 3",רמב״ם · ספר זמנים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-scroll-of-esther-and-hanukkah,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות אישות,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Marriage 3",רמב״ם · ספר נשים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-marriage,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות נערה בתולה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Virgin Maiden 1",רמב״ם · ספר נשים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-virgin-maiden,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות סוטה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Woman Suspected of Infidelity 2",רמב״ם · ספר נשים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-woman-suspected-of-infidelity,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות איסורי ביאה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Forbidden Intercourse 1",רמב״ם · ספר קדושה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-forbidden-intercourse,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות מאכלות אסורות,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Forbidden Foods 10",רמב״ם · ספר קדושה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-forbidden-foods,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות שחיטה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Ritual Slaughter 13",רמב״ם · ספר קדושה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-ritual-slaughter,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות שבועות,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Oaths 1",רמב״ם · ספר הפלאה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-oaths,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות נדרים,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Vows 2",רמב״ם · ספר הפלאה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-vows,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות נזירות,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Nazariteship 2",רמב״ם · ספר הפלאה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-nazariteship,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות ערכים וחרמין,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Appraisals and Devoted Property 4",רמב״ם · ספר הפלאה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-appraisals-and-devoted-property,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות כלאים,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Diverse Species 1",רמב״ם · ספר זרעים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-diverse-species,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות מתנות עניים,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Gifts to the Poor 2",רמב״ם · ספר זרעים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-gifts-to-the-poor,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות תרומות,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Heave Offerings 10",רמב״ם · ספר זרעים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-heave-offerings,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות מעשר שני ונטע רבעי,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Second Tithes and Fourth Year's Fruit 9",רמב״ם · ספר זרעים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-second-tithes-and-fourth-year-s-fruit,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות ביכורים ושאר מתנות כהונה שבגבולין,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 1",רמב״ם · ספר זרעים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-first-fruits-and-other-gifts-to-priests-outside-the-sanctuary,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות שמיטה ויובל,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Sabbatical Year and the Jubilee 5",רמב״ם · ספר זרעים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-sabbatical-year-and-the-jubilee,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות בית הבחירה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, The Chosen Temple 1",רמב״ם · ספר עבודה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-the-chosen-temple,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות כלי המקדש והעובדין בו,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein 1",רמב״ם · ספר עבודה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-vessels-of-the-sanctuary-and-those-who-serve-therein,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות ביאת מקדש,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Admission into the Sanctuary 2",רמב״ם · ספר עבודה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-admission-into-the-sanctuary,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות איסורי המזבח,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Things Forbidden on the Altar 1",רמב״ם · ספר עבודה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-things-forbidden-on-the-altar,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות מעשה הקרבנות,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Sacrificial Procedure 3",רמב״ם · ספר עבודה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-sacrificial-procedure,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות תמידים ומוספין,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Daily Offerings and Additional Offerings 1",רמב״ם · ספר עבודה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-daily-offerings-and-additional-offerings,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות פסולי המוקדשין,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Sacrifices Rendered Unfit 3",רמב״ם · ספר עבודה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-sacrifices-rendered-unfit,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות עבודת יום הכפורים,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Service on the Day of Atonement 1",רמב״ם · ספר עבודה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-service-on-the-day-of-atonement,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות מעילה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Trespass 1",רמב״ם · ספר עבודה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-trespass,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות קרבן פסח,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Paschal Offering 1",רמב״ם · ספר קרבנות,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-paschal-offering,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות חגיגה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Festival Offering 1",רמב״ם · ספר קרבנות,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-festival-offering,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות בכורות,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Firstlings 1",רמב״ם · ספר קרבנות,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-firstlings,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות מחוסרי כפרה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Offerings for Those with Incomplete Atonement 4",רמב״ם · ספר קרבנות,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-offerings-for-those-with-incomplete-atonement,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות תמורה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Substitution 3",רמב״ם · ספר קרבנות,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-substitution,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות פרה אדומה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Red Heifer 9",רמב״ם · ספר טהרה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-red-heifer,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות טומאת צרעת,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Defilement by Leprosy 9",רמב״ם · ספר טהרה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-defilement-by-leprosy,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות מטמאי משכב ומושב,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Those Who Defile Bed or Seat 1",רמב״ם · ספר טהרה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-those-who-defile-bed-or-seat,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות שאר אבות הטומאות,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Other Sources of Defilement 1",רמב״ם · ספר טהרה,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-other-sources-of-defilement,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות נזקי ממון,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Damages to Property 8",רמב״ם · ספר נזיקים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-damages-to-property,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות רוצח ושמירת נפש,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Murderer and the Preservation of Life 5",רמב״ם · ספר נזיקים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-murderer-and-the-preservation-of-life,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות מכירה,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Sales 23",רמב״ם · ספר קנין,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-sales,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות עבדים,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Slaves 3",רמב״ם · ספר קנין,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-slaves,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות סנהדרין והעונשין המסורין להם,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, The Sanhedrin and the Penalties within their Jurisdiction 18",רמב״ם · ספר שופטים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-the-sanhedrin-and-the-penalties-within-their-jurisdiction,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות עדות,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Testimony 16",רמב״ם · ספר שופטים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-testimony,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות אבל,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Mourning 3",רמב״ם · ספר שופטים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-mourning,רבי יוסף באבד
+חידושים מבעל מנחת חינוך הלכות מלכים ומלחמות,achronim,חידושים מבעל מנחת חינוך,"sefaria:Annotations of Minchat Chinukh on Mishneh Torah, Kings and Wars 1",רמב״ם · ספר שופטים,yes,,,annotations-of-minchat-chinukh-on-mishneh-torah-kings-and-wars,רבי יוסף באבד
+עבודת המלך מסירת תורה שבעל פה,achronim,עבודת המלך,"sefaria:Avodat HaMelekh on Mishneh Torah, Transmission of the Oral Law 1",רמב״ם · הקדמה,yes,,,avodat-hamelekh-on-mishneh-torah-transmission-of-the-oral-law,
+עבודת המלך הלכות יסודי התורה,achronim,עבודת המלך,"sefaria:Avodat HaMelekh on Mishneh Torah, Foundations of the Torah 1",רמב״ם · ספר המדע,yes,,,avodat-hamelekh-on-mishneh-torah-foundations-of-the-torah,
+עבודת המלך הלכות דעות,achronim,עבודת המלך,"sefaria:Avodat HaMelekh on Mishneh Torah, Human Dispositions 1",רמב״ם · ספר המדע,yes,,,avodat-hamelekh-on-mishneh-torah-human-dispositions,
+עבודת המלך הלכות תלמוד תורה,achronim,עבודת המלך,"sefaria:Avodat HaMelekh on Mishneh Torah, Torah Study 1",רמב״ם · ספר המדע,yes,,,avodat-hamelekh-on-mishneh-torah-torah-study,
+עבודת המלך הלכות עבודה זרה וחוקות הגויים,achronim,עבודת המלך,"sefaria:Avodat HaMelekh on Mishneh Torah, Foreign Worship and Customs of the Nations 1",רמב״ם · ספר המדע,yes,,,avodat-hamelekh-on-mishneh-torah-foreign-worship-and-customs-of-the-nations,
+עבודת המלך הלכות תשובה,achronim,עבודת המלך,"sefaria:Avodat HaMelekh on Mishneh Torah, Repentance 1",רמב״ם · ספר המדע,yes,,,avodat-hamelekh-on-mishneh-torah-repentance,
+בן אריה הלכות יסודי התורה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Foundations of the Torah 3",רמב״ם · ספר המדע,yes,,,ben-aryeh-on-mishneh-torah-foundations-of-the-torah,
+בן אריה הלכות דעות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Human Dispositions 2",רמב״ם · ספר המדע,yes,,,ben-aryeh-on-mishneh-torah-human-dispositions,
+בן אריה הלכות תלמוד תורה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Torah Study 3",רמב״ם · ספר המדע,yes,,,ben-aryeh-on-mishneh-torah-torah-study,
+בן אריה הלכות עבודה זרה וחוקות הגויים,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Foreign Worship and Customs of the Nations 3",רמב״ם · ספר המדע,yes,,,ben-aryeh-on-mishneh-torah-foreign-worship-and-customs-of-the-nations,
+בן אריה הלכות תשובה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Repentance 1",רמב״ם · ספר המדע,yes,,,ben-aryeh-on-mishneh-torah-repentance,
+בן אריה הלכות קריאת שמע,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Reading the Shema 1",רמב״ם · ספר אהבה,yes,,,ben-aryeh-on-mishneh-torah-reading-the-shema,
+בן אריה הלכות תפילה וברכת כהנים,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Prayer and the Priestly Blessing 2",רמב״ם · ספר אהבה,yes,,,ben-aryeh-on-mishneh-torah-prayer-and-the-priestly-blessing,
+בן אריה הלכות תפילין ומזוזה וספר תורה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 3",רמב״ם · ספר אהבה,yes,,,ben-aryeh-on-mishneh-torah-tefillin-mezuzah-and-the-torah-scroll,
+בן אריה הלכות ציצית,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Fringes 1",רמב״ם · ספר אהבה,yes,,,ben-aryeh-on-mishneh-torah-fringes,
+בן אריה הלכות ברכות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Blessings 1",רמב״ם · ספר אהבה,yes,,,ben-aryeh-on-mishneh-torah-blessings,
+בן אריה הלכות מילה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Circumcision 1",רמב״ם · ספר אהבה,yes,,,ben-aryeh-on-mishneh-torah-circumcision,
+בן אריה הלכות שבת,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Sabbath 2",רמב״ם · ספר זמנים,yes,,,ben-aryeh-on-mishneh-torah-sabbath,
+בן אריה הלכות עירובין,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Eruvin 1",רמב״ם · ספר זמנים,yes,,,ben-aryeh-on-mishneh-torah-eruvin,
+בן אריה הלכות שביתת יום טוב,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Rest on a Holiday 1",רמב״ם · ספר זמנים,yes,,,ben-aryeh-on-mishneh-torah-rest-on-a-holiday,
+בן אריה הלכות חמץ ומצה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Leavened and Unleavened Bread 1",רמב״ם · ספר זמנים,yes,,,ben-aryeh-on-mishneh-torah-leavened-and-unleavened-bread,
+בן אריה הלכות שופר וסוכה ולולב,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Shofar, Sukkah and Lulav 6",רמב״ם · ספר זמנים,yes,,,ben-aryeh-on-mishneh-torah-shofar-sukkah-and-lulav,
+בן אריה הלכות שקלים,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Sheqel Dues 2",רמב״ם · ספר זמנים,yes,,,ben-aryeh-on-mishneh-torah-sheqel-dues,
+בן אריה הלכות קידוש החודש,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Sanctification of the New Month 2",רמב״ם · ספר זמנים,yes,,,ben-aryeh-on-mishneh-torah-sanctification-of-the-new-month,
+בן אריה הלכות תעניות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Fasts 5",רמב״ם · ספר זמנים,yes,,,ben-aryeh-on-mishneh-torah-fasts,
+בן אריה הלכות מגילה וחנוכה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Scroll of Esther and Hanukkah 1",רמב״ם · ספר זמנים,yes,,,ben-aryeh-on-mishneh-torah-scroll-of-esther-and-hanukkah,
+בן אריה הלכות אישות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Marriage 2",רמב״ם · ספר נשים,yes,,,ben-aryeh-on-mishneh-torah-marriage,
+בן אריה הלכות גירושין,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Divorce 1",רמב״ם · ספר נשים,yes,,,ben-aryeh-on-mishneh-torah-divorce,
+בן אריה הלכות יבום וחליצה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Levirate Marriage and Release 4",רמב״ם · ספר נשים,yes,,,ben-aryeh-on-mishneh-torah-levirate-marriage-and-release,
+בן אריה הלכות נערה בתולה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Virgin Maiden 1",רמב״ם · ספר נשים,yes,,,ben-aryeh-on-mishneh-torah-virgin-maiden,
+בן אריה הלכות סוטה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Woman Suspected of Infidelity 4",רמב״ם · ספר נשים,yes,,,ben-aryeh-on-mishneh-torah-woman-suspected-of-infidelity,
+בן אריה הלכות איסורי ביאה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Forbidden Intercourse 1",רמב״ם · ספר קדושה,yes,,,ben-aryeh-on-mishneh-torah-forbidden-intercourse,
+בן אריה הלכות מאכלות אסורות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Forbidden Foods 1",רמב״ם · ספר קדושה,yes,,,ben-aryeh-on-mishneh-torah-forbidden-foods,
+בן אריה הלכות שחיטה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Ritual Slaughter 4",רמב״ם · ספר קדושה,yes,,,ben-aryeh-on-mishneh-torah-ritual-slaughter,
+בן אריה הלכות שבועות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Oaths 1",רמב״ם · ספר הפלאה,yes,,,ben-aryeh-on-mishneh-torah-oaths,
+בן אריה הלכות נדרים,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Vows 1",רמב״ם · ספר הפלאה,yes,,,ben-aryeh-on-mishneh-torah-vows,
+בן אריה הלכות נזירות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Nazariteship 3",רמב״ם · ספר הפלאה,yes,,,ben-aryeh-on-mishneh-torah-nazariteship,
+בן אריה הלכות ערכים וחרמין,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Appraisals and Devoted Property 4",רמב״ם · ספר הפלאה,yes,,,ben-aryeh-on-mishneh-torah-appraisals-and-devoted-property,
+בן אריה הלכות כלאים,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Diverse Species 1",רמב״ם · ספר זרעים,yes,,,ben-aryeh-on-mishneh-torah-diverse-species,
+בן אריה הלכות תרומות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Heave Offerings 6",רמב״ם · ספר זרעים,yes,,,ben-aryeh-on-mishneh-torah-heave-offerings,
+בן אריה הלכות מעשרות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Tithes 2",רמב״ם · ספר זרעים,yes,,,ben-aryeh-on-mishneh-torah-tithes,
+בן אריה הלכות מעשר שני ונטע רבעי,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Second Tithes and Fourth Year's Fruit 2",רמב״ם · ספר זרעים,yes,,,ben-aryeh-on-mishneh-torah-second-tithes-and-fourth-year-s-fruit,
+בן אריה הלכות ביכורים ושאר מתנות כהונה שבגבולין,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 1",רמב״ם · ספר זרעים,yes,,,ben-aryeh-on-mishneh-torah-first-fruits-and-other-gifts-to-priests-outside-the-sanctuary,
+בן אריה הלכות שמיטה ויובל,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Sabbatical Year and the Jubilee 2",רמב״ם · ספר זרעים,yes,,,ben-aryeh-on-mishneh-torah-sabbatical-year-and-the-jubilee,
+בן אריה הלכות בית הבחירה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, The Chosen Temple 1",רמב״ם · ספר עבודה,yes,,,ben-aryeh-on-mishneh-torah-the-chosen-temple,
+בן אריה הלכות כלי המקדש והעובדין בו,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein 2",רמב״ם · ספר עבודה,yes,,,ben-aryeh-on-mishneh-torah-vessels-of-the-sanctuary-and-those-who-serve-therein,
+בן אריה הלכות ביאת מקדש,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Admission into the Sanctuary 3",רמב״ם · ספר עבודה,yes,,,ben-aryeh-on-mishneh-torah-admission-into-the-sanctuary,
+בן אריה הלכות איסורי המזבח,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Things Forbidden on the Altar 1",רמב״ם · ספר עבודה,yes,,,ben-aryeh-on-mishneh-torah-things-forbidden-on-the-altar,
+בן אריה הלכות מעשה הקרבנות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Sacrificial Procedure 1",רמב״ם · ספר עבודה,yes,,,ben-aryeh-on-mishneh-torah-sacrificial-procedure,
+בן אריה הלכות תמידים ומוספין,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Daily Offerings and Additional Offerings 2",רמב״ם · ספר עבודה,yes,,,ben-aryeh-on-mishneh-torah-daily-offerings-and-additional-offerings,
+בן אריה הלכות פסולי המוקדשין,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Sacrifices Rendered Unfit 1",רמב״ם · ספר עבודה,yes,,,ben-aryeh-on-mishneh-torah-sacrifices-rendered-unfit,
+בן אריה הלכות עבודת יום הכפורים,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Service on the Day of Atonement 2",רמב״ם · ספר עבודה,yes,,,ben-aryeh-on-mishneh-torah-service-on-the-day-of-atonement,
+בן אריה הלכות מעילה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Trespass 1",רמב״ם · ספר עבודה,yes,,,ben-aryeh-on-mishneh-torah-trespass,
+בן אריה הלכות קרבן פסח,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Paschal Offering 1",רמב״ם · ספר קרבנות,yes,,,ben-aryeh-on-mishneh-torah-paschal-offering,
+בן אריה הלכות חגיגה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Festival Offering 1",רמב״ם · ספר קרבנות,yes,,,ben-aryeh-on-mishneh-torah-festival-offering,
+בן אריה הלכות בכורות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Firstlings 1",רמב״ם · ספר קרבנות,yes,,,ben-aryeh-on-mishneh-torah-firstlings,
+בן אריה הלכות שגגות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Offerings for Unintentional Transgressions 3",רמב״ם · ספר קרבנות,yes,,,ben-aryeh-on-mishneh-torah-offerings-for-unintentional-transgressions,
+בן אריה הלכות מחוסרי כפרה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Offerings for Those with Incomplete Atonement 1",רמב״ם · ספר קרבנות,yes,,,ben-aryeh-on-mishneh-torah-offerings-for-those-with-incomplete-atonement,
+בן אריה הלכות תמורה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Substitution 1",רמב״ם · ספר קרבנות,yes,,,ben-aryeh-on-mishneh-torah-substitution,
+בן אריה הלכות טומאת מת,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Defilement by a Corpse 5",רמב״ם · ספר טהרה,yes,,,ben-aryeh-on-mishneh-torah-defilement-by-a-corpse,
+בן אריה הלכות פרה אדומה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Red Heifer 4",רמב״ם · ספר טהרה,yes,,,ben-aryeh-on-mishneh-torah-red-heifer,
+בן אריה הלכות טומאת צרעת,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Defilement by Leprosy 11",רמב״ם · ספר טהרה,yes,,,ben-aryeh-on-mishneh-torah-defilement-by-leprosy,
+בן אריה הלכות מטמאי משכב ומושב,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Those Who Defile Bed or Seat 3",רמב״ם · ספר טהרה,yes,,,ben-aryeh-on-mishneh-torah-those-who-defile-bed-or-seat,
+בן אריה הלכות שאר אבות הטומאות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Other Sources of Defilement 2",רמב״ם · ספר טהרה,yes,,,ben-aryeh-on-mishneh-torah-other-sources-of-defilement,
+בן אריה הלכות טומאת אוכלים,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Defilement of Foods 3",רמב״ם · ספר טהרה,yes,,,ben-aryeh-on-mishneh-torah-defilement-of-foods,
+בן אריה הלכות כלים,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Vessels 1",רמב״ם · ספר טהרה,yes,,,ben-aryeh-on-mishneh-torah-vessels,
+בן אריה הלכות מקואות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Immersion Pools 6",רמב״ם · ספר טהרה,yes,,,ben-aryeh-on-mishneh-torah-immersion-pools,
+בן אריה הלכות נזקי ממון,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Damages to Property 2",רמב״ם · ספר נזיקים,yes,,,ben-aryeh-on-mishneh-torah-damages-to-property,
+בן אריה הלכות גניבה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Theft 2",רמב״ם · ספר נזיקים,yes,,,ben-aryeh-on-mishneh-torah-theft,
+בן אריה הלכות גזילה ואבידה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Robbery and Lost Property 9",רמב״ם · ספר נזיקים,yes,,,ben-aryeh-on-mishneh-torah-robbery-and-lost-property,
+בן אריה הלכות חובל ומזיק,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, One Who Injures a Person or Property 4",רמב״ם · ספר נזיקים,yes,,,ben-aryeh-on-mishneh-torah-one-who-injures-a-person-or-property,
+בן אריה הלכות רוצח ושמירת נפש,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Murderer and the Preservation of Life 1",רמב״ם · ספר נזיקים,yes,,,ben-aryeh-on-mishneh-torah-murderer-and-the-preservation-of-life,
+בן אריה הלכות מכירה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Sales 1",רמב״ם · ספר קנין,yes,,,ben-aryeh-on-mishneh-torah-sales,
+בן אריה הלכות זכייה ומתנה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Ownerless Property and Gifts 2",רמב״ם · ספר קנין,yes,,,ben-aryeh-on-mishneh-torah-ownerless-property-and-gifts,
+בן אריה הלכות שכנים,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Neighbors 9",רמב״ם · ספר קנין,yes,,,ben-aryeh-on-mishneh-torah-neighbors,
+בן אריה הלכות שלוחין ושותפין,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Agents and Partners 1",רמב״ם · ספר קנין,yes,,,ben-aryeh-on-mishneh-torah-agents-and-partners,
+בן אריה הלכות עבדים,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Slaves 2",רמב״ם · ספר קנין,yes,,,ben-aryeh-on-mishneh-torah-slaves,
+בן אריה הלכות שכירות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Hiring 10",רמב״ם · ספר משפטים,yes,,,ben-aryeh-on-mishneh-torah-hiring,
+בן אריה הלכות שאלה ופיקדון,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Borrowing and Deposit 6",רמב״ם · ספר משפטים,yes,,,ben-aryeh-on-mishneh-torah-borrowing-and-deposit,
+בן אריה הלכות מלווה ולווה,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Creditor and Debtor 10",רמב״ם · ספר משפטים,yes,,,ben-aryeh-on-mishneh-torah-creditor-and-debtor,
+בן אריה הלכות טוען ונטען,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Plaintiff and Defendant 1",רמב״ם · ספר משפטים,yes,,,ben-aryeh-on-mishneh-torah-plaintiff-and-defendant,
+בן אריה הלכות נחלות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Inheritances 2",רמב״ם · ספר משפטים,yes,,,ben-aryeh-on-mishneh-torah-inheritances,
+בן אריה הלכות סנהדרין והעונשין המסורין להם,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, The Sanhedrin and the Penalties within their Jurisdiction 4",רמב״ם · ספר שופטים,yes,,,ben-aryeh-on-mishneh-torah-the-sanhedrin-and-the-penalties-within-their-jurisdiction,
+בן אריה הלכות עדות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Testimony 5",רמב״ם · ספר שופטים,yes,,,ben-aryeh-on-mishneh-torah-testimony,
+בן אריה הלכות ממרים,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Rebels 2",רמב״ם · ספר שופטים,yes,,,ben-aryeh-on-mishneh-torah-rebels,
+בן אריה הלכות אבל,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Mourning 1",רמב״ם · ספר שופטים,yes,,,ben-aryeh-on-mishneh-torah-mourning,
+בן אריה הלכות מלכים ומלחמות,achronim,בן אריה,"sefaria:Ben Aryeh on Mishneh Torah, Kings and Wars 3",רמב״ם · ספר שופטים,yes,,,ben-aryeh-on-mishneh-torah-kings-and-wars,
+בני בנימין הלכות יסודי התורה,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Foundations of the Torah 2",רמב״ם · ספר המדע,yes,,,benei-binyamin-on-mishneh-torah-foundations-of-the-torah,
+בני בנימין הלכות דעות,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Human Dispositions 1",רמב״ם · ספר המדע,yes,,,benei-binyamin-on-mishneh-torah-human-dispositions,
+בני בנימין הלכות תלמוד תורה,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Torah Study 1",רמב״ם · ספר המדע,yes,,,benei-binyamin-on-mishneh-torah-torah-study,
+בני בנימין הלכות עבודה זרה וחוקות הגויים,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Foreign Worship and Customs of the Nations 1",רמב״ם · ספר המדע,yes,,,benei-binyamin-on-mishneh-torah-foreign-worship-and-customs-of-the-nations,
+בני בנימין הלכות תשובה,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Repentance 1",רמב״ם · ספר המדע,yes,,,benei-binyamin-on-mishneh-torah-repentance,
+בני בנימין הלכות קריאת שמע,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Reading the Shema 1",רמב״ם · ספר אהבה,yes,,,benei-binyamin-on-mishneh-torah-reading-the-shema,
+בני בנימין הלכות תפילה וברכת כהנים,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Prayer and the Priestly Blessing 1",רמב״ם · ספר אהבה,yes,,,benei-binyamin-on-mishneh-torah-prayer-and-the-priestly-blessing,
+בני בנימין הלכות תפילין ומזוזה וספר תורה,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 1",רמב״ם · ספר אהבה,yes,,,benei-binyamin-on-mishneh-torah-tefillin-mezuzah-and-the-torah-scroll,
+בני בנימין הלכות ציצית,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Fringes 1",רמב״ם · ספר אהבה,yes,,,benei-binyamin-on-mishneh-torah-fringes,
+בני בנימין הלכות ברכות,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Blessings 1",רמב״ם · ספר אהבה,yes,,,benei-binyamin-on-mishneh-torah-blessings,
+בני בנימין הלכות מילה,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Circumcision 1",רמב״ם · ספר אהבה,yes,,,benei-binyamin-on-mishneh-torah-circumcision,
+בני בנימין הלכות שבת,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Sabbath 1",רמב״ם · ספר זמנים,yes,,,benei-binyamin-on-mishneh-torah-sabbath,
+בני בנימין הלכות שביתת יום טוב,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Rest on a Holiday 1",רמב״ם · ספר זמנים,yes,,,benei-binyamin-on-mishneh-torah-rest-on-a-holiday,
+בני בנימין הלכות חמץ ומצה,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Leavened and Unleavened Bread 1",רמב״ם · ספר זמנים,yes,,,benei-binyamin-on-mishneh-torah-leavened-and-unleavened-bread,
+בני בנימין הלכות שופר וסוכה ולולב,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Shofar, Sukkah and Lulav 1",רמב״ם · ספר זמנים,yes,,,benei-binyamin-on-mishneh-torah-shofar-sukkah-and-lulav,
+בני בנימין הלכות שקלים,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Sheqel Dues 1",רמב״ם · ספר זמנים,yes,,,benei-binyamin-on-mishneh-torah-sheqel-dues,
+בני בנימין הלכות קידוש החודש,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Sanctification of the New Month 1",רמב״ם · ספר זמנים,yes,,,benei-binyamin-on-mishneh-torah-sanctification-of-the-new-month,
+בני בנימין הלכות תעניות,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Fasts 1",רמב״ם · ספר זמנים,yes,,,benei-binyamin-on-mishneh-torah-fasts,
+בני בנימין הלכות מגילה וחנוכה,achronim,בני בנימין,"sefaria:Benei Binyamin on Mishneh Torah, Scroll of Esther and Hanukkah 1",רמב״ם · ספר זמנים,yes,,,benei-binyamin-on-mishneh-torah-scroll-of-esther-and-hanukkah,
+בינה לעתים הלכות שביתת יום טוב,achronim,,"sefaria:Binah LeIttim on Mishneh Torah, Rest on a Holiday 1",רמב״ם · ספר זמנים,yes,,,binah-leittim-on-mishneh-torah-rest-on-a-holiday,
+ברכת אברהם הלכות קריאת שמע,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Reading the Shema 1",רמב״ם · ספר אהבה,yes,,,birkat-avraham-on-mishneh-torah-reading-the-shema,
+ברכת אברהם הלכות תפילה וברכת כהנים,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Prayer and the Priestly Blessing 2",רמב״ם · ספר אהבה,yes,,,birkat-avraham-on-mishneh-torah-prayer-and-the-priestly-blessing,
+ברכת אברהם הלכות תפילין ומזוזה וספר תורה,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 1",רמב״ם · ספר אהבה,yes,,,birkat-avraham-on-mishneh-torah-tefillin-mezuzah-and-the-torah-scroll,
+ברכת אברהם הלכות ברכות,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Blessings 1",רמב״ם · ספר אהבה,yes,,,birkat-avraham-on-mishneh-torah-blessings,
+ברכת אברהם הלכות שבת,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Sabbath 1",רמב״ם · ספר זמנים,yes,,,birkat-avraham-on-mishneh-torah-sabbath,
+ברכת אברהם הלכות שביתת יום טוב,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Rest on a Holiday 1",רמב״ם · ספר זמנים,yes,,,birkat-avraham-on-mishneh-torah-rest-on-a-holiday,
+ברכת אברהם הלכות חמץ ומצה,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Leavened and Unleavened Bread 1",רמב״ם · ספר זמנים,yes,,,birkat-avraham-on-mishneh-torah-leavened-and-unleavened-bread,
+ברכת אברהם הלכות שופר וסוכה ולולב,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Shofar, Sukkah and Lulav 4",רמב״ם · ספר זמנים,yes,,,birkat-avraham-on-mishneh-torah-shofar-sukkah-and-lulav,
+ברכת אברהם הלכות אישות,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Marriage 1",רמב״ם · ספר נשים,yes,,,birkat-avraham-on-mishneh-torah-marriage,
+ברכת אברהם הלכות איסורי ביאה,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Forbidden Intercourse 15",רמב״ם · ספר קדושה,yes,,,birkat-avraham-on-mishneh-torah-forbidden-intercourse,
+ברכת אברהם הלכות נדרים,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Vows 1",רמב״ם · ספר הפלאה,yes,,,birkat-avraham-on-mishneh-torah-vows,
+ברכת אברהם הלכות מעשה הקרבנות,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Sacrificial Procedure 18",רמב״ם · ספר עבודה,yes,,,birkat-avraham-on-mishneh-torah-sacrificial-procedure,
+ברכת אברהם הלכות פסולי המוקדשין,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Sacrifices Rendered Unfit 4",רמב״ם · ספר עבודה,yes,,,birkat-avraham-on-mishneh-torah-sacrifices-rendered-unfit,
+ברכת אברהם הלכות קרבן פסח,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Paschal Offering 1",רמב״ם · ספר קרבנות,yes,,,birkat-avraham-on-mishneh-torah-paschal-offering,
+ברכת אברהם הלכות שגגות,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Offerings for Unintentional Transgressions 2",רמב״ם · ספר קרבנות,yes,,,birkat-avraham-on-mishneh-torah-offerings-for-unintentional-transgressions,
+ברכת אברהם הלכות מחוסרי כפרה,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Offerings for Those with Incomplete Atonement 1",רמב״ם · ספר קרבנות,yes,,,birkat-avraham-on-mishneh-torah-offerings-for-those-with-incomplete-atonement,
+ברכת אברהם הלכות מקואות,rishonim,ברכת אברהם,"sefaria:Birkat Avraham on Mishneh Torah, Immersion Pools 4",רמב״ם · ספר טהרה,yes,,,birkat-avraham-on-mishneh-torah-immersion-pools,
+חמדת ישראל הלכות מלכים ומלחמות,achronim,,"sefaria:Chemdat Yisrael on Mishneh Torah, Kings and Wars 9",רמב״ם · ספר שופטים,yes,,,chemdat-yisrael-on-mishneh-torah-kings-and-wars,
+מים חיים הלכות יסודי התורה,achronim,מים חיים,"sefaria:Chidushei Mayim Chayim on Mishneh Torah, Foundations of the Torah 5",רמב״ם · ספר המדע,yes,,,chidushei-mayim-chayim-on-mishneh-torah-foundations-of-the-torah,
+מים חיים הלכות דעות,achronim,מים חיים,"sefaria:Chidushei Mayim Chayim on Mishneh Torah, Human Dispositions 1",רמב״ם · ספר המדע,yes,,,chidushei-mayim-chayim-on-mishneh-torah-human-dispositions,
+מים חיים הלכות תלמוד תורה,achronim,מים חיים,"sefaria:Chidushei Mayim Chayim on Mishneh Torah, Torah Study 1",רמב״ם · ספר המדע,yes,,,chidushei-mayim-chayim-on-mishneh-torah-torah-study,
+מים חיים הלכות עבודה זרה וחוקות הגויים,achronim,מים חיים,"sefaria:Chidushei Mayim Chayim on Mishneh Torah, Foreign Worship and Customs of the Nations 2",רמב״ם · ספר המדע,yes,,,chidushei-mayim-chayim-on-mishneh-torah-foreign-worship-and-customs-of-the-nations,
+דברי שאול עדות ביוסף הלכות עדות,achronim,,"sefaria:Divrei Shaul Edut BeYosef on Mishneh Torah, Testimony 1",רמב״ם · ספר שופטים,yes,,,divrei-shaul-edut-beyosef-on-mishneh-torah-testimony,
+אבן האזל מסירת תורה שבעל פה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Transmission of the Oral Law 3",רמב״ם · הקדמה,yes,,,even-ha-azel-on-mishneh-torah-transmission-of-the-oral-law,רבי איסר זלמן מלצר
+אבן האזל הלכות יסודי התורה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Foundations of the Torah 1",רמב״ם · ספר המדע,yes,,,even-ha-azel-on-mishneh-torah-foundations-of-the-torah,רבי איסר זלמן מלצר
+אבן האזל הלכות דעות,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Human Dispositions 1",רמב״ם · ספר המדע,yes,,,even-ha-azel-on-mishneh-torah-human-dispositions,רבי איסר זלמן מלצר
+אבן האזל הלכות עבודה זרה וחוקות הגויים,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Foreign Worship and Customs of the Nations 3",רמב״ם · ספר המדע,yes,,,even-ha-azel-on-mishneh-torah-foreign-worship-and-customs-of-the-nations,רבי איסר זלמן מלצר
+אבן האזל הלכות קריאת שמע,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Reading the Shema 1",רמב״ם · ספר אהבה,yes,,,even-ha-azel-on-mishneh-torah-reading-the-shema,רבי איסר זלמן מלצר
+אבן האזל הלכות תפילה וברכת כהנים,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Prayer and the Priestly Blessing 1",רמב״ם · ספר אהבה,yes,,,even-ha-azel-on-mishneh-torah-prayer-and-the-priestly-blessing,רבי איסר זלמן מלצר
+אבן האזל הלכות תפילין ומזוזה וספר תורה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 1",רמב״ם · ספר אהבה,yes,,,even-ha-azel-on-mishneh-torah-tefillin-mezuzah-and-the-torah-scroll,רבי איסר זלמן מלצר
+אבן האזל הלכות ציצית,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Fringes 1",רמב״ם · ספר אהבה,yes,,,even-ha-azel-on-mishneh-torah-fringes,רבי איסר זלמן מלצר
+אבן האזל הלכות ברכות,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Blessings 1",רמב״ם · ספר אהבה,yes,,,even-ha-azel-on-mishneh-torah-blessings,רבי איסר זלמן מלצר
+אבן האזל הלכות שבת,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Sabbath 1",רמב״ם · ספר זמנים,yes,,,even-ha-azel-on-mishneh-torah-sabbath,רבי איסר זלמן מלצר
+אבן האזל הלכות עירובין,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Eruvin 3",רמב״ם · ספר זמנים,yes,,,even-ha-azel-on-mishneh-torah-eruvin,רבי איסר זלמן מלצר
+אבן האזל הלכות שביתת יום טוב,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Rest on a Holiday 1",רמב״ם · ספר זמנים,yes,,,even-ha-azel-on-mishneh-torah-rest-on-a-holiday,רבי איסר זלמן מלצר
+אבן האזל הלכות חמץ ומצה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Leavened and Unleavened Bread 1",רמב״ם · ספר זמנים,yes,,,even-ha-azel-on-mishneh-torah-leavened-and-unleavened-bread,רבי איסר זלמן מלצר
+אבן האזל הלכות שופר וסוכה ולולב,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Shofar, Sukkah and Lulav 1",רמב״ם · ספר זמנים,yes,,,even-ha-azel-on-mishneh-torah-shofar-sukkah-and-lulav,רבי איסר זלמן מלצר
+אבן האזל הלכות שקלים,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Sheqel Dues 4",רמב״ם · ספר זמנים,yes,,,even-ha-azel-on-mishneh-torah-sheqel-dues,רבי איסר זלמן מלצר
+אבן האזל הלכות תעניות,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Fasts 1",רמב״ם · ספר זמנים,yes,,,even-ha-azel-on-mishneh-torah-fasts,רבי איסר זלמן מלצר
+אבן האזל הלכות מגילה וחנוכה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Scroll of Esther and Hanukkah 1",רמב״ם · ספר זמנים,yes,,,even-ha-azel-on-mishneh-torah-scroll-of-esther-and-hanukkah,רבי איסר זלמן מלצר
+אבן האזל הלכות אישות,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Marriage 1",רמב״ם · ספר נשים,yes,,,even-ha-azel-on-mishneh-torah-marriage,רבי איסר זלמן מלצר
+אבן האזל הלכות גירושין,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Divorce 1",רמב״ם · ספר נשים,yes,,,even-ha-azel-on-mishneh-torah-divorce,רבי איסר זלמן מלצר
+אבן האזל הלכות יבום וחליצה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Levirate Marriage and Release 1",רמב״ם · ספר נשים,yes,,,even-ha-azel-on-mishneh-torah-levirate-marriage-and-release,רבי איסר זלמן מלצר
+אבן האזל הלכות נערה בתולה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Virgin Maiden 1",רמב״ם · ספר נשים,yes,,,even-ha-azel-on-mishneh-torah-virgin-maiden,רבי איסר זלמן מלצר
+אבן האזל הלכות סוטה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Woman Suspected of Infidelity 2",רמב״ם · ספר נשים,yes,,,even-ha-azel-on-mishneh-torah-woman-suspected-of-infidelity,רבי איסר זלמן מלצר
+אבן האזל הלכות איסורי ביאה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Forbidden Intercourse 3",רמב״ם · ספר קדושה,yes,,,even-ha-azel-on-mishneh-torah-forbidden-intercourse,רבי איסר זלמן מלצר
+אבן האזל הלכות מאכלות אסורות,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Forbidden Foods 1",רמב״ם · ספר קדושה,yes,,,even-ha-azel-on-mishneh-torah-forbidden-foods,רבי איסר זלמן מלצר
+אבן האזל הלכות שחיטה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Ritual Slaughter 1",רמב״ם · ספר קדושה,yes,,,even-ha-azel-on-mishneh-torah-ritual-slaughter,רבי איסר זלמן מלצר
+אבן האזל הלכות תרומות,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Heave Offerings 7",רמב״ם · ספר זרעים,yes,,,even-ha-azel-on-mishneh-torah-heave-offerings,רבי איסר זלמן מלצר
+אבן האזל הלכות בית הבחירה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, The Chosen Temple 1",רמב״ם · ספר עבודה,yes,,,even-ha-azel-on-mishneh-torah-the-chosen-temple,רבי איסר זלמן מלצר
+אבן האזל הלכות כלי המקדש והעובדין בו,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein 1",רמב״ם · ספר עבודה,yes,,,even-ha-azel-on-mishneh-torah-vessels-of-the-sanctuary-and-those-who-serve-therein,רבי איסר זלמן מלצר
+אבן האזל הלכות ביאת מקדש,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Admission into the Sanctuary 1",רמב״ם · ספר עבודה,yes,,,even-ha-azel-on-mishneh-torah-admission-into-the-sanctuary,רבי איסר זלמן מלצר
+אבן האזל הלכות איסורי המזבח,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Things Forbidden on the Altar 1",רמב״ם · ספר עבודה,yes,,,even-ha-azel-on-mishneh-torah-things-forbidden-on-the-altar,רבי איסר זלמן מלצר
+אבן האזל הלכות מעשה הקרבנות,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Sacrificial Procedure 1",רמב״ם · ספר עבודה,yes,,,even-ha-azel-on-mishneh-torah-sacrificial-procedure,רבי איסר זלמן מלצר
+אבן האזל הלכות תמידים ומוספין,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Daily Offerings and Additional Offerings 1",רמב״ם · ספר עבודה,yes,,,even-ha-azel-on-mishneh-torah-daily-offerings-and-additional-offerings,רבי איסר זלמן מלצר
+אבן האזל הלכות פסולי המוקדשין,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Sacrifices Rendered Unfit 1",רמב״ם · ספר עבודה,yes,,,even-ha-azel-on-mishneh-torah-sacrifices-rendered-unfit,רבי איסר זלמן מלצר
+אבן האזל הלכות עבודת יום הכפורים,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Service on the Day of Atonement 1",רמב״ם · ספר עבודה,yes,,,even-ha-azel-on-mishneh-torah-service-on-the-day-of-atonement,רבי איסר זלמן מלצר
+אבן האזל הלכות מעילה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Trespass 1",רמב״ם · ספר עבודה,yes,,,even-ha-azel-on-mishneh-torah-trespass,רבי איסר זלמן מלצר
+אבן האזל הלכות קרבן פסח,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Paschal Offering 1",רמב״ם · ספר קרבנות,yes,,,even-ha-azel-on-mishneh-torah-paschal-offering,רבי איסר זלמן מלצר
+אבן האזל הלכות חגיגה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Festival Offering 2",רמב״ם · ספר קרבנות,yes,,,even-ha-azel-on-mishneh-torah-festival-offering,רבי איסר זלמן מלצר
+אבן האזל הלכות בכורות,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Firstlings 3",רמב״ם · ספר קרבנות,yes,,,even-ha-azel-on-mishneh-torah-firstlings,רבי איסר זלמן מלצר
+אבן האזל הלכות שגגות,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Offerings for Unintentional Transgressions 6",רמב״ם · ספר קרבנות,yes,,,even-ha-azel-on-mishneh-torah-offerings-for-unintentional-transgressions,רבי איסר זלמן מלצר
+אבן האזל הלכות מחוסרי כפרה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Offerings for Those with Incomplete Atonement 4",רמב״ם · ספר קרבנות,yes,,,even-ha-azel-on-mishneh-torah-offerings-for-those-with-incomplete-atonement,רבי איסר זלמן מלצר
+אבן האזל הלכות תמורה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Substitution 1",רמב״ם · ספר קרבנות,yes,,,even-ha-azel-on-mishneh-torah-substitution,רבי איסר זלמן מלצר
+אבן האזל הלכות נזקי ממון,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Damages to Property 1",רמב״ם · ספר נזיקים,yes,,,even-ha-azel-on-mishneh-torah-damages-to-property,רבי איסר זלמן מלצר
+אבן האזל הלכות גניבה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Theft 1",רמב״ם · ספר נזיקים,yes,,,even-ha-azel-on-mishneh-torah-theft,רבי איסר זלמן מלצר
+אבן האזל הלכות גזילה ואבידה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Robbery and Lost Property 1",רמב״ם · ספר נזיקים,yes,,,even-ha-azel-on-mishneh-torah-robbery-and-lost-property,רבי איסר זלמן מלצר
+אבן האזל הלכות חובל ומזיק,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, One Who Injures a Person or Property 1",רמב״ם · ספר נזיקים,yes,,,even-ha-azel-on-mishneh-torah-one-who-injures-a-person-or-property,רבי איסר זלמן מלצר
+אבן האזל הלכות רוצח ושמירת נפש,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Murderer and the Preservation of Life 1",רמב״ם · ספר נזיקים,yes,,,even-ha-azel-on-mishneh-torah-murderer-and-the-preservation-of-life,רבי איסר זלמן מלצר
+אבן האזל הלכות מכירה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Sales 1",רמב״ם · ספר קנין,yes,,,even-ha-azel-on-mishneh-torah-sales,רבי איסר זלמן מלצר
+אבן האזל הלכות זכייה ומתנה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Ownerless Property and Gifts 1",רמב״ם · ספר קנין,yes,,,even-ha-azel-on-mishneh-torah-ownerless-property-and-gifts,רבי איסר זלמן מלצר
+אבן האזל הלכות שכנים,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Neighbors 1",רמב״ם · ספר קנין,yes,,,even-ha-azel-on-mishneh-torah-neighbors,רבי איסר זלמן מלצר
+אבן האזל הלכות שלוחין ושותפין,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Agents and Partners 1",רמב״ם · ספר קנין,yes,,,even-ha-azel-on-mishneh-torah-agents-and-partners,רבי איסר זלמן מלצר
+אבן האזל הלכות עבדים,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Slaves 1",רמב״ם · ספר קנין,yes,,,even-ha-azel-on-mishneh-torah-slaves,רבי איסר זלמן מלצר
+אבן האזל הלכות שכירות,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Hiring 1",רמב״ם · ספר משפטים,yes,,,even-ha-azel-on-mishneh-torah-hiring,רבי איסר זלמן מלצר
+אבן האזל הלכות שאלה ופיקדון,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Borrowing and Deposit 1",רמב״ם · ספר משפטים,yes,,,even-ha-azel-on-mishneh-torah-borrowing-and-deposit,רבי איסר זלמן מלצר
+אבן האזל הלכות מלווה ולווה,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Creditor and Debtor 1",רמב״ם · ספר משפטים,yes,,,even-ha-azel-on-mishneh-torah-creditor-and-debtor,רבי איסר זלמן מלצר
+אבן האזל הלכות טוען ונטען,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Plaintiff and Defendant 1",רמב״ם · ספר משפטים,yes,,,even-ha-azel-on-mishneh-torah-plaintiff-and-defendant,רבי איסר זלמן מלצר
+אבן האזל הלכות נחלות,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Inheritances 1",רמב״ם · ספר משפטים,yes,,,even-ha-azel-on-mishneh-torah-inheritances,רבי איסר זלמן מלצר
+אבן האזל הלכות סנהדרין והעונשין המסורין להם,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, The Sanhedrin and the Penalties within their Jurisdiction 1",רמב״ם · ספר שופטים,yes,,,even-ha-azel-on-mishneh-torah-the-sanhedrin-and-the-penalties-within-their-jurisdiction,רבי איסר זלמן מלצר
+אבן האזל הלכות עדות,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Testimony 1",רמב״ם · ספר שופטים,yes,,,even-ha-azel-on-mishneh-torah-testimony,רבי איסר זלמן מלצר
+אבן האזל הלכות ממרים,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Rebels 2",רמב״ם · ספר שופטים,yes,,,even-ha-azel-on-mishneh-torah-rebels,רבי איסר זלמן מלצר
+אבן האזל הלכות אבל,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Mourning 1",רמב״ם · ספר שופטים,yes,,,even-ha-azel-on-mishneh-torah-mourning,רבי איסר זלמן מלצר
+אבן האזל הלכות מלכים ומלחמות,achronim,אבן האזל,"sefaria:Even Ha'azel on Mishneh Torah, Kings and Wars 1",רמב״ם · ספר שופטים,yes,,,even-ha-azel-on-mishneh-torah-kings-and-wars,רבי איסר זלמן מלצר
+הגהות כבוד מלכים הלכות מלכים ומלחמות,achronim,,"sefaria:Haggahot Kevod Melakhim on Mishneh Torah, Kings and Wars 1",רמב״ם · ספר שופטים,yes,,,haggahot-kevod-melakhim-on-mishneh-torah-kings-and-wars,
+קובץ על יד החזקה הלכות יסודי התורה,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Foundations of the Torah 1",רמב״ם · ספר המדע,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-foundations-of-the-torah,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות דעות,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Human Dispositions 1",רמב״ם · ספר המדע,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-human-dispositions,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות תלמוד תורה,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Torah Study 1",רמב״ם · ספר המדע,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-torah-study,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות עבודה זרה וחוקות הגויים,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Foreign Worship and Customs of the Nations 1",רמב״ם · ספר המדע,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-foreign-worship-and-customs-of-the-nations,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות תשובה,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Repentance 1",רמב״ם · ספר המדע,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-repentance,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות קריאת שמע,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Reading the Shema 1",רמב״ם · ספר אהבה,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-reading-the-shema,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות תפילה וברכת כהנים,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Prayer and the Priestly Blessing 1",רמב״ם · ספר אהבה,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-prayer-and-the-priestly-blessing,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות תפילין ומזוזה וספר תורה,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 1",רמב״ם · ספר אהבה,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-tefillin-mezuzah-and-the-torah-scroll,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות ציצית,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Fringes 1",רמב״ם · ספר אהבה,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-fringes,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות ברכות,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Blessings 1",רמב״ם · ספר אהבה,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-blessings,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות מילה,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Circumcision 1",רמב״ם · ספר אהבה,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-circumcision,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות שבת,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Sabbath 1",רמב״ם · ספר זמנים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-sabbath,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות עירובין,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Eruvin 1",רמב״ם · ספר זמנים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-eruvin,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות שביתת עשור,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Rest on the Tenth of Tishrei 1",רמב״ם · ספר זמנים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-rest-on-the-tenth-of-tishrei,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות שביתת יום טוב,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Rest on a Holiday 1",רמב״ם · ספר זמנים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-rest-on-a-holiday,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות חמץ ומצה,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Leavened and Unleavened Bread 1",רמב״ם · ספר זמנים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-leavened-and-unleavened-bread,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות שופר וסוכה ולולב,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Shofar, Sukkah and Lulav 1",רמב״ם · ספר זמנים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-shofar-sukkah-and-lulav,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות שקלים,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Sheqel Dues 1",רמב״ם · ספר זמנים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-sheqel-dues,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות קידוש החודש,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Sanctification of the New Month 1",רמב״ם · ספר זמנים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-sanctification-of-the-new-month,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות תעניות,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Fasts 1",רמב״ם · ספר זמנים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-fasts,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות מגילה וחנוכה,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Scroll of Esther and Hanukkah 1",רמב״ם · ספר זמנים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-scroll-of-esther-and-hanukkah,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות אישות,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Marriage 1",רמב״ם · ספר נשים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-marriage,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות גירושין,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Divorce 1",רמב״ם · ספר נשים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-divorce,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות יבום וחליצה,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Levirate Marriage and Release 1",רמב״ם · ספר נשים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-levirate-marriage-and-release,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות נערה בתולה,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Virgin Maiden 1",רמב״ם · ספר נשים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-virgin-maiden,רבי נחום טרייביטש
+קובץ על יד החזקה הלכות סוטה,achronim,קובץ על יד החזקה,"sefaria:Kovetz Al Yad HaChazakah on Mishneh Torah, Woman Suspected of Infidelity 1",רמב״ם · ספר נשים,yes,,,kovetz-al-yad-hachazakah-on-mishneh-torah-woman-suspected-of-infidelity,רבי נחום טרייביטש
+לחם שמים הלכות בית הבחירה,achronim,יעב״ץ,"sefaria:Lechem Shamayim on Mishneh Torah, The Chosen Temple 1",רמב״ם · ספר עבודה,yes,,,lechem-shamayim-on-mishneh-torah-the-chosen-temple,
+לב שלם הלכות יסודי התורה,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Foundations of the Torah 2",רמב״ם · ספר המדע,yes,,,lev-shalem-on-mishneh-torah-foundations-of-the-torah,
+לב שלם הלכות תלמוד תורה,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Torah Study 3",רמב״ם · ספר המדע,yes,,,lev-shalem-on-mishneh-torah-torah-study,
+לב שלם הלכות עבודה זרה וחוקות הגויים,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Foreign Worship and Customs of the Nations 2",רמב״ם · ספר המדע,yes,,,lev-shalem-on-mishneh-torah-foreign-worship-and-customs-of-the-nations,
+לב שלם הלכות תשובה,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Repentance 3",רמב״ם · ספר המדע,yes,,,lev-shalem-on-mishneh-torah-repentance,
+לב שלם הלכות תפילה וברכת כהנים,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Prayer and the Priestly Blessing 13",רמב״ם · ספר אהבה,yes,,,lev-shalem-on-mishneh-torah-prayer-and-the-priestly-blessing,
+לב שלם הלכות ציצית,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Fringes 1",רמב״ם · ספר אהבה,yes,,,lev-shalem-on-mishneh-torah-fringes,
+לב שלם הלכות ברכות,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Blessings 1",רמב״ם · ספר אהבה,yes,,,lev-shalem-on-mishneh-torah-blessings,
+לב שלם הלכות שבת,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Sabbath 7",רמב״ם · ספר זמנים,yes,,,lev-shalem-on-mishneh-torah-sabbath,
+לב שלם הלכות שביתת יום טוב,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Rest on a Holiday 5",רמב״ם · ספר זמנים,yes,,,lev-shalem-on-mishneh-torah-rest-on-a-holiday,
+לב שלם הלכות חמץ ומצה,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Leavened and Unleavened Bread 1",רמב״ם · ספר זמנים,yes,,,lev-shalem-on-mishneh-torah-leavened-and-unleavened-bread,
+לב שלם הלכות שקלים,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Sheqel Dues 2",רמב״ם · ספר זמנים,yes,,,lev-shalem-on-mishneh-torah-sheqel-dues,
+לב שלם הלכות קידוש החודש,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Sanctification of the New Month 3",רמב״ם · ספר זמנים,yes,,,lev-shalem-on-mishneh-torah-sanctification-of-the-new-month,
+לב שלם הלכות תעניות,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Fasts 4",רמב״ם · ספר זמנים,yes,,,lev-shalem-on-mishneh-torah-fasts,
+לב שלם הלכות מגילה וחנוכה,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Scroll of Esther and Hanukkah 1",רמב״ם · ספר זמנים,yes,,,lev-shalem-on-mishneh-torah-scroll-of-esther-and-hanukkah,
+לב שלם הלכות אישות,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Marriage 1",רמב״ם · ספר נשים,yes,,,lev-shalem-on-mishneh-torah-marriage,
+לב שלם הלכות גירושין,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Divorce 1",רמב״ם · ספר נשים,yes,,,lev-shalem-on-mishneh-torah-divorce,
+לב שלם הלכות יבום וחליצה,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Levirate Marriage and Release 2",רמב״ם · ספר נשים,yes,,,lev-shalem-on-mishneh-torah-levirate-marriage-and-release,
+לב שלם הלכות נערה בתולה,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Virgin Maiden 1",רמב״ם · ספר נשים,yes,,,lev-shalem-on-mishneh-torah-virgin-maiden,
+לב שלם הלכות סוטה,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Woman Suspected of Infidelity 2",רמב״ם · ספר נשים,yes,,,lev-shalem-on-mishneh-torah-woman-suspected-of-infidelity,
+לב שלם הלכות איסורי ביאה,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Forbidden Intercourse 4",רמב״ם · ספר קדושה,yes,,,lev-shalem-on-mishneh-torah-forbidden-intercourse,
+לב שלם הלכות מאכלות אסורות,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Forbidden Foods 3",רמב״ם · ספר קדושה,yes,,,lev-shalem-on-mishneh-torah-forbidden-foods,
+לב שלם הלכות שחיטה,achronim,לב שלם,"sefaria:Lev Shalem on Mishneh Torah, Ritual Slaughter 4",רמב״ם · ספר קדושה,yes,,,lev-shalem-on-mishneh-torah-ritual-slaughter,
+מעשי למלך הלכות בית הבחירה,achronim,מעשי למלך,"sefaria:Ma'asai LaMelekh on Mishneh Torah, The Chosen Temple 1",רמב״ם · ספר עבודה,yes,,,ma-asai-lamelekh-on-mishneh-torah-the-chosen-temple,רבי ישעיה זילברשטיין
+מעשי למלך הלכות כלי המקדש והעובדין בו,achronim,מעשי למלך,"sefaria:Ma'asai LaMelekh on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein 1",רמב״ם · ספר עבודה,yes,,,ma-asai-lamelekh-on-mishneh-torah-vessels-of-the-sanctuary-and-those-who-serve-therein,רבי ישעיה זילברשטיין
+מעשי למלך הלכות ביאת מקדש,achronim,מעשי למלך,"sefaria:Ma'asai LaMelekh on Mishneh Torah, Admission into the Sanctuary 1",רמב״ם · ספר עבודה,yes,,,ma-asai-lamelekh-on-mishneh-torah-admission-into-the-sanctuary,רבי ישעיה זילברשטיין
+מעשי למלך הלכות איסורי המזבח,achronim,מעשי למלך,"sefaria:Ma'asai LaMelekh on Mishneh Torah, Things Forbidden on the Altar 1",רמב״ם · ספר עבודה,yes,,,ma-asai-lamelekh-on-mishneh-torah-things-forbidden-on-the-altar,רבי ישעיה זילברשטיין
+מעשי למלך הלכות מעשה הקרבנות,achronim,מעשי למלך,"sefaria:Ma'asai LaMelekh on Mishneh Torah, Sacrificial Procedure 1",רמב״ם · ספר עבודה,yes,,,ma-asai-lamelekh-on-mishneh-torah-sacrificial-procedure,רבי ישעיה זילברשטיין
+מקורי הרמב״ם לרש״ש מסירת תורה שבעל פה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Transmission of the Oral Law 1",רמב״ם · הקדמה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-transmission-of-the-oral-law,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות יסודי התורה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Foundations of the Torah 2",רמב״ם · ספר המדע,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-foundations-of-the-torah,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות דעות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Human Dispositions 2",רמב״ם · ספר המדע,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-human-dispositions,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות תלמוד תורה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Torah Study 1",רמב״ם · ספר המדע,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-torah-study,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות עבודה זרה וחוקות הגויים,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Foreign Worship and Customs of the Nations 2",רמב״ם · ספר המדע,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-foreign-worship-and-customs-of-the-nations,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות תשובה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Repentance 3",רמב״ם · ספר המדע,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-repentance,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות קריאת שמע,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Reading the Shema 2",רמב״ם · ספר אהבה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-reading-the-shema,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות תפילה וברכת כהנים,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Prayer and the Priestly Blessing 12",רמב״ם · ספר אהבה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-prayer-and-the-priestly-blessing,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות תפילין ומזוזה וספר תורה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 7",רמב״ם · ספר אהבה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-tefillin-mezuzah-and-the-torah-scroll,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות ברכות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Blessings 4",רמב״ם · ספר אהבה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-blessings,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות שבת,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Sabbath 3",רמב״ם · ספר זמנים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-sabbath,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות עירובין,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Eruvin 1",רמב״ם · ספר זמנים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-eruvin,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות שביתת יום טוב,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Rest on a Holiday 3",רמב״ם · ספר זמנים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-rest-on-a-holiday,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות חמץ ומצה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Leavened and Unleavened Bread 1",רמב״ם · ספר זמנים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-leavened-and-unleavened-bread,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות שופר וסוכה ולולב,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Shofar, Sukkah and Lulav 6",רמב״ם · ספר זמנים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-shofar-sukkah-and-lulav,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות שקלים,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Sheqel Dues 4",רמב״ם · ספר זמנים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-sheqel-dues,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות קידוש החודש,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Sanctification of the New Month 1",רמב״ם · ספר זמנים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-sanctification-of-the-new-month,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות תעניות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Fasts 2",רמב״ם · ספר זמנים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-fasts,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות אישות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Marriage 1",רמב״ם · ספר נשים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-marriage,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות גירושין,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Divorce 8",רמב״ם · ספר נשים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-divorce,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות יבום וחליצה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Levirate Marriage and Release 5",רמב״ם · ספר נשים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-levirate-marriage-and-release,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות נערה בתולה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Virgin Maiden 1",רמב״ם · ספר נשים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-virgin-maiden,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות סוטה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Woman Suspected of Infidelity 1",רמב״ם · ספר נשים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-woman-suspected-of-infidelity,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות איסורי ביאה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Intercourse 1",רמב״ם · ספר קדושה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-forbidden-intercourse,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות מאכלות אסורות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Forbidden Foods 10",רמב״ם · ספר קדושה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-forbidden-foods,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות שחיטה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Ritual Slaughter 1",רמב״ם · ספר קדושה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-ritual-slaughter,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות שבועות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Oaths 1",רמב״ם · ספר הפלאה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-oaths,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות נדרים,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Vows 11",רמב״ם · ספר הפלאה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-vows,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות נזירות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Nazariteship 1",רמב״ם · ספר הפלאה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-nazariteship,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות ערכים וחרמין,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Appraisals and Devoted Property 1",רמב״ם · ספר הפלאה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-appraisals-and-devoted-property,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות כלאים,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Diverse Species 7",רמב״ם · ספר זרעים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-diverse-species,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות מתנות עניים,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Gifts to the Poor 1",רמב״ם · ספר זרעים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-gifts-to-the-poor,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות תרומות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Heave Offerings 2",רמב״ם · ספר זרעים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-heave-offerings,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות מעשרות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Tithes 1",רמב״ם · ספר זרעים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-tithes,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות מעשר שני ונטע רבעי,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Second Tithes and Fourth Year's Fruit 1",רמב״ם · ספר זרעים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-second-tithes-and-fourth-year-s-fruit,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות ביכורים ושאר מתנות כהונה שבגבולין,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 2",רמב״ם · ספר זרעים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-first-fruits-and-other-gifts-to-priests-outside-the-sanctuary,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות שמיטה ויובל,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Sabbatical Year and the Jubilee 2",רמב״ם · ספר זרעים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-sabbatical-year-and-the-jubilee,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות ביאת מקדש,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Admission into the Sanctuary 1",רמב״ם · ספר עבודה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-admission-into-the-sanctuary,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות מעשה הקרבנות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Sacrificial Procedure 2",רמב״ם · ספר עבודה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-sacrificial-procedure,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות פסולי המוקדשין,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Sacrifices Rendered Unfit 1",רמב״ם · ספר עבודה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-sacrifices-rendered-unfit,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות עבודת יום הכפורים,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Service on the Day of Atonement 1",רמב״ם · ספר עבודה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-service-on-the-day-of-atonement,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות מעילה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Trespass 3",רמב״ם · ספר עבודה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-trespass,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות קרבן פסח,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Paschal Offering 4",רמב״ם · ספר קרבנות,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-paschal-offering,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות חגיגה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Festival Offering 1",רמב״ם · ספר קרבנות,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-festival-offering,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות בכורות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Firstlings 6",רמב״ם · ספר קרבנות,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-firstlings,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות שגגות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Offerings for Unintentional Transgressions 1",רמב״ם · ספר קרבנות,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-offerings-for-unintentional-transgressions,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות מחוסרי כפרה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Offerings for Those with Incomplete Atonement 1",רמב״ם · ספר קרבנות,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-offerings-for-those-with-incomplete-atonement,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות תמורה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Substitution 4",רמב״ם · ספר קרבנות,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-substitution,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות טומאת מת,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Defilement by a Corpse 15",רמב״ם · ספר טהרה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-defilement-by-a-corpse,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות פרה אדומה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Red Heifer 1",רמב״ם · ספר טהרה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-red-heifer,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות טומאת צרעת,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Defilement by Leprosy 1",רמב״ם · ספר טהרה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-defilement-by-leprosy,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות מטמאי משכב ומושב,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Those Who Defile Bed or Seat 4",רמב״ם · ספר טהרה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-those-who-defile-bed-or-seat,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות שאר אבות הטומאות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Other Sources of Defilement 4",רמב״ם · ספר טהרה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-other-sources-of-defilement,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות טומאת אוכלים,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Defilement of Foods 2",רמב״ם · ספר טהרה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-defilement-of-foods,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות כלים,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Vessels 11",רמב״ם · ספר טהרה,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-vessels,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות נזקי ממון,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Damages to Property 2",רמב״ם · ספר נזיקים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-damages-to-property,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות גזילה ואבידה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Robbery and Lost Property 7",רמב״ם · ספר נזיקים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-robbery-and-lost-property,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות מכירה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Sales 1",רמב״ם · ספר קנין,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-sales,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות זכייה ומתנה,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Ownerless Property and Gifts 7",רמב״ם · ספר קנין,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-ownerless-property-and-gifts,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות עבדים,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Slaves 4",רמב״ם · ספר קנין,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-slaves,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות שכירות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Hiring 5",רמב״ם · ספר משפטים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-hiring,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות טוען ונטען,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Plaintiff and Defendant 4",רמב״ם · ספר משפטים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-plaintiff-and-defendant,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות סנהדרין והעונשין המסורין להם,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, The Sanhedrin and the Penalties within their Jurisdiction 3",רמב״ם · ספר שופטים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-the-sanhedrin-and-the-penalties-within-their-jurisdiction,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות עדות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Testimony 9",רמב״ם · ספר שופטים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-testimony,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות אבל,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Mourning 2",רמב״ם · ספר שופטים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-mourning,"רש״ש, רבי שמואל שטראשון"
+מקורי הרמב״ם לרש״ש הלכות מלכים ומלחמות,achronim,מקורי הרמב״ם לרש״ש,"sefaria:Mekorei HaRambam LeRashash on Mishneh Torah, Kings and Wars 1",רמב״ם · ספר שופטים,yes,,,mekorei-harambam-lerashash-on-mishneh-torah-kings-and-wars,"רש״ש, רבי שמואל שטראשון"
+מלאכת שלמה הלכות יסודי התורה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Foundations of the Torah 5",רמב״ם · ספר המדע,yes,,,melekhet-shelomoh-on-mishneh-torah-foundations-of-the-torah,
+מלאכת שלמה הלכות תלמוד תורה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Torah Study 5",רמב״ם · ספר המדע,yes,,,melekhet-shelomoh-on-mishneh-torah-torah-study,
+מלאכת שלמה הלכות עבודה זרה וחוקות הגויים,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Foreign Worship and Customs of the Nations 12",רמב״ם · ספר המדע,yes,,,melekhet-shelomoh-on-mishneh-torah-foreign-worship-and-customs-of-the-nations,
+מלאכת שלמה הלכות תפילה וברכת כהנים,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Prayer and the Priestly Blessing 1",רמב״ם · ספר אהבה,yes,,,melekhet-shelomoh-on-mishneh-torah-prayer-and-the-priestly-blessing,
+מלאכת שלמה הלכות תפילין ומזוזה וספר תורה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 1",רמב״ם · ספר אהבה,yes,,,melekhet-shelomoh-on-mishneh-torah-tefillin-mezuzah-and-the-torah-scroll,
+מלאכת שלמה הלכות ברכות,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Blessings 5",רמב״ם · ספר אהבה,yes,,,melekhet-shelomoh-on-mishneh-torah-blessings,
+מלאכת שלמה הלכות שבת,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Sabbath 2",רמב״ם · ספר זמנים,yes,,,melekhet-shelomoh-on-mishneh-torah-sabbath,
+מלאכת שלמה הלכות עירובין,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Eruvin 1",רמב״ם · ספר זמנים,yes,,,melekhet-shelomoh-on-mishneh-torah-eruvin,
+מלאכת שלמה הלכות שביתת יום טוב,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Rest on a Holiday 2",רמב״ם · ספר זמנים,yes,,,melekhet-shelomoh-on-mishneh-torah-rest-on-a-holiday,
+מלאכת שלמה הלכות חמץ ומצה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Leavened and Unleavened Bread 2",רמב״ם · ספר זמנים,yes,,,melekhet-shelomoh-on-mishneh-torah-leavened-and-unleavened-bread,
+מלאכת שלמה הלכות שופר וסוכה ולולב,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Shofar, Sukkah and Lulav 1",רמב״ם · ספר זמנים,yes,,,melekhet-shelomoh-on-mishneh-torah-shofar-sukkah-and-lulav,
+מלאכת שלמה הלכות שקלים,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Sheqel Dues 1",רמב״ם · ספר זמנים,yes,,,melekhet-shelomoh-on-mishneh-torah-sheqel-dues,
+מלאכת שלמה הלכות תעניות,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Fasts 1",רמב״ם · ספר זמנים,yes,,,melekhet-shelomoh-on-mishneh-torah-fasts,
+מלאכת שלמה הלכות אישות,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Marriage 3",רמב״ם · ספר נשים,yes,,,melekhet-shelomoh-on-mishneh-torah-marriage,
+מלאכת שלמה הלכות גירושין,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Divorce 2",רמב״ם · ספר נשים,yes,,,melekhet-shelomoh-on-mishneh-torah-divorce,
+מלאכת שלמה הלכות יבום וחליצה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Levirate Marriage and Release 3",רמב״ם · ספר נשים,yes,,,melekhet-shelomoh-on-mishneh-torah-levirate-marriage-and-release,
+מלאכת שלמה הלכות סוטה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Woman Suspected of Infidelity 2",רמב״ם · ספר נשים,yes,,,melekhet-shelomoh-on-mishneh-torah-woman-suspected-of-infidelity,
+מלאכת שלמה הלכות איסורי ביאה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Forbidden Intercourse 22",רמב״ם · ספר קדושה,yes,,,melekhet-shelomoh-on-mishneh-torah-forbidden-intercourse,
+מלאכת שלמה הלכות מאכלות אסורות,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Forbidden Foods 2",רמב״ם · ספר קדושה,yes,,,melekhet-shelomoh-on-mishneh-torah-forbidden-foods,
+מלאכת שלמה הלכות שחיטה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Ritual Slaughter 6",רמב״ם · ספר קדושה,yes,,,melekhet-shelomoh-on-mishneh-torah-ritual-slaughter,
+מלאכת שלמה הלכות שבועות,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Oaths 2",רמב״ם · ספר הפלאה,yes,,,melekhet-shelomoh-on-mishneh-torah-oaths,
+מלאכת שלמה הלכות נדרים,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Vows 5",רמב״ם · ספר הפלאה,yes,,,melekhet-shelomoh-on-mishneh-torah-vows,
+מלאכת שלמה הלכות נזירות,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Nazariteship 1",רמב״ם · ספר הפלאה,yes,,,melekhet-shelomoh-on-mishneh-torah-nazariteship,
+מלאכת שלמה הלכות מתנות עניים,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Gifts to the Poor 8",רמב״ם · ספר זרעים,yes,,,melekhet-shelomoh-on-mishneh-torah-gifts-to-the-poor,
+מלאכת שלמה הלכות תרומות,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Heave Offerings 6",רמב״ם · ספר זרעים,yes,,,melekhet-shelomoh-on-mishneh-torah-heave-offerings,
+מלאכת שלמה הלכות ביכורים ושאר מתנות כהונה שבגבולין,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 11",רמב״ם · ספר זרעים,yes,,,melekhet-shelomoh-on-mishneh-torah-first-fruits-and-other-gifts-to-priests-outside-the-sanctuary,
+מלאכת שלמה הלכות ביאת מקדש,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Admission into the Sanctuary 2",רמב״ם · ספר עבודה,yes,,,melekhet-shelomoh-on-mishneh-torah-admission-into-the-sanctuary,
+מלאכת שלמה הלכות מעשה הקרבנות,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Sacrificial Procedure 3",רמב״ם · ספר עבודה,yes,,,melekhet-shelomoh-on-mishneh-torah-sacrificial-procedure,
+מלאכת שלמה הלכות תמידים ומוספין,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Daily Offerings and Additional Offerings 1",רמב״ם · ספר עבודה,yes,,,melekhet-shelomoh-on-mishneh-torah-daily-offerings-and-additional-offerings,
+מלאכת שלמה הלכות פסולי המוקדשין,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Sacrifices Rendered Unfit 4",רמב״ם · ספר עבודה,yes,,,melekhet-shelomoh-on-mishneh-torah-sacrifices-rendered-unfit,
+מלאכת שלמה הלכות מעילה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Trespass 4",רמב״ם · ספר עבודה,yes,,,melekhet-shelomoh-on-mishneh-torah-trespass,
+מלאכת שלמה הלכות קרבן פסח,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Paschal Offering 1",רמב״ם · ספר קרבנות,yes,,,melekhet-shelomoh-on-mishneh-torah-paschal-offering,
+מלאכת שלמה הלכות טומאת מת,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Defilement by a Corpse 5",רמב״ם · ספר טהרה,yes,,,melekhet-shelomoh-on-mishneh-torah-defilement-by-a-corpse,
+מלאכת שלמה הלכות פרה אדומה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Red Heifer 1",רמב״ם · ספר טהרה,yes,,,melekhet-shelomoh-on-mishneh-torah-red-heifer,
+מלאכת שלמה הלכות טומאת אוכלים,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Defilement of Foods 4",רמב״ם · ספר טהרה,yes,,,melekhet-shelomoh-on-mishneh-torah-defilement-of-foods,
+מלאכת שלמה הלכות גניבה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Theft 1",רמב״ם · ספר נזיקים,yes,,,melekhet-shelomoh-on-mishneh-torah-theft,
+מלאכת שלמה הלכות גזילה ואבידה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Robbery and Lost Property 3",רמב״ם · ספר נזיקים,yes,,,melekhet-shelomoh-on-mishneh-torah-robbery-and-lost-property,
+מלאכת שלמה הלכות חובל ומזיק,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, One Who Injures a Person or Property 7",רמב״ם · ספר נזיקים,yes,,,melekhet-shelomoh-on-mishneh-torah-one-who-injures-a-person-or-property,
+מלאכת שלמה הלכות רוצח ושמירת נפש,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Murderer and the Preservation of Life 7",רמב״ם · ספר נזיקים,yes,,,melekhet-shelomoh-on-mishneh-torah-murderer-and-the-preservation-of-life,
+מלאכת שלמה הלכות מכירה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Sales 1",רמב״ם · ספר קנין,yes,,,melekhet-shelomoh-on-mishneh-torah-sales,
+מלאכת שלמה הלכות זכייה ומתנה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Ownerless Property and Gifts 1",רמב״ם · ספר קנין,yes,,,melekhet-shelomoh-on-mishneh-torah-ownerless-property-and-gifts,
+מלאכת שלמה הלכות שכנים,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Neighbors 6",רמב״ם · ספר קנין,yes,,,melekhet-shelomoh-on-mishneh-torah-neighbors,
+מלאכת שלמה הלכות שלוחין ושותפין,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Agents and Partners 1",רמב״ם · ספר קנין,yes,,,melekhet-shelomoh-on-mishneh-torah-agents-and-partners,
+מלאכת שלמה הלכות עבדים,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Slaves 2",רמב״ם · ספר קנין,yes,,,melekhet-shelomoh-on-mishneh-torah-slaves,
+מלאכת שלמה הלכות שכירות,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Hiring 1",רמב״ם · ספר משפטים,yes,,,melekhet-shelomoh-on-mishneh-torah-hiring,
+מלאכת שלמה הלכות שאלה ופיקדון,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Borrowing and Deposit 1",רמב״ם · ספר משפטים,yes,,,melekhet-shelomoh-on-mishneh-torah-borrowing-and-deposit,
+מלאכת שלמה הלכות מלווה ולווה,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Creditor and Debtor 1",רמב״ם · ספר משפטים,yes,,,melekhet-shelomoh-on-mishneh-torah-creditor-and-debtor,
+מלאכת שלמה הלכות טוען ונטען,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Plaintiff and Defendant 1",רמב״ם · ספר משפטים,yes,,,melekhet-shelomoh-on-mishneh-torah-plaintiff-and-defendant,
+מלאכת שלמה הלכות נחלות,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Inheritances 1",רמב״ם · ספר משפטים,yes,,,melekhet-shelomoh-on-mishneh-torah-inheritances,
+מלאכת שלמה הלכות סנהדרין והעונשין המסורין להם,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, The Sanhedrin and the Penalties within their Jurisdiction 2",רמב״ם · ספר שופטים,yes,,,melekhet-shelomoh-on-mishneh-torah-the-sanhedrin-and-the-penalties-within-their-jurisdiction,
+מלאכת שלמה הלכות עדות,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Testimony 1",רמב״ם · ספר שופטים,yes,,,melekhet-shelomoh-on-mishneh-torah-testimony,
+מלאכת שלמה הלכות ממרים,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Rebels 1",רמב״ם · ספר שופטים,yes,,,melekhet-shelomoh-on-mishneh-torah-rebels,
+מלאכת שלמה הלכות אבל,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Mourning 4",רמב״ם · ספר שופטים,yes,,,melekhet-shelomoh-on-mishneh-torah-mourning,
+מלאכת שלמה הלכות מלכים ומלחמות,achronim,מלאכת שלמה על הרמב״ם,"sefaria:Melekhet Shelomoh on Mishneh Torah, Kings and Wars 8",רמב״ם · ספר שופטים,yes,,,melekhet-shelomoh-on-mishneh-torah-kings-and-wars,
+קונטרס זיקה,achronim,אור שמח,sefaria:Kuntres Zikah 1,רמב״ם · ספר נשים,yes,,,kuntres-zikah,
+ספר המנוחה הלכות שביתת עשור,rishonim,ספר המנוחה,"sefaria:Sefer HaMenucha on Mishneh Torah, Rest on the Tenth of Tishrei 1",רמב״ם · ספר זמנים,yes,,,sefer-hamenucha-on-mishneh-torah-rest-on-the-tenth-of-tishrei,רבי מנוח
+ספר המנוחה הלכות חמץ ומצה,rishonim,ספר המנוחה,"sefaria:Sefer HaMenucha on Mishneh Torah, Leavened and Unleavened Bread 1",רמב״ם · ספר זמנים,yes,,,sefer-hamenucha-on-mishneh-torah-leavened-and-unleavened-bread,רבי מנוח
+ספר המנוחה הלכות שופר וסוכה ולולב,rishonim,ספר המנוחה,"sefaria:Sefer HaMenucha on Mishneh Torah, Shofar, Sukkah and Lulav 1",רמב״ם · ספר זמנים,yes,,,sefer-hamenucha-on-mishneh-torah-shofar-sukkah-and-lulav,רבי מנוח
+תשובה מיראה הלכות תפילין ומזוזה וספר תורה,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 6",רמב״ם · ספר אהבה,yes,,,teshuvah-meyirah-on-mishneh-torah-tefillin-mezuzah-and-the-torah-scroll,
+תשובה מיראה הלכות שבת,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Sabbath 6",רמב״ם · ספר זמנים,yes,,,teshuvah-meyirah-on-mishneh-torah-sabbath,
+תשובה מיראה הלכות עירובין,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Eruvin 8",רמב״ם · ספר זמנים,yes,,,teshuvah-meyirah-on-mishneh-torah-eruvin,
+תשובה מיראה הלכות קידוש החודש,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Sanctification of the New Month 3",רמב״ם · ספר זמנים,yes,,,teshuvah-meyirah-on-mishneh-torah-sanctification-of-the-new-month,
+תשובה מיראה הלכות אישות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Marriage 4",רמב״ם · ספר נשים,yes,,,teshuvah-meyirah-on-mishneh-torah-marriage,
+תשובה מיראה הלכות יבום וחליצה,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Levirate Marriage and Release 5",רמב״ם · ספר נשים,yes,,,teshuvah-meyirah-on-mishneh-torah-levirate-marriage-and-release,
+תשובה מיראה הלכות נערה בתולה,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Virgin Maiden 2",רמב״ם · ספר נשים,yes,,,teshuvah-meyirah-on-mishneh-torah-virgin-maiden,
+תשובה מיראה הלכות איסורי ביאה,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Forbidden Intercourse 14",רמב״ם · ספר קדושה,yes,,,teshuvah-meyirah-on-mishneh-torah-forbidden-intercourse,
+תשובה מיראה הלכות מאכלות אסורות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Forbidden Foods 3",רמב״ם · ספר קדושה,yes,,,teshuvah-meyirah-on-mishneh-torah-forbidden-foods,
+תשובה מיראה הלכות שחיטה,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Ritual Slaughter 8",רמב״ם · ספר קדושה,yes,,,teshuvah-meyirah-on-mishneh-torah-ritual-slaughter,
+תשובה מיראה הלכות שבועות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Oaths 4",רמב״ם · ספר הפלאה,yes,,,teshuvah-meyirah-on-mishneh-torah-oaths,
+תשובה מיראה הלכות נזירות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Nazariteship 7",רמב״ם · ספר הפלאה,yes,,,teshuvah-meyirah-on-mishneh-torah-nazariteship,
+תשובה מיראה הלכות ערכים וחרמין,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Appraisals and Devoted Property 6",רמב״ם · ספר הפלאה,yes,,,teshuvah-meyirah-on-mishneh-torah-appraisals-and-devoted-property,
+תשובה מיראה הלכות מתנות עניים,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Gifts to the Poor 1",רמב״ם · ספר זרעים,yes,,,teshuvah-meyirah-on-mishneh-torah-gifts-to-the-poor,
+תשובה מיראה הלכות תרומות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Heave Offerings 1",רמב״ם · ספר זרעים,yes,,,teshuvah-meyirah-on-mishneh-torah-heave-offerings,
+תשובה מיראה הלכות מעשרות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Tithes 1",רמב״ם · ספר זרעים,yes,,,teshuvah-meyirah-on-mishneh-torah-tithes,
+תשובה מיראה הלכות מעשר שני ונטע רבעי,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Second Tithes and Fourth Year's Fruit 1",רמב״ם · ספר זרעים,yes,,,teshuvah-meyirah-on-mishneh-torah-second-tithes-and-fourth-year-s-fruit,
+תשובה מיראה הלכות ביכורים ושאר מתנות כהונה שבגבולין,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 2",רמב״ם · ספר זרעים,yes,,,teshuvah-meyirah-on-mishneh-torah-first-fruits-and-other-gifts-to-priests-outside-the-sanctuary,
+תשובה מיראה הלכות שמיטה ויובל,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Sabbatical Year and the Jubilee 13",רמב״ם · ספר זרעים,yes,,,teshuvah-meyirah-on-mishneh-torah-sabbatical-year-and-the-jubilee,
+תשובה מיראה הלכות כלי המקדש והעובדין בו,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein 3",רמב״ם · ספר עבודה,yes,,,teshuvah-meyirah-on-mishneh-torah-vessels-of-the-sanctuary-and-those-who-serve-therein,
+תשובה מיראה הלכות ביאת מקדש,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Admission into the Sanctuary 1",רמב״ם · ספר עבודה,yes,,,teshuvah-meyirah-on-mishneh-torah-admission-into-the-sanctuary,
+תשובה מיראה הלכות איסורי המזבח,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Things Forbidden on the Altar 2",רמב״ם · ספר עבודה,yes,,,teshuvah-meyirah-on-mishneh-torah-things-forbidden-on-the-altar,
+תשובה מיראה הלכות מעשה הקרבנות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Sacrificial Procedure 3",רמב״ם · ספר עבודה,yes,,,teshuvah-meyirah-on-mishneh-torah-sacrificial-procedure,
+תשובה מיראה הלכות פסולי המוקדשין,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Sacrifices Rendered Unfit 5",רמב״ם · ספר עבודה,yes,,,teshuvah-meyirah-on-mishneh-torah-sacrifices-rendered-unfit,
+תשובה מיראה הלכות מעילה,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Trespass 1",רמב״ם · ספר עבודה,yes,,,teshuvah-meyirah-on-mishneh-torah-trespass,
+תשובה מיראה הלכות בכורות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Firstlings 1",רמב״ם · ספר קרבנות,yes,,,teshuvah-meyirah-on-mishneh-torah-firstlings,
+תשובה מיראה הלכות שגגות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Offerings for Unintentional Transgressions 6",רמב״ם · ספר קרבנות,yes,,,teshuvah-meyirah-on-mishneh-torah-offerings-for-unintentional-transgressions,
+תשובה מיראה הלכות מחוסרי כפרה,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Offerings for Those with Incomplete Atonement 3",רמב״ם · ספר קרבנות,yes,,,teshuvah-meyirah-on-mishneh-torah-offerings-for-those-with-incomplete-atonement,
+תשובה מיראה הלכות תמורה,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Substitution 4",רמב״ם · ספר קרבנות,yes,,,teshuvah-meyirah-on-mishneh-torah-substitution,
+תשובה מיראה הלכות טומאת מת,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Defilement by a Corpse 1",רמב״ם · ספר טהרה,yes,,,teshuvah-meyirah-on-mishneh-torah-defilement-by-a-corpse,
+תשובה מיראה הלכות טומאת צרעת,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Defilement by Leprosy 2",רמב״ם · ספר טהרה,yes,,,teshuvah-meyirah-on-mishneh-torah-defilement-by-leprosy,
+תשובה מיראה הלכות מטמאי משכב ומושב,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Those Who Defile Bed or Seat 8",רמב״ם · ספר טהרה,yes,,,teshuvah-meyirah-on-mishneh-torah-those-who-defile-bed-or-seat,
+תשובה מיראה הלכות שאר אבות הטומאות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Other Sources of Defilement 11",רמב״ם · ספר טהרה,yes,,,teshuvah-meyirah-on-mishneh-torah-other-sources-of-defilement,
+תשובה מיראה הלכות כלים,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Vessels 1",רמב״ם · ספר טהרה,yes,,,teshuvah-meyirah-on-mishneh-torah-vessels,
+תשובה מיראה הלכות מקואות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Immersion Pools 2",רמב״ם · ספר טהרה,yes,,,teshuvah-meyirah-on-mishneh-torah-immersion-pools,
+תשובה מיראה הלכות נזקי ממון,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Damages to Property 10",רמב״ם · ספר נזיקים,yes,,,teshuvah-meyirah-on-mishneh-torah-damages-to-property,
+תשובה מיראה הלכות גזילה ואבידה,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Robbery and Lost Property 16",רמב״ם · ספר נזיקים,yes,,,teshuvah-meyirah-on-mishneh-torah-robbery-and-lost-property,
+תשובה מיראה הלכות חובל ומזיק,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, One Who Injures a Person or Property 2",רמב״ם · ספר נזיקים,yes,,,teshuvah-meyirah-on-mishneh-torah-one-who-injures-a-person-or-property,
+תשובה מיראה הלכות רוצח ושמירת נפש,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Murderer and the Preservation of Life 2",רמב״ם · ספר נזיקים,yes,,,teshuvah-meyirah-on-mishneh-torah-murderer-and-the-preservation-of-life,
+תשובה מיראה הלכות מכירה,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Sales 6",רמב״ם · ספר קנין,yes,,,teshuvah-meyirah-on-mishneh-torah-sales,
+תשובה מיראה הלכות שכנים,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Neighbors 3",רמב״ם · ספר קנין,yes,,,teshuvah-meyirah-on-mishneh-torah-neighbors,
+תשובה מיראה הלכות שלוחין ושותפין,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Agents and Partners 5",רמב״ם · ספר קנין,yes,,,teshuvah-meyirah-on-mishneh-torah-agents-and-partners,
+תשובה מיראה הלכות עבדים,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Slaves 4",רמב״ם · ספר קנין,yes,,,teshuvah-meyirah-on-mishneh-torah-slaves,
+תשובה מיראה הלכות שכירות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Hiring 2",רמב״ם · ספר משפטים,yes,,,teshuvah-meyirah-on-mishneh-torah-hiring,
+תשובה מיראה הלכות טוען ונטען,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Plaintiff and Defendant 11",רמב״ם · ספר משפטים,yes,,,teshuvah-meyirah-on-mishneh-torah-plaintiff-and-defendant,
+תשובה מיראה הלכות נחלות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Inheritances 4",רמב״ם · ספר משפטים,yes,,,teshuvah-meyirah-on-mishneh-torah-inheritances,
+תשובה מיראה הלכות סנהדרין והעונשין המסורין להם,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, The Sanhedrin and the Penalties within their Jurisdiction 4",רמב״ם · ספר שופטים,yes,,,teshuvah-meyirah-on-mishneh-torah-the-sanhedrin-and-the-penalties-within-their-jurisdiction,
+תשובה מיראה הלכות עדות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Testimony 16",רמב״ם · ספר שופטים,yes,,,teshuvah-meyirah-on-mishneh-torah-testimony,
+תשובה מיראה הלכות ממרים,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Rebels 6",רמב״ם · ספר שופטים,yes,,,teshuvah-meyirah-on-mishneh-torah-rebels,
+תשובה מיראה הלכות אבל,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Mourning 2",רמב״ם · ספר שופטים,yes,,,teshuvah-meyirah-on-mishneh-torah-mourning,
+תשובה מיראה הלכות מלכים ומלחמות,achronim,תשובה מיראה,"sefaria:Teshuvah MeYirah on Mishneh Torah, Kings and Wars 5",רמב״ם · ספר שופטים,yes,,,teshuvah-meyirah-on-mishneh-torah-kings-and-wars,
+צפנת פענח מסירת תורה שבעל פה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Transmission of the Oral Law 1",רמב״ם · הקדמה,yes,,,tzafnat-pa-neach-on-mishneh-torah-transmission-of-the-oral-law,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח מצוות עשה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Positive Mitzvot 7",רמב״ם · הקדמה,yes,,,tzafnat-pa-neach-on-mishneh-torah-positive-mitzvot,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות יסודי התורה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Foundations of the Torah 1",רמב״ם · ספר המדע,yes,,,tzafnat-pa-neach-on-mishneh-torah-foundations-of-the-torah,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות דעות,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Human Dispositions 1",רמב״ם · ספר המדע,yes,,,tzafnat-pa-neach-on-mishneh-torah-human-dispositions,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות תלמוד תורה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Torah Study 1",רמב״ם · ספר המדע,yes,,,tzafnat-pa-neach-on-mishneh-torah-torah-study,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות עבודה זרה וחוקות הגויים,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Foreign Worship and Customs of the Nations 1",רמב״ם · ספר המדע,yes,,,tzafnat-pa-neach-on-mishneh-torah-foreign-worship-and-customs-of-the-nations,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות תשובה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Repentance 1",רמב״ם · ספר המדע,yes,,,tzafnat-pa-neach-on-mishneh-torah-repentance,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות קריאת שמע,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Reading the Shema 1",רמב״ם · ספר אהבה,yes,,,tzafnat-pa-neach-on-mishneh-torah-reading-the-shema,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות תפילה וברכת כהנים,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Prayer and the Priestly Blessing 1",רמב״ם · ספר אהבה,yes,,,tzafnat-pa-neach-on-mishneh-torah-prayer-and-the-priestly-blessing,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות תפילין ומזוזה וספר תורה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 1",רמב״ם · ספר אהבה,yes,,,tzafnat-pa-neach-on-mishneh-torah-tefillin-mezuzah-and-the-torah-scroll,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות ציצית,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Fringes 1",רמב״ם · ספר אהבה,yes,,,tzafnat-pa-neach-on-mishneh-torah-fringes,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות ברכות,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Blessings 1",רמב״ם · ספר אהבה,yes,,,tzafnat-pa-neach-on-mishneh-torah-blessings,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות מילה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Circumcision 1",רמב״ם · ספר אהבה,yes,,,tzafnat-pa-neach-on-mishneh-torah-circumcision,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות שבת,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Sabbath 1",רמב״ם · ספר זמנים,yes,,,tzafnat-pa-neach-on-mishneh-torah-sabbath,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות עירובין,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Eruvin 1",רמב״ם · ספר זמנים,yes,,,tzafnat-pa-neach-on-mishneh-torah-eruvin,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות שביתת עשור,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Rest on the Tenth of Tishrei 1",רמב״ם · ספר זמנים,yes,,,tzafnat-pa-neach-on-mishneh-torah-rest-on-the-tenth-of-tishrei,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות שביתת יום טוב,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Rest on a Holiday 1",רמב״ם · ספר זמנים,yes,,,tzafnat-pa-neach-on-mishneh-torah-rest-on-a-holiday,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות חמץ ומצה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Leavened and Unleavened Bread 1",רמב״ם · ספר זמנים,yes,,,tzafnat-pa-neach-on-mishneh-torah-leavened-and-unleavened-bread,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות שופר וסוכה ולולב,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Shofar, Sukkah and Lulav 1",רמב״ם · ספר זמנים,yes,,,tzafnat-pa-neach-on-mishneh-torah-shofar-sukkah-and-lulav,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות שקלים,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Sheqel Dues 1",רמב״ם · ספר זמנים,yes,,,tzafnat-pa-neach-on-mishneh-torah-sheqel-dues,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות קידוש החודש,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Sanctification of the New Month 1",רמב״ם · ספר זמנים,yes,,,tzafnat-pa-neach-on-mishneh-torah-sanctification-of-the-new-month,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות תעניות,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Fasts 1",רמב״ם · ספר זמנים,yes,,,tzafnat-pa-neach-on-mishneh-torah-fasts,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות מגילה וחנוכה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Scroll of Esther and Hanukkah 1",רמב״ם · ספר זמנים,yes,,,tzafnat-pa-neach-on-mishneh-torah-scroll-of-esther-and-hanukkah,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות אישות,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Marriage 1",רמב״ם · ספר נשים,yes,,,tzafnat-pa-neach-on-mishneh-torah-marriage,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות גירושין,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Divorce 1",רמב״ם · ספר נשים,yes,,,tzafnat-pa-neach-on-mishneh-torah-divorce,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות יבום וחליצה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Levirate Marriage and Release 1",רמב״ם · ספר נשים,yes,,,tzafnat-pa-neach-on-mishneh-torah-levirate-marriage-and-release,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות נערה בתולה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Virgin Maiden 1",רמב״ם · ספר נשים,yes,,,tzafnat-pa-neach-on-mishneh-torah-virgin-maiden,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות סוטה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Woman Suspected of Infidelity 1",רמב״ם · ספר נשים,yes,,,tzafnat-pa-neach-on-mishneh-torah-woman-suspected-of-infidelity,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות איסורי ביאה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Forbidden Intercourse 1",רמב״ם · ספר קדושה,yes,,,tzafnat-pa-neach-on-mishneh-torah-forbidden-intercourse,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות מאכלות אסורות,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Forbidden Foods 1",רמב״ם · ספר קדושה,yes,,,tzafnat-pa-neach-on-mishneh-torah-forbidden-foods,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות שחיטה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Ritual Slaughter 1",רמב״ם · ספר קדושה,yes,,,tzafnat-pa-neach-on-mishneh-torah-ritual-slaughter,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות שבועות,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Oaths 1",רמב״ם · ספר הפלאה,yes,,,tzafnat-pa-neach-on-mishneh-torah-oaths,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות נדרים,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Vows 1",רמב״ם · ספר הפלאה,yes,,,tzafnat-pa-neach-on-mishneh-torah-vows,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות נזירות,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Nazariteship 1",רמב״ם · ספר הפלאה,yes,,,tzafnat-pa-neach-on-mishneh-torah-nazariteship,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות ערכים וחרמין,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Appraisals and Devoted Property 1",רמב״ם · ספר הפלאה,yes,,,tzafnat-pa-neach-on-mishneh-torah-appraisals-and-devoted-property,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות כלאים,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Diverse Species 1",רמב״ם · ספר זרעים,yes,,,tzafnat-pa-neach-on-mishneh-torah-diverse-species,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות מתנות עניים,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Gifts to the Poor 1",רמב״ם · ספר זרעים,yes,,,tzafnat-pa-neach-on-mishneh-torah-gifts-to-the-poor,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח הלכות תרומות,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Mishneh Torah, Heave Offerings 1",רמב״ם · ספר זרעים,yes,,,tzafnat-pa-neach-on-mishneh-torah-heave-offerings,"ראגאטשאווער, רבי יוסף ראזין"
+צפנת פענח על התורה,achronim,ראגאטשאווער,"sefaria:Tzafnat Pa'neach on Torah, Genesis 1:20",על התורה,yes,,,tzafnat-pa-neach-on-torah,"ראגאטשאווער, רבי יוסף ראזין"
+ציוני מהר״ן מסירת תורה שבעל פה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Transmission of the Oral Law 2",רמב״ם · הקדמה,yes,,,tziunei-maharan-on-mishneh-torah-transmission-of-the-oral-law,
+ציוני מהר״ן הלכות יסודי התורה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Foundations of the Torah 9",רמב״ם · ספר המדע,yes,,,tziunei-maharan-on-mishneh-torah-foundations-of-the-torah,
+ציוני מהר״ן הלכות דעות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Human Dispositions 2",רמב״ם · ספר המדע,yes,,,tziunei-maharan-on-mishneh-torah-human-dispositions,
+ציוני מהר״ן הלכות תלמוד תורה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Torah Study 3",רמב״ם · ספר המדע,yes,,,tziunei-maharan-on-mishneh-torah-torah-study,
+ציוני מהר״ן הלכות עבודה זרה וחוקות הגויים,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Foreign Worship and Customs of the Nations 2",רמב״ם · ספר המדע,yes,,,tziunei-maharan-on-mishneh-torah-foreign-worship-and-customs-of-the-nations,
+ציוני מהר״ן הלכות תשובה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Repentance 1",רמב״ם · ספר המדע,yes,,,tziunei-maharan-on-mishneh-torah-repentance,
+ציוני מהר״ן הלכות קריאת שמע,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Reading the Shema 2",רמב״ם · ספר אהבה,yes,,,tziunei-maharan-on-mishneh-torah-reading-the-shema,
+ציוני מהר״ן הלכות תפילה וברכת כהנים,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Prayer and the Priestly Blessing 1",רמב״ם · ספר אהבה,yes,,,tziunei-maharan-on-mishneh-torah-prayer-and-the-priestly-blessing,
+ציוני מהר״ן הלכות תפילין ומזוזה וספר תורה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 1",רמב״ם · ספר אהבה,yes,,,tziunei-maharan-on-mishneh-torah-tefillin-mezuzah-and-the-torah-scroll,
+ציוני מהר״ן הלכות ציצית,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Fringes 2",רמב״ם · ספר אהבה,yes,,,tziunei-maharan-on-mishneh-torah-fringes,
+ציוני מהר״ן הלכות ברכות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Blessings 2",רמב״ם · ספר אהבה,yes,,,tziunei-maharan-on-mishneh-torah-blessings,
+ציוני מהר״ן הלכות מילה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Circumcision 1",רמב״ם · ספר אהבה,yes,,,tziunei-maharan-on-mishneh-torah-circumcision,
+ציוני מהר״ן הלכות שבת,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Sabbath 5",רמב״ם · ספר זמנים,yes,,,tziunei-maharan-on-mishneh-torah-sabbath,
+ציוני מהר״ן הלכות עירובין,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Eruvin 1",רמב״ם · ספר זמנים,yes,,,tziunei-maharan-on-mishneh-torah-eruvin,
+ציוני מהר״ן הלכות שביתת עשור,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Rest on the Tenth of Tishrei 2",רמב״ם · ספר זמנים,yes,,,tziunei-maharan-on-mishneh-torah-rest-on-the-tenth-of-tishrei,
+ציוני מהר״ן הלכות שביתת יום טוב,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Rest on a Holiday 4",רמב״ם · ספר זמנים,yes,,,tziunei-maharan-on-mishneh-torah-rest-on-a-holiday,
+ציוני מהר״ן הלכות חמץ ומצה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Leavened and Unleavened Bread 1",רמב״ם · ספר זמנים,yes,,,tziunei-maharan-on-mishneh-torah-leavened-and-unleavened-bread,
+ציוני מהר״ן הלכות שופר וסוכה ולולב,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Shofar, Sukkah and Lulav 7",רמב״ם · ספר זמנים,yes,,,tziunei-maharan-on-mishneh-torah-shofar-sukkah-and-lulav,
+ציוני מהר״ן הלכות שקלים,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Sheqel Dues 4",רמב״ם · ספר זמנים,yes,,,tziunei-maharan-on-mishneh-torah-sheqel-dues,
+ציוני מהר״ן הלכות קידוש החודש,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Sanctification of the New Month 1",רמב״ם · ספר זמנים,yes,,,tziunei-maharan-on-mishneh-torah-sanctification-of-the-new-month,
+ציוני מהר״ן הלכות תעניות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Fasts 4",רמב״ם · ספר זמנים,yes,,,tziunei-maharan-on-mishneh-torah-fasts,
+ציוני מהר״ן הלכות מגילה וחנוכה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Scroll of Esther and Hanukkah 3",רמב״ם · ספר זמנים,yes,,,tziunei-maharan-on-mishneh-torah-scroll-of-esther-and-hanukkah,
+ציוני מהר״ן הלכות אישות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Marriage 1",רמב״ם · ספר נשים,yes,,,tziunei-maharan-on-mishneh-torah-marriage,
+ציוני מהר״ן הלכות גירושין,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Divorce 7",רמב״ם · ספר נשים,yes,,,tziunei-maharan-on-mishneh-torah-divorce,
+ציוני מהר״ן הלכות יבום וחליצה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Levirate Marriage and Release 4",רמב״ם · ספר נשים,yes,,,tziunei-maharan-on-mishneh-torah-levirate-marriage-and-release,
+ציוני מהר״ן הלכות נערה בתולה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Virgin Maiden 1",רמב״ם · ספר נשים,yes,,,tziunei-maharan-on-mishneh-torah-virgin-maiden,
+ציוני מהר״ן הלכות סוטה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Woman Suspected of Infidelity 2",רמב״ם · ספר נשים,yes,,,tziunei-maharan-on-mishneh-torah-woman-suspected-of-infidelity,
+ציוני מהר״ן הלכות איסורי ביאה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Forbidden Intercourse 2",רמב״ם · ספר קדושה,yes,,,tziunei-maharan-on-mishneh-torah-forbidden-intercourse,
+ציוני מהר״ן הלכות מאכלות אסורות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Forbidden Foods 1",רמב״ם · ספר קדושה,yes,,,tziunei-maharan-on-mishneh-torah-forbidden-foods,
+ציוני מהר״ן הלכות שחיטה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Ritual Slaughter 1",רמב״ם · ספר קדושה,yes,,,tziunei-maharan-on-mishneh-torah-ritual-slaughter,
+ציוני מהר״ן הלכות שבועות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Oaths 5",רמב״ם · ספר הפלאה,yes,,,tziunei-maharan-on-mishneh-torah-oaths,
+ציוני מהר״ן הלכות נדרים,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Vows 1",רמב״ם · ספר הפלאה,yes,,,tziunei-maharan-on-mishneh-torah-vows,
+ציוני מהר״ן הלכות נזירות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Nazariteship 3",רמב״ם · ספר הפלאה,yes,,,tziunei-maharan-on-mishneh-torah-nazariteship,
+ציוני מהר״ן הלכות ערכים וחרמין,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Appraisals and Devoted Property 1",רמב״ם · ספר הפלאה,yes,,,tziunei-maharan-on-mishneh-torah-appraisals-and-devoted-property,
+ציוני מהר״ן הלכות כלאים,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Diverse Species 1",רמב״ם · ספר זרעים,yes,,,tziunei-maharan-on-mishneh-torah-diverse-species,
+ציוני מהר״ן הלכות מתנות עניים,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Gifts to the Poor 1",רמב״ם · ספר זרעים,yes,,,tziunei-maharan-on-mishneh-torah-gifts-to-the-poor,
+ציוני מהר״ן הלכות תרומות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Heave Offerings 2",רמב״ם · ספר זרעים,yes,,,tziunei-maharan-on-mishneh-torah-heave-offerings,
+ציוני מהר״ן הלכות מעשרות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Tithes 1",רמב״ם · ספר זרעים,yes,,,tziunei-maharan-on-mishneh-torah-tithes,
+ציוני מהר״ן הלכות מעשר שני ונטע רבעי,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Second Tithes and Fourth Year's Fruit 2",רמב״ם · ספר זרעים,yes,,,tziunei-maharan-on-mishneh-torah-second-tithes-and-fourth-year-s-fruit,
+ציוני מהר״ן הלכות ביכורים ושאר מתנות כהונה שבגבולין,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 2",רמב״ם · ספר זרעים,yes,,,tziunei-maharan-on-mishneh-torah-first-fruits-and-other-gifts-to-priests-outside-the-sanctuary,
+ציוני מהר״ן הלכות שמיטה ויובל,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Sabbatical Year and the Jubilee 2",רמב״ם · ספר זרעים,yes,,,tziunei-maharan-on-mishneh-torah-sabbatical-year-and-the-jubilee,
+ציוני מהר״ן הלכות בית הבחירה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, The Chosen Temple 1",רמב״ם · ספר עבודה,yes,,,tziunei-maharan-on-mishneh-torah-the-chosen-temple,
+ציוני מהר״ן הלכות כלי המקדש והעובדין בו,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein 2",רמב״ם · ספר עבודה,yes,,,tziunei-maharan-on-mishneh-torah-vessels-of-the-sanctuary-and-those-who-serve-therein,
+ציוני מהר״ן הלכות ביאת מקדש,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Admission into the Sanctuary 1",רמב״ם · ספר עבודה,yes,,,tziunei-maharan-on-mishneh-torah-admission-into-the-sanctuary,
+ציוני מהר״ן הלכות איסורי המזבח,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Things Forbidden on the Altar 2",רמב״ם · ספר עבודה,yes,,,tziunei-maharan-on-mishneh-torah-things-forbidden-on-the-altar,
+ציוני מהר״ן הלכות מעשה הקרבנות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Sacrificial Procedure 3",רמב״ם · ספר עבודה,yes,,,tziunei-maharan-on-mishneh-torah-sacrificial-procedure,
+ציוני מהר״ן הלכות תמידים ומוספין,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Daily Offerings and Additional Offerings 3",רמב״ם · ספר עבודה,yes,,,tziunei-maharan-on-mishneh-torah-daily-offerings-and-additional-offerings,
+ציוני מהר״ן הלכות פסולי המוקדשין,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Sacrifices Rendered Unfit 1",רמב״ם · ספר עבודה,yes,,,tziunei-maharan-on-mishneh-torah-sacrifices-rendered-unfit,
+ציוני מהר״ן הלכות עבודת יום הכפורים,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Service on the Day of Atonement 2",רמב״ם · ספר עבודה,yes,,,tziunei-maharan-on-mishneh-torah-service-on-the-day-of-atonement,
+ציוני מהר״ן הלכות מעילה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Trespass 1",רמב״ם · ספר עבודה,yes,,,tziunei-maharan-on-mishneh-torah-trespass,
+ציוני מהר״ן הלכות קרבן פסח,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Paschal Offering 1",רמב״ם · ספר קרבנות,yes,,,tziunei-maharan-on-mishneh-torah-paschal-offering,
+ציוני מהר״ן הלכות בכורות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Firstlings 1",רמב״ם · ספר קרבנות,yes,,,tziunei-maharan-on-mishneh-torah-firstlings,
+ציוני מהר״ן הלכות שגגות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Offerings for Unintentional Transgressions 1",רמב״ם · ספר קרבנות,yes,,,tziunei-maharan-on-mishneh-torah-offerings-for-unintentional-transgressions,
+ציוני מהר״ן הלכות מחוסרי כפרה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Offerings for Those with Incomplete Atonement 5",רמב״ם · ספר קרבנות,yes,,,tziunei-maharan-on-mishneh-torah-offerings-for-those-with-incomplete-atonement,
+ציוני מהר״ן הלכות תמורה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Substitution 3",רמב״ם · ספר קרבנות,yes,,,tziunei-maharan-on-mishneh-torah-substitution,
+ציוני מהר״ן הלכות טומאת מת,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Defilement by a Corpse 2",רמב״ם · ספר טהרה,yes,,,tziunei-maharan-on-mishneh-torah-defilement-by-a-corpse,
+ציוני מהר״ן הלכות פרה אדומה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Red Heifer 3",רמב״ם · ספר טהרה,yes,,,tziunei-maharan-on-mishneh-torah-red-heifer,
+ציוני מהר״ן הלכות טומאת צרעת,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Defilement by Leprosy 7",רמב״ם · ספר טהרה,yes,,,tziunei-maharan-on-mishneh-torah-defilement-by-leprosy,
+ציוני מהר״ן הלכות מטמאי משכב ומושב,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Those Who Defile Bed or Seat 2",רמב״ם · ספר טהרה,yes,,,tziunei-maharan-on-mishneh-torah-those-who-defile-bed-or-seat,
+ציוני מהר״ן הלכות שאר אבות הטומאות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Other Sources of Defilement 2",רמב״ם · ספר טהרה,yes,,,tziunei-maharan-on-mishneh-torah-other-sources-of-defilement,
+ציוני מהר״ן הלכות טומאת אוכלים,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Defilement of Foods 16",רמב״ם · ספר טהרה,yes,,,tziunei-maharan-on-mishneh-torah-defilement-of-foods,
+ציוני מהר״ן הלכות כלים,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Vessels 7",רמב״ם · ספר טהרה,yes,,,tziunei-maharan-on-mishneh-torah-vessels,
+ציוני מהר״ן הלכות מקואות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Immersion Pools 7",רמב״ם · ספר טהרה,yes,,,tziunei-maharan-on-mishneh-torah-immersion-pools,
+ציוני מהר״ן הלכות נזקי ממון,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Damages to Property 4",רמב״ם · ספר נזיקים,yes,,,tziunei-maharan-on-mishneh-torah-damages-to-property,
+ציוני מהר״ן הלכות גניבה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Theft 3",רמב״ם · ספר נזיקים,yes,,,tziunei-maharan-on-mishneh-torah-theft,
+ציוני מהר״ן הלכות גזילה ואבידה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Robbery and Lost Property 5",רמב״ם · ספר נזיקים,yes,,,tziunei-maharan-on-mishneh-torah-robbery-and-lost-property,
+ציוני מהר״ן הלכות חובל ומזיק,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, One Who Injures a Person or Property 5",רמב״ם · ספר נזיקים,yes,,,tziunei-maharan-on-mishneh-torah-one-who-injures-a-person-or-property,
+ציוני מהר״ן הלכות רוצח ושמירת נפש,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Murderer and the Preservation of Life 2",רמב״ם · ספר נזיקים,yes,,,tziunei-maharan-on-mishneh-torah-murderer-and-the-preservation-of-life,
+ציוני מהר״ן הלכות מכירה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Sales 1",רמב״ם · ספר קנין,yes,,,tziunei-maharan-on-mishneh-torah-sales,
+ציוני מהר״ן הלכות זכייה ומתנה,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Ownerless Property and Gifts 3",רמב״ם · ספר קנין,yes,,,tziunei-maharan-on-mishneh-torah-ownerless-property-and-gifts,
+ציוני מהר״ן הלכות שכנים,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Neighbors 2",רמב״ם · ספר קנין,yes,,,tziunei-maharan-on-mishneh-torah-neighbors,
+ציוני מהר״ן הלכות שלוחין ושותפין,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Agents and Partners 5",רמב״ם · ספר קנין,yes,,,tziunei-maharan-on-mishneh-torah-agents-and-partners,
+ציוני מהר״ן הלכות עבדים,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Slaves 4",רמב״ם · ספר קנין,yes,,,tziunei-maharan-on-mishneh-torah-slaves,
+ציוני מהר״ן הלכות שכירות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Hiring 2",רמב״ם · ספר משפטים,yes,,,tziunei-maharan-on-mishneh-torah-hiring,
+ציוני מהר״ן הלכות טוען ונטען,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Plaintiff and Defendant 1",רמב״ם · ספר משפטים,yes,,,tziunei-maharan-on-mishneh-torah-plaintiff-and-defendant,
+ציוני מהר״ן הלכות נחלות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Inheritances 2",רמב״ם · ספר משפטים,yes,,,tziunei-maharan-on-mishneh-torah-inheritances,
+ציוני מהר״ן הלכות סנהדרין והעונשין המסורין להם,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, The Sanhedrin and the Penalties within their Jurisdiction 2",רמב״ם · ספר שופטים,yes,,,tziunei-maharan-on-mishneh-torah-the-sanhedrin-and-the-penalties-within-their-jurisdiction,
+ציוני מהר״ן הלכות עדות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Testimony 5",רמב״ם · ספר שופטים,yes,,,tziunei-maharan-on-mishneh-torah-testimony,
+ציוני מהר״ן הלכות ממרים,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Rebels 1",רמב״ם · ספר שופטים,yes,,,tziunei-maharan-on-mishneh-torah-rebels,
+ציוני מהר״ן הלכות אבל,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Mourning 1",רמב״ם · ספר שופטים,yes,,,tziunei-maharan-on-mishneh-torah-mourning,
+ציוני מהר״ן הלכות מלכים ומלחמות,achronim,ציוני מהר״ן,"sefaria:Tziunei Maharan on Mishneh Torah, Kings and Wars 1",רמב״ם · ספר שופטים,yes,,,tziunei-maharan-on-mishneh-torah-kings-and-wars,
+יקר תפארת הלכות שלוחין ושותפין,achronim,יקר תפארת,"sefaria:Yekar Tiferet on Mishneh Torah, Agents and Partners 1",רמב״ם · ספר קנין,yes,,,yekar-tiferet-on-mishneh-torah-agents-and-partners,
+יקר תפארת הלכות עבדים,achronim,יקר תפארת,"sefaria:Yekar Tiferet on Mishneh Torah, Slaves 1",רמב״ם · ספר קנין,yes,,,yekar-tiferet-on-mishneh-torah-slaves,
+יכהן פאר הלכות כלי המקדש והעובדין בו,achronim,יכהן פאר,"sefaria:Yekhahen Pe'er on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein 1",רמב״ם · ספר עבודה,yes,,,yekhahen-pe-er-on-mishneh-torah-vessels-of-the-sanctuary-and-those-who-serve-therein,
+יכהן פאר הלכות ביאת מקדש,achronim,יכהן פאר,"sefaria:Yekhahen Pe'er on Mishneh Torah, Admission into the Sanctuary 9",רמב״ם · ספר עבודה,yes,,,yekhahen-pe-er-on-mishneh-torah-admission-into-the-sanctuary,
+יכהן פאר הלכות איסורי המזבח,achronim,יכהן פאר,"sefaria:Yekhahen Pe'er on Mishneh Torah, Things Forbidden on the Altar 1",רמב״ם · ספר עבודה,yes,,,yekhahen-pe-er-on-mishneh-torah-things-forbidden-on-the-altar,
+יכהן פאר הלכות מעשה הקרבנות,achronim,יכהן פאר,"sefaria:Yekhahen Pe'er on Mishneh Torah, Sacrificial Procedure 1",רמב״ם · ספר עבודה,yes,,,yekhahen-pe-er-on-mishneh-torah-sacrificial-procedure,
+יכהן פאר הלכות תמידים ומוספין,achronim,יכהן פאר,"sefaria:Yekhahen Pe'er on Mishneh Torah, Daily Offerings and Additional Offerings 1",רמב״ם · ספר עבודה,yes,,,yekhahen-pe-er-on-mishneh-torah-daily-offerings-and-additional-offerings,
+יכהן פאר הלכות עבודת יום הכפורים,achronim,יכהן פאר,"sefaria:Yekhahen Pe'er on Mishneh Torah, Service on the Day of Atonement 1",רמב״ם · ספר עבודה,yes,,,yekhahen-pe-er-on-mishneh-torah-service-on-the-day-of-atonement,
+יכהן פאר הלכות קרבן פסח,achronim,יכהן פאר,"sefaria:Yekhahen Pe'er on Mishneh Torah, Paschal Offering 1",רמב״ם · ספר קרבנות,yes,,,yekhahen-pe-er-on-mishneh-torah-paschal-offering,
+חידושי מהר״א גריידיץ ירושלמי ברכות,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Berakhot 1,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-berakhot,
+חידושי מהר״א גריידיץ ירושלמי כלאים,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Kilayim 4,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-kilayim,
+חידושי מהר״א גריידיץ ירושלמי מעשר שני,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Maaser Sheni 1,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-maaser-sheni,
+חידושי מהר״א גריידיץ ירושלמי ערלה,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Orlah 1,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-orlah,
+חידושי מהר״א גריידיץ ירושלמי בכורים,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Bikkurim 2,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-bikkurim,
+חידושי מהר״א גריידיץ ירושלמי שבת,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Shabbat 1,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-shabbat,
+חידושי מהר״א גריידיץ ירושלמי פסחים,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Pesachim 9,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-pesachim,
+חידושי מהר״א גריידיץ ירושלמי שקלים,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Shekalim 2,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-shekalim,
+חידושי מהר״א גריידיץ ירושלמי ביצה,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Beitzah 1,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-beitzah,
+חידושי מהר״א גריידיץ ירושלמי חגיגה,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Chagigah 1,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-chagigah,
+חידושי מהר״א גריידיץ ירושלמי יבמות,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Yevamot 1,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-yevamot,
+חידושי מהר״א גריידיץ ירושלמי סוטה,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Sotah 9,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-sotah,
+חידושי מהר״א גריידיץ ירושלמי נדרים,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Nedarim 6,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-nedarim,
+חידושי מהר״א גריידיץ ירושלמי סנהדרין,yerushalmi,חידושי מהר״א גריידיץ,sefaria:Chidushei Rabbi Eliyahu of Greiditz on Jerusalem Talmud Sanhedrin 1,,yes,,,chidushei-rabbi-eliyahu-of-greiditz-on-jerusalem-talmud-sanhedrin,
+הגהות רד״א ירושלמי ברכות,yerushalmi,הגהות רד״א,sefaria:Haggahot RaDO on Jerusalem Talmud Berakhot 1,,yes,,,haggahot-rado-on-jerusalem-talmud-berakhot,
+הגהות רד״א ירושלמי פאה,yerushalmi,הגהות רד״א,sefaria:Haggahot RaDO on Jerusalem Talmud Peah 1,,yes,,,haggahot-rado-on-jerusalem-talmud-peah,
+הגהות רד״א ירושלמי כלאים,yerushalmi,הגהות רד״א,sefaria:Haggahot RaDO on Jerusalem Talmud Kilayim 1,,yes,,,haggahot-rado-on-jerusalem-talmud-kilayim,
+הגהות רד״א ירושלמי תרומות,yerushalmi,הגהות רד״א,sefaria:Haggahot RaDO on Jerusalem Talmud Terumot 1,,yes,,,haggahot-rado-on-jerusalem-talmud-terumot,
+הגהות רד״א ירושלמי מעשרות,yerushalmi,הגהות רד״א,sefaria:Haggahot RaDO on Jerusalem Talmud Maasrot 1,,yes,,,haggahot-rado-on-jerusalem-talmud-maasrot,
+הגהות רד״א ירושלמי חלה,yerushalmi,הגהות רד״א,sefaria:Haggahot RaDO on Jerusalem Talmud Challah 1,,yes,,,haggahot-rado-on-jerusalem-talmud-challah,
+הגהות רד״א ירושלמי שקלים,yerushalmi,הגהות רד״א,sefaria:Haggahot RaDO on Jerusalem Talmud Shekalim 1,,yes,,,haggahot-rado-on-jerusalem-talmud-shekalim,
+הגהות מהר״ם די לונזאנו ירושלמי ברכות,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Berakhot 2,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-berakhot,
+הגהות מהר״ם די לונזאנו ירושלמי פאה,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Peah 7,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-peah,
+הגהות מהר״ם די לונזאנו ירושלמי דמאי,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Demai 5,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-demai,
+הגהות מהר״ם די לונזאנו ירושלמי כלאים,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Kilayim 1,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-kilayim,
+הגהות מהר״ם די לונזאנו ירושלמי תרומות,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Terumot 8,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-terumot,
+הגהות מהר״ם די לונזאנו ירושלמי מעשרות,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Maasrot 1,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-maasrot,
+הגהות מהר״ם די לונזאנו ירושלמי בכורים,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Bikkurim 3,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-bikkurim,
+הגהות מהר״ם די לונזאנו ירושלמי שבת,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Shabbat 2,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-shabbat,
+הגהות מהר״ם די לונזאנו ירושלמי פסחים,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Pesachim 1,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-pesachim,
+הגהות מהר״ם די לונזאנו ירושלמי יומא,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Yoma 5,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-yoma,
+הגהות מהר״ם די לונזאנו ירושלמי שקלים,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Shekalim 7,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-shekalim,
+הגהות מהר״ם די לונזאנו ירושלמי ביצה,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Beitzah 3,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-beitzah,
+הגהות מהר״ם די לונזאנו ירושלמי מועד קטן,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Moed Katan 3,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-moed-katan,
+הגהות מהר״ם די לונזאנו ירושלמי נדרים,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Nedarim 1,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-nedarim,
+הגהות מהר״ם די לונזאנו ירושלמי נזיר,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Nazir 7,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-nazir,
+הגהות מהר״ם די לונזאנו ירושלמי גיטין,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Gittin 5,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-gittin,
+הגהות מהר״ם די לונזאנו ירושלמי קידושין,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Kiddushin 1,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-kiddushin,
+הגהות מהר״ם די לונזאנו ירושלמי בבא קמא,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Bava Kamma 3,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-bava-kamma,
+הגהות מהר״ם די לונזאנו ירושלמי בבא בתרא,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Bava Batra 2,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-bava-batra,
+הגהות מהר״ם די לונזאנו ירושלמי שבועות,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Shevuot 1,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-shevuot,
+הגהות מהר״ם די לונזאנו ירושלמי עבודה זרה,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Avodah Zarah 2,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-avodah-zarah,
+הגהות מהר״ם די לונזאנו ירושלמי מכות,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Makkot 2,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-makkot,
+הגהות מהר״ם די לונזאנו ירושלמי הוריות,yerushalmi,הגהות מהר״ם די לונזאנו,sefaria:Haggahot Rabbi Menachem di Lonzano on Jerusalem Talmud Horayot 3,,yes,,,haggahot-rabbi-menachem-di-lonzano-on-jerusalem-talmud-horayot,
+הגהות יפ״מ ירושלמי ברכות,yerushalmi,הגהות יפ״מ,sefaria:Haggahot YaFeM on Jerusalem Talmud Berakhot 1,,yes,,,haggahot-yafem-on-jerusalem-talmud-berakhot,
+הגהות יפ״מ ירושלמי פאה,yerushalmi,הגהות יפ״מ,sefaria:Haggahot YaFeM on Jerusalem Talmud Peah 1,,yes,,,haggahot-yafem-on-jerusalem-talmud-peah,
+הגהות יפ״מ ירושלמי דמאי,yerushalmi,הגהות יפ״מ,sefaria:Haggahot YaFeM on Jerusalem Talmud Demai 1,,yes,,,haggahot-yafem-on-jerusalem-talmud-demai,
+הגהות יפ״מ ירושלמי כלאים,yerushalmi,הגהות יפ״מ,sefaria:Haggahot YaFeM on Jerusalem Talmud Kilayim 2,,yes,,,haggahot-yafem-on-jerusalem-talmud-kilayim,
+הגהות יפ״מ ירושלמי תרומות,yerushalmi,הגהות יפ״מ,sefaria:Haggahot YaFeM on Jerusalem Talmud Terumot 1,,yes,,,haggahot-yafem-on-jerusalem-talmud-terumot,
+הגהות יפ״מ ירושלמי מעשרות,yerushalmi,הגהות יפ״מ,sefaria:Haggahot YaFeM on Jerusalem Talmud Maasrot 2,,yes,,,haggahot-yafem-on-jerusalem-talmud-maasrot,
+הגהות יפ״מ ירושלמי מעשר שני,yerushalmi,הגהות יפ״מ,sefaria:Haggahot YaFeM on Jerusalem Talmud Maaser Sheni 2,,yes,,,haggahot-yafem-on-jerusalem-talmud-maaser-sheni,
+הגהות יפ״מ ירושלמי חלה,yerushalmi,הגהות יפ״מ,sefaria:Haggahot YaFeM on Jerusalem Talmud Challah 3,,yes,,,haggahot-yafem-on-jerusalem-talmud-challah,
+הגהות יפ״מ ירושלמי ערלה,yerushalmi,הגהות יפ״מ,sefaria:Haggahot YaFeM on Jerusalem Talmud Orlah 3,,yes,,,haggahot-yafem-on-jerusalem-talmud-orlah,
+הגהות יפ״מ ירושלמי בכורים,yerushalmi,הגהות יפ״מ,sefaria:Haggahot YaFeM on Jerusalem Talmud Bikkurim 2,,yes,,,haggahot-yafem-on-jerusalem-talmud-bikkurim,
+הגהות יפ״מ ירושלמי שקלים,yerushalmi,הגהות יפ״מ,sefaria:Haggahot YaFeM on Jerusalem Talmud Shekalim 1,,yes,,,haggahot-yafem-on-jerusalem-talmud-shekalim,
+ככר לאדן ירושלמי ברכות,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Berakhot 6,,yes,,,kikar-laaden-on-jerusalem-talmud-berakhot,חיד״א
+ככר לאדן ירושלמי פאה,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Peah 1,,yes,,,kikar-laaden-on-jerusalem-talmud-peah,חיד״א
+ככר לאדן ירושלמי דמאי,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Demai 2,,yes,,,kikar-laaden-on-jerusalem-talmud-demai,חיד״א
+ככר לאדן ירושלמי כלאים,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Kilayim 1,,yes,,,kikar-laaden-on-jerusalem-talmud-kilayim,חיד״א
+ככר לאדן ירושלמי שביעית,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Sheviit 1,,yes,,,kikar-laaden-on-jerusalem-talmud-sheviit,חיד״א
+ככר לאדן ירושלמי תרומות,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Terumot 2,,yes,,,kikar-laaden-on-jerusalem-talmud-terumot,חיד״א
+ככר לאדן ירושלמי מעשרות,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Maasrot 1,,yes,,,kikar-laaden-on-jerusalem-talmud-maasrot,חיד״א
+ככר לאדן ירושלמי מעשר שני,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Maaser Sheni 1,,yes,,,kikar-laaden-on-jerusalem-talmud-maaser-sheni,חיד״א
+ככר לאדן ירושלמי חלה,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Challah 1,,yes,,,kikar-laaden-on-jerusalem-talmud-challah,חיד״א
+ככר לאדן ירושלמי ערלה,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Orlah 1,,yes,,,kikar-laaden-on-jerusalem-talmud-orlah,חיד״א
+ככר לאדן ירושלמי בכורים,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Bikkurim 1,,yes,,,kikar-laaden-on-jerusalem-talmud-bikkurim,חיד״א
+ככר לאדן ירושלמי שבת,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Shabbat 1,,yes,,,kikar-laaden-on-jerusalem-talmud-shabbat,חיד״א
+ככר לאדן ירושלמי בבא קמא,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Bava Kamma 2,,yes,,,kikar-laaden-on-jerusalem-talmud-bava-kamma,חיד״א
+ככר לאדן ירושלמי בבא מציעא,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Bava Metzia 2,,yes,,,kikar-laaden-on-jerusalem-talmud-bava-metzia,חיד״א
+ככר לאדן ירושלמי סנהדרין,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Sanhedrin 1,,yes,,,kikar-laaden-on-jerusalem-talmud-sanhedrin,חיד״א
+ככר לאדן ירושלמי שבועות,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Shevuot 1,,yes,,,kikar-laaden-on-jerusalem-talmud-shevuot,חיד״א
+ככר לאדן ירושלמי עבודה זרה,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Avodah Zarah 1,,yes,,,kikar-laaden-on-jerusalem-talmud-avodah-zarah,חיד״א
+ככר לאדן ירושלמי מכות,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Makkot 1,,yes,,,kikar-laaden-on-jerusalem-talmud-makkot,חיד״א
+ככר לאדן ירושלמי הוריות,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Horayot 1,,yes,,,kikar-laaden-on-jerusalem-talmud-horayot,חיד״א
+ככר לאדן ירושלמי נדה,yerushalmi,ככר לאדן,sefaria:Kikar LaAden on Jerusalem Talmud Niddah 1,,yes,,,kikar-laaden-on-jerusalem-talmud-niddah,חיד״א
+תוספות הרי״ד ירושלמי ברכות,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Berakhot 3,,yes,,,tosafot-harid-on-jerusalem-talmud-berakhot,
+תוספות הרי״ד ירושלמי פאה,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Peah 1,,yes,,,tosafot-harid-on-jerusalem-talmud-peah,
+תוספות הרי״ד ירושלמי דמאי,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Demai 1,,yes,,,tosafot-harid-on-jerusalem-talmud-demai,
+תוספות הרי״ד ירושלמי כלאים,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Kilayim 7,,yes,,,tosafot-harid-on-jerusalem-talmud-kilayim,
+תוספות הרי״ד ירושלמי שביעית,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Sheviit 1,,yes,,,tosafot-harid-on-jerusalem-talmud-sheviit,
+תוספות הרי״ד ירושלמי תרומות,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Terumot 1,,yes,,,tosafot-harid-on-jerusalem-talmud-terumot,
+תוספות הרי״ד ירושלמי מעשרות,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Maasrot 1,,yes,,,tosafot-harid-on-jerusalem-talmud-maasrot,
+תוספות הרי״ד ירושלמי מעשר שני,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Maaser Sheni 1,,yes,,,tosafot-harid-on-jerusalem-talmud-maaser-sheni,
+תוספות הרי״ד ירושלמי חלה,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Challah 1,,yes,,,tosafot-harid-on-jerusalem-talmud-challah,
+תוספות הרי״ד ירושלמי בכורים,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Bikkurim 2,,yes,,,tosafot-harid-on-jerusalem-talmud-bikkurim,
+תוספות הרי״ד ירושלמי שבת,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Shabbat 1,,yes,,,tosafot-harid-on-jerusalem-talmud-shabbat,
+תוספות הרי״ד ירושלמי פסחים,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Pesachim 1,,yes,,,tosafot-harid-on-jerusalem-talmud-pesachim,
+תוספות הרי״ד ירושלמי יומא,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Yoma 1,,yes,,,tosafot-harid-on-jerusalem-talmud-yoma,
+תוספות הרי״ד ירושלמי שקלים,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Shekalim 1,,yes,,,tosafot-harid-on-jerusalem-talmud-shekalim,
+תוספות הרי״ד ירושלמי סוכה,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Sukkah 1,,yes,,,tosafot-harid-on-jerusalem-talmud-sukkah,
+תוספות הרי״ד ירושלמי ראש השנה,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Rosh Hashanah 1,,yes,,,tosafot-harid-on-jerusalem-talmud-rosh-hashanah,
+תוספות הרי״ד ירושלמי ביצה,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Beitzah 1,,yes,,,tosafot-harid-on-jerusalem-talmud-beitzah,
+תוספות הרי״ד ירושלמי מגילה,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Megillah 1,,yes,,,tosafot-harid-on-jerusalem-talmud-megillah,
+תוספות הרי״ד ירושלמי חגיגה,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Chagigah 1,,yes,,,tosafot-harid-on-jerusalem-talmud-chagigah,
+תוספות הרי״ד ירושלמי מועד קטן,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Moed Katan 1,,yes,,,tosafot-harid-on-jerusalem-talmud-moed-katan,
+תוספות הרי״ד ירושלמי יבמות,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Yevamot 1,,yes,,,tosafot-harid-on-jerusalem-talmud-yevamot,
+תוספות הרי״ד ירושלמי סוטה,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Sotah 1,,yes,,,tosafot-harid-on-jerusalem-talmud-sotah,
+תוספות הרי״ד ירושלמי כתובות,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Ketubot 2,,yes,,,tosafot-harid-on-jerusalem-talmud-ketubot,
+תוספות הרי״ד ירושלמי נדרים,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Nedarim 2,,yes,,,tosafot-harid-on-jerusalem-talmud-nedarim,
+תוספות הרי״ד ירושלמי נזיר,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Nazir 2,,yes,,,tosafot-harid-on-jerusalem-talmud-nazir,
+תוספות הרי״ד ירושלמי גיטין,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Gittin 1,,yes,,,tosafot-harid-on-jerusalem-talmud-gittin,
+תוספות הרי״ד ירושלמי קידושין,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Kiddushin 1,,yes,,,tosafot-harid-on-jerusalem-talmud-kiddushin,
+תוספות הרי״ד ירושלמי בבא קמא,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Bava Kamma 1,,yes,,,tosafot-harid-on-jerusalem-talmud-bava-kamma,
+תוספות הרי״ד ירושלמי בבא מציעא,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Bava Metzia 1,,yes,,,tosafot-harid-on-jerusalem-talmud-bava-metzia,
+תוספות הרי״ד ירושלמי בבא בתרא,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Bava Batra 1,,yes,,,tosafot-harid-on-jerusalem-talmud-bava-batra,
+תוספות הרי״ד ירושלמי סנהדרין,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Sanhedrin 5,,yes,,,tosafot-harid-on-jerusalem-talmud-sanhedrin,
+תוספות הרי״ד ירושלמי עבודה זרה,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Avodah Zarah 2,,yes,,,tosafot-harid-on-jerusalem-talmud-avodah-zarah,
+תוספות הרי״ד ירושלמי מכות,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Makkot 1,,yes,,,tosafot-harid-on-jerusalem-talmud-makkot,
+תוספות הרי״ד ירושלמי הוריות,yerushalmi,תוספות הרי״ד,sefaria:Tosafot HaRid on Jerusalem Talmud Horayot 1,,yes,,,tosafot-harid-on-jerusalem-talmud-horayot,
+הגהות מאלפס ישן ביצה,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Beitzah 1a,ש״ס · מועד,yes,,,hagahot-mealfas-yashan-on-beitzah,
+הגהות מאלפס ישן יומא,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Yoma 1a,ש״ס · מועד,yes,,,hagahot-mealfas-yashan-on-yoma,
+הגהות מאלפס ישן עבודה זרה,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Avodah Zarah 1a,ש״ס · נזיקין,yes,,,hagahot-mealfas-yashan-on-avodah-zarah,
+הגהות מאלפס ישן ברכות,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Berakhot 1b,ש״ס · זרעים,yes,,,hagahot-mealfas-yashan-on-berakhot,
+הגהות מאלפס ישן מועד קטן,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Moed Katan 1a,ש״ס · מועד,yes,,,hagahot-mealfas-yashan-on-moed-katan,
+הגהות מאלפס ישן עירובין,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Eruvin 1a,ש״ס · מועד,yes,,,hagahot-mealfas-yashan-on-eruvin,
+הגהות מאלפס ישן מנחות,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Menachot 1a,ש״ס · קדשים,yes,,,hagahot-mealfas-yashan-on-menachot,
+הגהות מאלפס ישן סוכה,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Sukkah 1b,ש״ס · מועד,yes,,,hagahot-mealfas-yashan-on-sukkah,
+הגהות מאלפס ישן מכות,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Makkot 1a,ש״ס · נזיקין,yes,,,hagahot-mealfas-yashan-on-makkot,
+הגהות מאלפס ישן בבא בתרא,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Bava Batra 1a,ש״ס · נזיקין,yes,,,hagahot-mealfas-yashan-on-bava-batra,
+הגהות מאלפס ישן פסחים,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Pesachim 1a,ש״ס · מועד,yes,,,hagahot-mealfas-yashan-on-pesachim,
+הגהות מאלפס ישן שבת,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Shabbat 1a,ש״ס · מועד,yes,,,hagahot-mealfas-yashan-on-shabbat,
+הגהות מאלפס ישן מגילה,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Megillah 2a,ש״ס · מועד,yes,,,hagahot-mealfas-yashan-on-megillah,
+הגהות מאלפס ישן סנהדרין,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Sanhedrin 1b,ש״ס · נזיקין,yes,,,hagahot-mealfas-yashan-on-sanhedrin,
+הגהות מאלפס ישן תענית,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Taanit 1a,ש״ס · מועד,yes,,,hagahot-mealfas-yashan-on-taanit,
+הגהות מאלפס ישן שבועות,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Shevuot 2a,ש״ס · נזיקין,yes,,,hagahot-mealfas-yashan-on-shevuot,
+הגהות מאלפס ישן בבא קמא,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Bava Kamma 1a,ש״ס · נזיקין,yes,,,hagahot-mealfas-yashan-on-bava-kamma,
+הגהות מאלפס ישן בבא מציעא,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Bava Metzia 1a,ש״ס · נזיקין,yes,,,hagahot-mealfas-yashan-on-bava-metzia,
+הגהות מאלפס ישן ראש השנה,rishonim,הגהות מאלפס ישן,sefaria:Hagahot MeAlfas Yashan on Rosh Hashanah 1b,ש״ס · מועד,yes,,,hagahot-mealfas-yashan-on-rosh-hashanah,
+כתוב שם כתוב שם ברכות,rishonim,כתוב שם,sefaria:Katuv Sham on Berakhot 1a,ש״ס · זרעים,yes,,,katuv-sham-on-berakhot,
+כתוב שם כתוב שם תענית,rishonim,כתוב שם,sefaria:Katuv Sham on Taanit 1b,ש״ס · מועד,yes,,,katuv-sham-on-taanit,
+כתוב שם כתוב שם סוכה,rishonim,כתוב שם,sefaria:Katuv Sham on Sukkah 1b,ש״ס · מועד,yes,,,katuv-sham-on-sukkah,
+כתוב שם כתוב שם מגילה,rishonim,כתוב שם,sefaria:Katuv Sham on Megillah 1b,ש״ס · מועד,yes,,,katuv-sham-on-megillah,
+כתוב שם כתוב שם פסחים,rishonim,כתוב שם,sefaria:Katuv Sham on Pesachim 1a,ש״ס · מועד,yes,,,katuv-sham-on-pesachim,
+כתוב שם כתוב שם ביצה,rishonim,כתוב שם,sefaria:Katuv Sham on Beitzah 1a,ש״ס · מועד,yes,,,katuv-sham-on-beitzah,
+כתוב שם כתוב שם מועד קטן,rishonim,כתוב שם,sefaria:Katuv Sham on Moed Katan 31,ש״ס · מועד,yes,,,katuv-sham-on-moed-katan,
+רבינו אפרים בבא קמא,rishonim,,sefaria:Rabbeinu Efrayim on Bava Kamma 6a,ש״ס · נזיקין,yes,,,rabbeinu-efrayim-on-bava-kamma,
+רבינו יהונתן מלוניל עירובין,rishonim,,sefaria:Rabbeinu Yehonatan of Lunel on Eruvin 1a,ש״ס · מועד,yes,,,rabbeinu-yehonatan-of-lunel-on-eruvin,
+ספר הזכות גיטין,rishonim,ספר הזכות,sefaria:Sefer HaZekhut on Gittin 1b,ש״ס · נשים,yes,,,sefer-hazekhut-on-gittin,רמב״ן
+ספר הזכות כתובות,rishonim,ספר הזכות,sefaria:Sefer HaZekhut on Ketubot 14b,ש״ס · נשים,yes,,,sefer-hazekhut-on-ketubot,רמב״ן
+ספר הזכות יבמות,rishonim,ספר הזכות,sefaria:Sefer HaZekhut on Yevamot 1a,ש״ס · נשים,yes,,,sefer-hazekhut-on-yevamot,רמב״ן
+חידושי הרמב״ם ראש השנה,rishonim,רמב״ם,sefaria:Chiddushei HaRambam on Rosh Hashanah 6a,ש״ס · מועד,yes,,,chiddushei-harambam-on-rosh-hashanah,
+רב ניסים גאון ברכות,rishonim,רב ניסים גאון,sefaria:Rav Nissim Gaon on Berakhot 2a,ש״ס · זרעים,yes,,,rav-nissim-gaon-on-berakhot,
+רב ניסים גאון שבת,rishonim,רב ניסים גאון,sefaria:Rav Nissim Gaon on Shabbat 4a,ש״ס · מועד,yes,,,rav-nissim-gaon-on-shabbat,
+רב ניסים גאון עירובין,rishonim,רב ניסים גאון,sefaria:Rav Nissim Gaon on Eruvin 2a,ש״ס · מועד,yes,,,rav-nissim-gaon-on-eruvin,
+מבוא התלמוד,achronim,,sefaria:Mevo HaTalmud (Chajes) 1,כללי הש״ס,yes,,,mevo-hatalmud-chajes,מהר״ץ חיות
+בנין יהושע אבות דרבי נתן,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Binyan Yehoshua on Avot D'Rabbi Natan 1,,yes,,,binyan-yehoshua-on-avot-d-rabbi-natan,
+פירוש החיד״א גרים,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Commentary of Chida on Tractate Gerim 1,,yes,,,commentary-of-chida-on-tractate-gerim,
+נוסחת הגר״א אבות דרבי נתן,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Gra's Nuschah on Avot D'Rabbi Natan 1,,yes,,,gra-s-nuschah-on-avot-d-rabbi-natan,
+נוסחת הגר״א דרך ארץ רבה,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Gra's Nuschah on Tractate Derekh Eretz Rabbah 1,,yes,,,gra-s-nuschah-on-tractate-derekh-eretz-rabbah,
+נוסחת הגר״א כלה,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Gra's Nuschah on Tractate Kallah 1,,yes,,,gra-s-nuschah-on-tractate-kallah,
+נוסחת הגר״א דרך ארץ זוטא,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Gra's Nuschah on Tractate Derekh Eretz Zuta 1,,yes,,,gra-s-nuschah-on-tractate-derekh-eretz-zuta,
+נוסחת הגר״א סופרים,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Gra's Nuschah on Tractate Soferim 1,,yes,,,gra-s-nuschah-on-tractate-soferim,
+נוסחת הגר״א שמחות,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Gra's Nuschah on Tractate Semachot 1,,yes,,,gra-s-nuschah-on-tractate-semachot,
+הגהות הגרי״ב גרים,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Haggahot R' Yeshaya Berlin on Tractate Gerim 1,,yes,,,haggahot-r-yeshaya-berlin-on-tractate-gerim,
+הגהות הגרי״ב אבות דרבי נתן,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Haggahot R' Yeshaya Berlin on Avot D'Rabbi Natan 1,,yes,,,haggahot-r-yeshaya-berlin-on-avot-d-rabbi-natan,
+הגהות הגרי״ב דרך ארץ רבה,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Haggahot R' Yeshaya Berlin on Tractate Derekh Eretz Rabbah 1,,yes,,,haggahot-r-yeshaya-berlin-on-tractate-derekh-eretz-rabbah,
+הגהות הגרי״ב כלה,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Haggahot R' Yeshaya Berlin on Tractate Kallah 1,,yes,,,haggahot-r-yeshaya-berlin-on-tractate-kallah,
+הגהות הגרי״ב דרך ארץ זוטא,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Haggahot R' Yeshaya Berlin on Tractate Derekh Eretz Zuta 1,,yes,,,haggahot-r-yeshaya-berlin-on-tractate-derekh-eretz-zuta,
+הגהות הגרי״ב סופרים,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Haggahot R' Yeshaya Berlin on Tractate Soferim 1,,yes,,,haggahot-r-yeshaya-berlin-on-tractate-soferim,
+הגהות הגרי״ב שמחות,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Haggahot R' Yeshaya Berlin on Tractate Semachot 1,,yes,,,haggahot-r-yeshaya-berlin-on-tractate-semachot,
+הגהות יעב״ץ אבות דרבי נתן,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Haggahot Ya'avetz on Avot D'Rabbi Natan 1,,yes,,,haggahot-ya-avetz-on-avot-d-rabbi-natan,
+הגהות יעב״ץ דרך ארץ רבה,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Haggahot Ya'avetz on Tractate Derekh Eretz Rabbah 2,,yes,,,haggahot-ya-avetz-on-tractate-derekh-eretz-rabbah,
+הגהות יעב״ץ דרך ארץ זוטא,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Haggahot Ya'avetz on Tractate Derekh Eretz Zuta 1,,yes,,,haggahot-ya-avetz-on-tractate-derekh-eretz-zuta,
+הגהות יעב״ץ סופרים,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Haggahot Ya'avetz on Tractate Soferim 1,,yes,,,haggahot-ya-avetz-on-tractate-soferim,
+הגהות יעב״ץ שמחות,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Haggahot Ya'avetz on Tractate Semachot 7,,yes,,,haggahot-ya-avetz-on-tractate-semachot,
+כסא רחמים אבות דרבי נתן,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Kisse Rahamim on Avot D'Rabbi Natan 1,,yes,,,kisse-rahamim-on-avot-d-rabbi-natan,
+כסא רחמים כלה,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Kisse Rahamim on Tractate Kallah 1,,yes,,,kisse-rahamim-on-tractate-kallah,
+כסא רחמים סופרים,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Kisse Rahamim on Tractate Soferim 1,,yes,,,kisse-rahamim-on-tractate-soferim,
+לב חכמים שמחות,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Lev Hakhamim on Tractate Semachot 1,,yes,,,lev-hakhamim-on-tractate-semachot,
+מצפה איתן אבות דרבי נתן,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Mitzpeh Etan on Avot D'Rabbi Natan 2,,yes,,,mitzpeh-etan-on-avot-d-rabbi-natan,
+נחלת יעקב גרים,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Nachalat Ya'akov on Tractate Gerim 1,,yes,,,nachalat-ya-akov-on-tractate-gerim,
+נחלת יעקב דרך ארץ רבה,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Nachalat Ya'akov on Tractate Derekh Eretz Rabbah 1,,yes,,,nachalat-ya-akov-on-tractate-derekh-eretz-rabbah,
+נחלת יעקב כלה,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Nachalat Ya'akov on Tractate Kallah 1,,yes,,,nachalat-ya-akov-on-tractate-kallah,
+נחלת יעקב דרך ארץ זוטא,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Nachalat Ya'akov on Tractate Derekh Eretz Zuta 1,,yes,,,nachalat-ya-akov-on-tractate-derekh-eretz-zuta,
+נחלת יעקב סופרים,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Nachalat Ya'akov on Tractate Soferim 1,,yes,,,nachalat-ya-akov-on-tractate-soferim,
+נחלת יעקב שמחות,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Nachalat Ya'akov on Tractate Semachot 1,,yes,,,nachalat-ya-akov-on-tractate-semachot,
+ראשון לציון אבות דרבי נתן,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Rishon Letzion on Avot D'Rabbi Natan 1,,yes,,,rishon-letzion-on-avot-d-rabbi-natan,
+ראשון לציון סופרים,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Rishon Letzion on Tractate Soferim 1,,yes,,,rishon-letzion-on-tractate-soferim,
+תומת ישרים אבות דרבי נתן,yerushalmi,מפרשים על מסכתות קטנות,sefaria:Tumat Yesharim on Avot D'Rabbi Natan 1,,yes,,,tumat-yesharim-on-avot-d-rabbi-natan,
+באר הגולה אורח חיים,achronim,באר הגולה,"sefaria:Be'er HaGolah on Shulchan Arukh, Orach Chayim 1",שולחן ערוך,yes,,,be-er-hagolah-on-shulchan-arukh-orach-chayim,רבי משה רבקה׳ס
+באר הגולה יורה דעה,achronim,באר הגולה,"sefaria:Be'er HaGolah on Shulchan Arukh, Yoreh De'ah 1",שולחן ערוך,yes,,,be-er-hagolah-on-shulchan-arukh-yoreh-de-ah,רבי משה רבקה׳ס
+באר הגולה אבן העזר,achronim,באר הגולה,"sefaria:Be'er HaGolah on Shulchan Arukh, Even HaEzer 1",שולחן ערוך,yes,,,be-er-hagolah-on-shulchan-arukh-even-haezer,רבי משה רבקה׳ס
+באר הגולה חושן משפט,achronim,באר הגולה,"sefaria:Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 1",שולחן ערוך,yes,,,be-er-hagolah-on-shulchan-arukh-choshen-mishpat,רבי משה רבקה׳ס
+שערי תשובה אורח חיים,achronim,,"sefaria:Sha'arei Teshuvah on Shulchan Arukh, Orach Chayim 1",שולחן ערוך,yes,,,sha-arei-teshuvah-on-shulchan-arukh-orach-chayim,רבי חיים מרדכי מרגליות
+נתיב חיים אורח חיים,achronim,,"sefaria:Netiv Chayim on Shulchan Arukh, Orach Chayim 1",שולחן ערוך,yes,,,netiv-chayim-on-shulchan-arukh-orach-chayim,
+פסקי הסידור,halacha,,"sefaria:Piskei HaSiddur, Rising In The Morning",שולחן ערוך הרב,yes,,,piskei-hasiddur,בעל התניא
+סדר ברכת הנהנין,halacha,,sefaria:Seder Birkat HaNehenin 1,שולחן ערוך הרב,yes,,,seder-birkat-hanehenin,בעל התניא
+השגות הרמב״ן על ספר המצוות,halacha,,"sefaria:Hasagot HaRamban on Sefer HaMitzvot, Introduction",ספרי המצוות,yes,,,hasagot-haramban-on-sefer-hamitzvot,
+באר מים חיים על חפץ חיים,halacha,,"sefaria:Be'er Mayim Chaim on Chafetz Chaim, Introduction to the Laws of the Prohibition of Lashon Hara and Rechilut, Negative Commandments 1",אחרונים,yes,,,be-er-mayim-chaim-on-chafetz-chaim,חפץ חיים
+נתיב חסד על אהבת חסד,halacha,,"sefaria:Netiv Chesed on Ahavat Chesed, Introduction",אחרונים,yes,,,netiv-chesed-on-ahavat-chesed,חפץ חיים
+בדק הבית על תורת הבית,halacha,,"sefaria:Bedek HaBayit on Torat HaBayit HaArokh, The First House, The First Gate 1",ראשונים,yes,,,bedek-habayit-on-torat-habayit-haarokh,רא״ה
+משמרת הבית על תורת הבית,halacha,,"sefaria:Mishmeret HaBayit on Torat HaBayit HaAroch, The First House, The First Gate 1",ראשונים,yes,,,mishmeret-habayit-on-torat-habayit-haaroch,רשב״א
+ברית משה,halacha,,"sefaria:Brit Moshe, Negative Commandments 1",ספרי המצוות,yes,,,brit-moshe,
+ברית עולם על ספר חסידים,mussar,,sefaria:Brit Olam on Sefer Chasidim 1,מוסר,yes,,,brit-olam-on-sefer-chasidim,
+הגהות רבינו פרץ על הסמ״ק,halacha,,sefaria:Haggahot Rabbeinu Peretz on Sefer Mitzvot Katan 1,ספרי המצוות,yes,,,haggahot-rabbeinu-peretz-on-sefer-mitzvot-katan,
+הגהות חדשות על הסמ״ק,halacha,,sefaria:Haggahot Chadashot on Sefer Mitzvot Katan 1,ספרי המצוות,yes,,,haggahot-chadashot-on-sefer-mitzvot-katan,
+שאילת שלום על השאילתות,halacha,,sefaria:Sheilat Shalom on Sheiltot d'Rav Achai Gaon 1,ראשונים,yes,,,sheilat-shalom-on-sheiltot-d-rav-achai-gaon,
+מראות הצובאות יהושע,achronim,אלשיך,sefaria:Marot HaTzoveot on Joshua 1,נביאים,yes,,,marot-hatzoveot-on-joshua,אלשיך
+מראות הצובאות שופטים,achronim,אלשיך,sefaria:Marot HaTzoveot on Judges 1,נביאים,yes,,,marot-hatzoveot-on-judges,אלשיך
+מראות הצובאות שמואל א,achronim,אלשיך,sefaria:Marot HaTzoveot on I Samuel 1,נביאים,yes,,,marot-hatzoveot-on-i-samuel,אלשיך
+מראות הצובאות שמואל ב,achronim,אלשיך,sefaria:Marot HaTzoveot on II Samuel 1,נביאים,yes,,,marot-hatzoveot-on-ii-samuel,אלשיך
+מראות הצובאות מלכים א,achronim,אלשיך,sefaria:Marot HaTzoveot on I Kings 1,נביאים,yes,,,marot-hatzoveot-on-i-kings,אלשיך
+מראות הצובאות מלכים ב,achronim,אלשיך,sefaria:Marot HaTzoveot on II Kings 1,נביאים,yes,,,marot-hatzoveot-on-ii-kings,אלשיך
+פלגי מים איכה,achronim,,sefaria:Palgei Mayim on Lamentations 1,כתובים,yes,,,palgei-mayim-on-lamentations,
+תעלומות חכמה קהלת,achronim,,sefaria:Ta'alumot Chokhmah on Ecclesiastes 1,כתובים,yes,,,ta-alumot-chokhmah-on-ecclesiastes,
+אדרת אליהו (בן איש חי),achronim,,"sefaria:Aderet Eliyahu (Rabbi Yosef Chaim), Title Page",על התורה,yes,,,aderet-eliyahu-rabbi-yosef-chaim,בן איש חי
+עוד יוסף חי; דרשות,achronim,,"sefaria:Od Yosef Chai; Derashot, Introduction",על התורה,yes,,,od-yosef-chai-derashot,בן איש חי
+נחל שורק,achronim,חיד״א,"sefaria:Nachal Sorek, Haftarah of Bereshit",נביאים,yes,,,nachal-sorek,
+מנחת עני על התורה,achronim,ערוך לנר,"sefaria:Minchat Ani on Torah, An Introduction by the Author's Son",על התורה,yes,,,minchat-ani-on-torah,ערוך לנר
+ישע אלהים אסתר,achronim,,sefaria:Yesha Elohim on Esther 1,כתובים,yes,,,yesha-elohim-on-esther,
+משמיע ישועה,rishonim,אברבנאל,"sefaria:Mashmia Yeshuah, Introduction",נביאים,yes,,,mashmia-yeshuah,אברבנאל
+עטרת זקנים,rishonim,אברבנאל,sefaria:Ateret Zekeinim 1,על התורה,yes,,,ateret-zekeinim,אברבנאל
+רס״ג בראשית,rishonim,רס״ג,sefaria:Saadia Gaon on Genesis 1:1,על התורה,yes,,,saadia-gaon-on-genesis,
+רס״ג עזרא,rishonim,רס״ג,sefaria:Saadia Gaon on Ezra 1,כתובים,yes,,,saadia-gaon-on-ezra,
+רס״ג נחמיה,rishonim,רס״ג,sefaria:Saadia Gaon on Nehemiah 1,כתובים,yes,,,saadia-gaon-on-nehemiah,
+אבן עזרא הקצר שמות,rishonim,אבן עזרא,sefaria:Ibn Ezra HaKatzar on Exodus 1:1,על התורה,yes,,,ibn-ezra-hakatzar-on-exodus,
+אבן עזרא מהדורא תנינא אסתר,rishonim,אבן עזרא,sefaria:Second Version of Ibn Ezra on Esther 1,כתובים,yes,,,second-version-of-ibn-ezra-on-esther,
+רש״י על אבות,rishonim,,sefaria:Rashi on Avot 1,משניות · נזיקין,yes,,,rashi-on-avot,
+נחלת אבות,rishonim,אברבנאל,sefaria:Nachalat Avot on Avot 1,משניות · נזיקין,yes,,,nachalat-avot-on-avot,אברבנאל
+רבינו שמעיה מדות,rishonim,,sefaria:R' Shemaiah on Mishnah Middot 1,משניות · קדשים,yes,,,r-shemaiah-on-mishnah-middot,
+ראב״ד דמאי,rishonim,ראב״ד,sefaria:Ra'avad on Mishnah Demai 7,משניות · זרעים,yes,,,ra-avad-on-mishnah-demai,
+ראב״ד עדיות,rishonim,ראב״ד,sefaria:Ra'avad on Mishnah Eduyot 1,משניות · נזיקין,yes,,,ra-avad-on-mishnah-eduyot,
+ראב״ד קינים,rishonim,ראב״ד,sefaria:Ra'avad on Mishnah Kinnim 1,משניות · קדשים,yes,,,ra-avad-on-mishnah-kinnim,
+הקדמת הרמב״ם למשנה,rishonim,רמב״ם,sefaria:Rambam Introduction to the Mishnah 1,משניות · זרעים,yes,,,rambam-introduction-to-the-mishnah,
+הקדמת הרמב״ם לסדר קדשים,rishonim,רמב״ם,sefaria:Rambam Introduction to Seder Kodashim,משניות · קדשים,yes,,,rambam-introduction-to-seder-kodashim,
+הקדמת הרמב״ם לסדר טהרות,rishonim,רמב״ם,sefaria:Rambam Introduction to Seder Tahorot,משניות · טהרות,yes,,,rambam-introduction-to-seder-tahorot,
+פרקי משה על אבות,achronim,,sefaria:Pirkei Moshe on Avot 1,משניות · נזיקין,yes,,,pirkei-moshe-on-avot,
+זרוע ימין על אבות,achronim,חיד״א,sefaria:Zeroa Yamin 1,משניות · נזיקין,yes,,,zeroa-yamin,
+ספרא,mussar,,"sefaria:Sifra, Baraita DeRabbi Yishmael",מדרשים,yes,,,sifra,
+ראב״ד על ספרא,mussar,,"sefaria:Ra'avad on Sifra, Baraita DeRabbi Yishmael 1",מדרשים,yes,,,ra-avad-on-sifra,
+חפץ חיים על ספרא,mussar,,"sefaria:Chafetz Chaim on Sifra, Introduction",מדרשים,yes,,,chafetz-chaim-on-sifra,
+רש״י בראשית רבה,mussar,,sefaria:Rashi on Bereshit Rabbah 1,מדרש רבה,yes,,,rashi-on-bereshit-rabbah,
+משנת דרבי אליעזר בראשית רבה,mussar,משנת דרבי אליעזר,sefaria:Mishnat DeRabbi Eliezer on Bereshit Rabbah 1,מדרש רבה,yes,,,mishnat-derabbi-eliezer-on-bereshit-rabbah,
+משנת דרבי אליעזר רות רבה,mussar,משנת דרבי אליעזר,sefaria:Mishnat DeRabbi Eliezer on Ruth Rabbah 1,מדרש רבה,yes,,,mishnat-derabbi-eliezer-on-ruth-rabbah,
+משנת דרבי אליעזר אסתר רבה,mussar,משנת דרבי אליעזר,sefaria:Mishnat DeRabbi Eliezer on Esther Rabbah 1,מדרש רבה,yes,,,mishnat-derabbi-eliezer-on-esther-rabbah,
+משנת דרבי אליעזר קהלת רבה,mussar,משנת דרבי אליעזר,sefaria:Mishnat DeRabbi Eliezer on Kohelet Rabbah 1,מדרש רבה,yes,,,mishnat-derabbi-eliezer-on-kohelet-rabbah,
+משנת דרבי אליעזר איכה רבה,mussar,משנת דרבי אליעזר,sefaria:Mishnat DeRabbi Eliezer on Eichah Rabbah 1,מדרש רבה,yes,,,mishnat-derabbi-eliezer-on-eichah-rabbah,
+יפה קול שיר השירים רבה,mussar,,sefaria:Yefeh Kol on Shir HaShirim Rabbah 1,מדרש רבה,yes,,,yefeh-kol-on-shir-hashirim-rabbah,
+ביאור הרד״ל על פרקי דרבי אליעזר,mussar,,sefaria:Beur HaRadal on Pirkei DeRabbi Eliezer 1,מדרשים,yes,,,beur-haradal-on-pirkei-derabbi-eliezer,
+ביאור הגר״א על סדר עולם,mussar,,sefaria:Vilna Gaon on Seder Olam Rabbah 1,מדרשים,yes,,,vilna-gaon-on-seder-olam-rabbah,
+הגהות יעב״ץ על סדר עולם,mussar,,sefaria:Yaakov Emden on Seder Olam Rabbah 1,מדרשים,yes,,,yaakov-emden-on-seder-olam-rabbah,
+ריטב״א על הגדה,siddur,,"sefaria:Commentary of Ritva on Pesach Haggadah, Magid, Ha Lachma Anya 2",הגדה און תפילות,yes,,,commentary-of-ritva-on-pesach-haggadah,
+שבלי הלקט על הגדה,siddur,,"sefaria:Shibolei HaLeket on Pesach Haggadah, Kadesh 2",הגדה און תפילות,yes,,,shibolei-haleket-on-pesach-haggadah,רבי צדקיה הרופא
+מדרש בחידוש על הגדה,siddur,,"sefaria:Midrash BeChiddush on Pesach Haggadah, Introduction",הגדה און תפילות,yes,,,midrash-bechiddush-on-pesach-haggadah,
+כוס של אליהו על הגדה,siddur,,"sefaria:Kos Eliyahu on Pesach Haggadah, Magid, Ha Lachma Anya 3",הגדה און תפילות,yes,,,kos-eliyahu-on-pesach-haggadah,
+אפוד בד על הגדה,siddur,,"sefaria:Ephod Bad on Pesach Haggadah, Magid, Ha Lachma Anya 3",הגדה און תפילות,yes,,,ephod-bad-on-pesach-haggadah,
+בתי הנפש על הגדה,siddur,,"sefaria:Batei HaNefesh on Pesach Haggadah, Magid, Ha Lachma Anya 3",הגדה און תפילות,yes,,,batei-hanefesh-on-pesach-haggadah,
+פה אחד על הגדה,siddur,,"sefaria:Peh Echad on Pesach Haggadah, Magid, Ha Lachma Anya 3",הגדה און תפילות,yes,,,peh-echad-on-pesach-haggadah,
+זרוע ימין על הגדה,siddur,,"sefaria:Zeroa Yamin on Pesach Haggadah, Magid, Ha Lachma Anya 3",הגדה און תפילות,yes,,,zeroa-yamin-on-pesach-haggadah,
+נפתלי שבע רצון על הגדה,siddur,,"sefaria:Naftali Seva Ratzon on Pesach Haggadah, Kadesh 1",הגדה און תפילות,yes,,,naftali-seva-ratzon-on-pesach-haggadah,
